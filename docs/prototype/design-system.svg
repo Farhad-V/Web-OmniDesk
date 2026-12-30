@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1180" height="660" viewBox="0 0 1180 660" font-family="Arial, sans-serif">
+<title>OmniDesk source-derived design system</title>
+<desc>Light and dark color palettes, typography and semantic status treatments sampled from application styles.</desc>
+<rect x="0" y="0" width="1180" height="660" rx="0" fill="#ffffff" stroke="none"/>
+<text x="36" y="37" fill="#526176" font-size="13" font-weight="700">DESIGN SYSTEM   /   SOURCE TOKENS</text>
+<text x="36" y="77" fill="#172235" font-size="34" font-weight="700">OmniDesk</text>
+<text x="36" y="106" fill="#526176" font-size="15" font-weight="400">Space Grotesk · 300–700    |    HUD panels · sharp borders · explicit read-only states</text>
+<rect x="30" y="128" width="1120" height="215" rx="16" fill="#e8e9df" stroke="#9babb0"/>
+<text x="50" y="158" fill="#102d32" font-size="16" font-weight="700">LIGHT THEME</text>
+<rect x="50" y="175" width="207" height="75" rx="10" fill="#e8e9df" stroke="#9babb0"/>
+<text x="62" y="219" fill="#172235" font-size="16" font-weight="700">#E8E9DF</text>
+<text x="50" y="272" fill="#102d32" font-size="13" font-weight="700">Page</text>
+<text x="50" y="291" fill="#102d32" font-size="12" font-weight="400">--page</text>
+<rect x="269" y="175" width="207" height="75" rx="10" fill="#fbfcf5" stroke="#9babb0"/>
+<text x="281" y="219" fill="#172235" font-size="16" font-weight="700">#FBFCF5</text>
+<text x="269" y="272" fill="#102d32" font-size="13" font-weight="700">Surface</text>
+<text x="269" y="291" fill="#102d32" font-size="12" font-weight="400">--surface-color</text>
+<rect x="488" y="175" width="207" height="75" rx="10" fill="#102d32" stroke="#9babb0"/>
+<text x="500" y="219" fill="#ffffff" font-size="16" font-weight="700">#102D32</text>
+<text x="488" y="272" fill="#102d32" font-size="13" font-weight="700">Text</text>
+<text x="488" y="291" fill="#102d32" font-size="12" font-weight="400">--text-primary</text>
+<rect x="707" y="175" width="207" height="75" rx="10" fill="#00636e" stroke="#9babb0"/>
+<text x="719" y="219" fill="#ffffff" font-size="16" font-weight="700">#00636E</text>
+<text x="707" y="272" fill="#102d32" font-size="13" font-weight="700">Accent / focus</text>
+<text x="707" y="291" fill="#102d32" font-size="12" font-weight="400">--accent-color</text>
+<rect x="926" y="175" width="207" height="75" rx="10" fill="#cafd47" stroke="#9babb0"/>
+<text x="938" y="219" fill="#172235" font-size="16" font-weight="700">#CAFD47</text>
+<text x="926" y="272" fill="#102d32" font-size="13" font-weight="700">Primary action</text>
+<text x="926" y="291" fill="#102d32" font-size="12" font-weight="400">--action</text>
+<rect x="50" y="304" width="164" height="29" rx="8" fill="#d6eee2" stroke="none"/>
+<text x="60" y="324" fill="#176348" font-size="13" font-weight="700">Success · state</text>
+<rect x="230" y="304" width="164" height="29" rx="8" fill="#fff0bf" stroke="none"/>
+<text x="240" y="324" fill="#805000" font-size="13" font-weight="700">Warning · state</text>
+<rect x="410" y="304" width="164" height="29" rx="8" fill="#ffe3e3" stroke="none"/>
+<text x="420" y="324" fill="#9c252d" font-size="13" font-weight="700">Error · state</text>
+<text x="610" y="325" fill="#102d32" font-size="13" font-weight="400">States use labels as well as color.</text>
+<rect x="30" y="356" width="1120" height="215" rx="16" fill="#080f15" stroke="#9babb0"/>
+<text x="50" y="386" fill="#e8f6f1" font-size="16" font-weight="700">DARK THEME</text>
+<rect x="50" y="403" width="207" height="75" rx="10" fill="#080f15" stroke="#9babb0"/>
+<text x="62" y="447" fill="#ffffff" font-size="16" font-weight="700">#080F15</text>
+<text x="50" y="500" fill="#e8f6f1" font-size="13" font-weight="700">Page</text>
+<text x="50" y="519" fill="#e8f6f1" font-size="12" font-weight="400">--page</text>
+<rect x="269" y="403" width="207" height="75" rx="10" fill="#101e27" stroke="#9babb0"/>
+<text x="281" y="447" fill="#ffffff" font-size="16" font-weight="700">#101E27</text>
+<text x="269" y="500" fill="#e8f6f1" font-size="13" font-weight="700">Surface</text>
+<text x="269" y="519" fill="#e8f6f1" font-size="12" font-weight="400">--surface-color</text>
+<rect x="488" y="403" width="207" height="75" rx="10" fill="#e8f6f1" stroke="#9babb0"/>
+<text x="500" y="447" fill="#172235" font-size="16" font-weight="700">#E8F6F1</text>
+<text x="488" y="500" fill="#e8f6f1" font-size="13" font-weight="700">Text</text>
+<text x="488" y="519" fill="#e8f6f1" font-size="12" font-weight="400">--text-primary</text>
+<rect x="707" y="403" width="207" height="75" rx="10" fill="#64e6e6" stroke="#9babb0"/>
+<text x="719" y="447" fill="#172235" font-size="16" font-weight="700">#64E6E6</text>
+<text x="707" y="500" fill="#e8f6f1" font-size="13" font-weight="700">Accent / focus</text>
+<text x="707" y="519" fill="#e8f6f1" font-size="12" font-weight="400">--accent-color</text>
+<rect x="926" y="403" width="207" height="75" rx="10" fill="#cafd47" stroke="#9babb0"/>
+<text x="938" y="447" fill="#172235" font-size="16" font-weight="700">#CAFD47</text>
+<text x="926" y="500" fill="#e8f6f1" font-size="13" font-weight="700">Primary action</text>
+<text x="926" y="519" fill="#e8f6f1" font-size="12" font-weight="400">--action</text>
+<rect x="50" y="532" width="164" height="29" rx="8" fill="#18392e" stroke="none"/>
+<text x="60" y="552" fill="#99eec4" font-size="13" font-weight="700">Success · state</text>
+<rect x="230" y="532" width="164" height="29" rx="8" fill="#3d301e" stroke="none"/>
+<text x="240" y="552" fill="#ffcc73" font-size="13" font-weight="700">Warning · state</text>
+<rect x="410" y="532" width="164" height="29" rx="8" fill="#40212c" stroke="none"/>
+<text x="420" y="552" fill="#ffb5b8" font-size="13" font-weight="700">Error · state</text>
+<text x="610" y="553" fill="#e8f6f1" font-size="13" font-weight="400">States use labels as well as color.</text>
+<text x="36" y="621" fill="#526176" font-size="13" font-weight="700">TYPOGRAPHY</text>
+<text x="185" y="622" fill="#172235" font-size="26" font-weight="700">Page title</text>
+<text x="370" y="622" fill="#172235" font-size="20" font-weight="700">Section heading</text>
+<text x="570" y="622" fill="#526176" font-size="16" font-weight="400">Body and labels</text>
+<text x="825" y="622" fill="#526176" font-size="13" font-weight="400">Source: index.css</text>
+</svg>
