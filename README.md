@@ -29,6 +29,36 @@ Additional communication providers and advanced capabilities are future-scope id
 - **Integration approach:** provider connector / adapter abstractions
 - **Development approach:** Agile, iterative, incremental, with a lightweight Scrum-style workflow
 
+## Interactive prototype
+
+The following **offline interactive concept** illustrates the current V1 workspace using fictional records. It reuses the application's actual CSS and bundled typeface; it is not a recording of a connected account or a new release. No provider is contacted, authenticated or modified.
+
+**[Prototype entry point](docs/prototype/index.html) · [Run instructions and verification](docs/prototype/README.md)**
+
+| Gmail workspace (light) | Telegram conversation (dark) |
+| --- | --- |
+| [![Fictional Gmail conversation workspace](docs/prototype/gmail-light.webp)](docs/prototype/gmail-light.webp) | [![Fictional read-only Telegram conversation](docs/prototype/telegram-dark.webp)](docs/prototype/telegram-dark.webp) |
+
+[Responsive mobile view](docs/prototype/mobile-dark.webp). Explore providers, search/filter, select conversations, simulate synchronization and load older fictional messages. Sending remains unavailable. Open the entry point from a local checkout (GitHub displays source, not a hosted application).
+
+## Design system
+
+![OmniDesk source-derived light and dark palette, typography and status states](docs/prototype/design-system.svg)
+
+The HUD design uses Space Grotesk, sharp outlines, labeled semantic states, teal accent and lime primary actions. The [canonical design guide](DESIGN.md) and [application tokens](frontend/src/index.css) remain authoritative. The illustration samples actual light/dark colors.
+
+## SDLC and STLC traceability
+
+| Lifecycle stage | Project evidence |
+| --- | --- |
+| Planning and requirements | [Planning](docs/SDLC/01-project-planning/project-planning-overview.md), [functional requirements](docs/SDLC/02-requirements-engineering/functional-requirements.md), [traceability matrix](docs/SDLC/02-requirements-engineering/requirements-traceability-matrix.md) |
+| Analysis and architecture | [Provider connection states](docs/SDLC/03-system-analysis/provider-connection-state-diagram.md), [data flow](docs/SDLC/03-system-analysis/data-flow-diagram.md), [system architecture](docs/SDLC/04-system-design/system-architecture-diagram.md) |
+| Implementation | [Implementation overview](docs/SDLC/05-implementation/implementation-overview.md), [backend](backend), [frontend](frontend) |
+| Testing and quality | [Test overview](docs/SDLC/06-testing/testing-overview.md), [workspace tests](frontend/src/components/Workspace.test.tsx), [Gmail sync tests](backend/tests/Feature/GmailSyncTest.php), [Telegram integration tests](backend/tests/Feature/TelegramIntegrationTest.php) |
+| Delivery and maintenance | [Deployment](docs/SDLC/07-deployment/deployment-overview.md), [maintenance](docs/SDLC/08-maintenance/maintenance-overview.md), [release evidence](docs/Releases/v1/v1.0.0-mvp.2.md) |
+
+**STLC:** trace requirements and security risks to scenarios; design positive, empty-state, provider-boundary and regression cases; execute component/feature and prototype smoke checks; record defects, retest changes and consult release evidence. This documentation change adds a verified offline browser smoke suite only. It does not claim a new product release, live provider verification or a fresh full application test run.
+
 ## Documentation
 
 Start with the [Documentation Map](./docs/README.md).
