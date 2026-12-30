@@ -1,14 +1,14 @@
 # OmniDesk
 
+| Gmail workspace (light) | Telegram conversation (dark) |
+| --- | --- |
+| [![Fictional Gmail conversation workspace](docs/prototype/gmail-light.webp)](docs/prototype/gmail-light.webp) | [![Fictional read-only Telegram conversation](docs/prototype/telegram-dark.webp)](docs/prototype/telegram-dark.webp) |
+
 ## Interactive prototype
 
 The following **offline interactive concept** illustrates the current V1 workspace using fictional records. It reuses the application's actual CSS and bundled typeface; it is not a recording of a connected account or a new release. No provider is contacted, authenticated or modified.
 
 **[Prototype entry point](docs/prototype/index.html) · [Run instructions and verification](docs/prototype/README.md)**
-
-| Gmail workspace (light) | Telegram conversation (dark) |
-| --- | --- |
-| [![Fictional Gmail conversation workspace](docs/prototype/gmail-light.webp)](docs/prototype/gmail-light.webp) | [![Fictional read-only Telegram conversation](docs/prototype/telegram-dark.webp)](docs/prototype/telegram-dark.webp) |
 
 [Responsive mobile view](docs/prototype/mobile-dark.webp). Explore providers, search/filter, select conversations, simulate synchronization and load older fictional messages. Sending remains unavailable. Open the entry point from a local checkout (GitHub displays source, not a hosted application).
 
