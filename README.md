@@ -1,7 +1,5 @@
 # OmniDesk
 
-OmniDesk is a unified communication workspace for managing supported communication providers in one application.
-
 ## Interactive prototype
 
 The following **offline interactive concept** illustrates the current V1 workspace using fictional records. It reuses the application's actual CSS and bundled typeface; it is not a recording of a connected account or a new release. No provider is contacted, authenticated or modified.
@@ -19,6 +17,8 @@ The following **offline interactive concept** illustrates the current V1 workspa
 ![OmniDesk source-derived light and dark palette, typography and status states](docs/prototype/design-system.svg)
 
 The HUD design uses Space Grotesk, sharp outlines, labeled semantic states, teal accent and lime primary actions. The [canonical design guide](DESIGN.md) and [application tokens](frontend/src/index.css) remain authoritative. The illustration samples actual light/dark colors.
+
+OmniDesk is a unified communication workspace for managing supported communication providers in one application.
 
 ## V1 Scope
 
