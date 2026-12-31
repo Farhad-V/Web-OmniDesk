@@ -1,18 +1,19 @@
-# OmniDesk interactive concept
+# OmniDesk interactive prototype
 
-This is a static, local, fictional demonstration of source-backed workspace behavior. It imports the application CSS and local Space Grotesk font. All data is in memory; reload restores it. No provider connections, credentials, API calls, account changes, or message sending occur.
+[Open the hosted demo](https://farhad-v.github.io/Web-OmniDesk/) · [Login preview](login-light.webp) · [Gmail workspace](gmail-light.webp) · [Telegram workspace](telegram-dark.webp) · [Mobile preview](mobile-dark.webp)
 
-From a checkout, open `docs/prototype/index.html` in a modern browser. No npm build, server or login is required. GitHub renders the README screenshots; it does not execute this HTML as a hosted demo.
+This static, fictional demonstration uses OmniDesk's actual CSS and bundled Space Grotesk font. All data is in memory; reload restores it. No provider connections, credentials, API requests, account changes, or message sending occur. All portraits are generated fictional illustrations and do not depict the people named in sample data.
 
-- Gmail: search, read status/status-label filters, selection, empty state and simulated synchronization.
-- Telegram: selection, search, older-message simulation and visible read-only boundary.
-- Theme and motion settings; mobile filter / overview disclosure.
+## Walkthrough
 
-The palette illustration samples `frontend/src/index.css` (see the [canonical guide](../../DESIGN.md)). Screenshots capture this prototype, not a connected runtime.
+1. Open `docs/prototype/index.html` from a local checkout, or the GitHub Pages demo. Select Farhad's sample account, tick the simulated security check and sign in. The displayed fictitious code `246810` completes the simulated verification (resend and invalid-code states are available). Nina begins disconnected. Register creates a third fictional identity locally until reload.
+2. Gmail demonstrates an eight-record sample inbox, two pages, read/status/label filtering, sender/subject search, detail/attachment metadata, simulated synchronization, and connection/disconnection including consent cancellation. It never authorizes or contacts Google.
+3. Telegram demonstrates three conversations with read-only history, older-message loading, sample image, refresh, search, disconnect and simulated phone/code/two-step-password connection. Message sending remains disabled, as in the actual MVP.
+4. Switch themes, reduce motion, reveal filters and telemetry at narrow widths, reset seeded provider states, or log out. The same fictional messages can be loaded in each demonstration; credentials and provider sessions do not exist.
+
+The palette illustration samples `frontend/src/index.css` (see [design guide](../../DESIGN.md)). Screenshots capture this prototype, not a connected runtime. The generated portraits are synthetic, local web assets; no outside image files are fetched.
 
 ## Verification
-
-Run the browser smoke checks and regenerate the lightweight WebP screenshots:
 
 ```sh
 python -m pip install playwright pillow
@@ -20,4 +21,8 @@ python -m playwright install chromium
 python docs/prototype/verify.py
 ```
 
-Set `CHROMIUM_EXECUTABLE` if using a preinstalled compatible Chromium binary. The suite asserts representative UI flows, observes errors and external requests, and checks narrow widths (320 and 390 CSS pixels). It does not validate production behavior or live security. See the [project README](../../README.md) for authoritative application evidence.
+Set `CHROMIUM_EXECUTABLE` if using a preinstalled compatible Chromium binary. The suite checks authentication/registration, provider connections and consent, filters and pagination, messages/history/media, read-only boundary, themes, reduced motion, narrow widths (320/390 px) and absence of external/failed requests or page errors. It regenerates the screenshot previews separately from application tests. See [the project README](../../README.md) for application evidence.
+
+## Static publication
+
+Run `python docs/prototype/build_pages.py /path/to/empty/output` to generate the static GitHub Pages payload. The script copies local CSS and font/license, all required prototype assets, and rewrites only the relative CSS/font paths. It does not publish or build the application. This hosted demonstration is not a production deployment of the OmniDesk API, database or provider integrations.

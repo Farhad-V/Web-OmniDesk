@@ -34,9 +34,9 @@ The SVG previews are hand-authored UML drawings; their corresponding PlantUML so
 
 ## Interactive prototype
 
-[Open locally](docs/prototype/index.html) · [Run instructions](docs/prototype/README.md) · [Mobile preview](docs/prototype/mobile-dark.webp)
+[Open the hosted interactive demo](https://farhad-v.github.io/Web-OmniDesk/) · [Login preview](docs/prototype/login-light.webp) · [Run instructions](docs/prototype/README.md) · [Mobile preview](docs/prototype/mobile-dark.webp)
 
-The offline prototype uses the application's actual CSS and bundled font with fictional records and simulated synchronization. It demonstrates the real workspace without accessing accounts or contacting providers. GitHub displays the HTML source; open it in a browser from a local checkout.
+The prototype uses the application's actual CSS and bundled font with fictional records and generated sample avatars. Explore login and verification, registration, Gmail and Telegram connection states, search/filter, message detail/history, and logout without accessing accounts or contacting providers. The GitHub Pages demo is static, not a production deployment.
 
 ## Design system
 
@@ -57,10 +57,10 @@ The offline prototype uses the application's actual CSS and bundled font with fi
 [Core SDLC deliverables by phase](docs/SDLC/DELIVERABLES.md)
 
 - **SDLC:** [Planning](docs/SDLC/01-project-planning/project-planning-overview.md) · [Requirements](docs/SDLC/02-requirements-engineering/functional-requirements.md) · [Architecture](docs/SDLC/04-system-design/system-architecture-diagram.md) · [Implementation](docs/SDLC/05-implementation/implementation-overview.md)
-- **STLC:** [Test strategy and evidence](docs/SDLC/06-testing/testing-overview.md) · [Traceability](docs/SDLC/02-requirements-engineering/requirements-traceability-matrix.md) · [Prototype verification](docs/prototype/README.md)
+- **STLC:** [Testing phase and evidence](docs/SDLC/06-testing/README.md) · [Traceability](docs/SDLC/02-requirements-engineering/requirements-traceability-matrix.md) · [Prototype verification](docs/prototype/README.md)
 - **Release verification:** 120 backend, 57 frontend and 22 Telegram adapter tests passed for v1.0.0-mvp.2 ([release evidence](docs/Releases/v1/v1.0.0-mvp.2.md)). The offline prototype has separate browser smoke checks.
 
-[Documentation map](docs/README.md) · [Deployment](docs/SDLC/07-deployment/deployment-overview.md) · [Maintenance](docs/SDLC/08-maintenance/maintenance-overview.md)
+[Documentation map](docs/README.md) · [Deployment](docs/SDLC/07-deployment/README.md) · [Maintenance](docs/SDLC/08-maintenance/README.md)
 
 ## License
 

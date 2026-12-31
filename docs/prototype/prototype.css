@@ -14,3 +14,13 @@
 .demo-swatch i{display:block;height:45px;margin-bottom:8px;border:1px solid var(--border-color)}
 .demo-swatch strong,.demo-swatch code{display:block;overflow-wrap:anywhere}
 @media(max-width:720px){.demo-swatches{grid-template-columns:repeat(2,minmax(0,1fr))}.demo-banner{line-height:1.5}.workspace-user>span{display:none}}
+.demo-consent{border:1px solid var(--border-color);padding:16px;background:var(--surface-muted);margin:10px 0}
+.demo-consent h4{margin:0 0 8px}.demo-consent p{font-size:13px;color:var(--text-muted)}
+.portrait{width:100%;height:100%;object-fit:cover;display:block;border-radius:inherit}
+.demo-avatar{overflow:hidden}.gmail-account-avatar{overflow:hidden}
+.demo-auth-note{padding:10px 12px;border:1px solid var(--border-color);color:var(--text-muted);background:var(--surface-muted);font-size:12px;line-height:1.55}
+.demo-fixture-code{font-variant-numeric:tabular-nums;letter-spacing:.1em;color:var(--accent-color)}
+.demo-media{max-width:180px;width:100%;display:block;border:1px solid var(--border-color);margin:10px 0}
+.demo-page-info{color:var(--text-muted);font-size:12px}.demo-error{color:var(--error-text)!important}.demo-auth-note strong{color:var(--text-primary)}
+.workspace-user{flex-wrap:wrap}.conversation-pagination{flex-wrap:wrap}
+.auth-form label.demo-consent{display:flex;align-items:center;gap:12px;min-height:44px}.auth-form label.demo-consent input{width:20px;height:20px;min-height:0;flex:0 0 20px;accent-color:var(--accent-color)}

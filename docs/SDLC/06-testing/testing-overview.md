@@ -2,6 +2,13 @@
 
 > Status: Active
 
+## Phase artifacts
+
+- [Planning and Integration](01-(PI)-Planning-and-Integration.md)
+- [System and Acceptance](02-(SA)-System-and-Acceptance.md)
+- [Performance and Security](03-(PS)-Performance-and-Security.md)
+- [User Experience](04-(UX)-User-Experience.md)
+
 ## Purpose
 
 This document describes how OmniDesk verifies software quality across Sprints and release preparation.
