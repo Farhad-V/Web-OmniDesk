@@ -6,7 +6,9 @@
 
 ## Interactive prototype
 
-The following **offline interactive concept** illustrates the current V1 workspace using fictional records. It reuses the application's actual CSS and bundled typeface; it is not a recording of a connected account or a new release. No provider is contacted, authenticated or modified.
+**OmniDesk V1 implements real Gmail integration and read-only Telegram integration through a local TDLib adapter.** Both integrations were exercised in the development workspace; see the [V1 release evidence](docs/Releases/v1/v1.0.0-mvp.2.md).
+
+The **offline interactive prototype** below showcases the application's interface and representative workflows using fictional records, actual application CSS and the bundled typeface. It is a standalone demonstration, not a connected account or a new product release. Synchronization is simulated; no provider authentication, API calls or account changes occur.
 
 **[Prototype entry point](docs/prototype/index.html) · [Run instructions and verification](docs/prototype/README.md)**
 
