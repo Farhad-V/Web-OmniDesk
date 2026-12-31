@@ -16,19 +16,21 @@ OmniDesk is a unified communication workspace integrating Gmail and Telegram in 
 
 **Release:** [v1.0.0-mvp.2](docs/Releases/v1/v1.0.0-mvp.2.md) (pre-release, 12 October 2026). Both provider integrations were exercised in the development workspace. Message sending is outside the current MVP.
 
-## Architecture at a glance
+## UML architecture
 
-![System architecture: client, Laravel, PostgreSQL, Gmail and Telegram boundaries](docs/architecture-visuals/system-architecture-dark.svg)
+![UML deployment diagram: development host, execution environments, artifacts and external services](docs/architecture-visuals/uml-deployment-dark.svg)
 
-[System design source](docs/SDLC/04-system-design/system-architecture-diagram.md) · [Technology decisions](docs/SDLC/04-system-design/technology-decisions-summary.md)
+[Editable PlantUML](docs/architecture-visuals/uml-deployment.puml) · [Deployment design](docs/SDLC/04-system-design/deployment-architecture.md) · [Development setup](backend/README.md)
 
-![Software architecture: client, controllers, authorization and integration components](docs/architecture-visuals/software-architecture-dark.svg)
+![UML component diagram: React, REST interface, Laravel controllers, persistence and adapters](docs/architecture-visuals/uml-component-dark.svg)
 
-[Component design](docs/SDLC/04-system-design/component-diagram.md) · [Module boundaries](docs/SDLC/04-system-design/module-boundary-diagram.md) · [API routes](backend/routes/api.php)
+[Editable PlantUML](docs/architecture-visuals/uml-component.puml) · [Component design](docs/SDLC/04-system-design/component-diagram.md) · [API routes](backend/routes/api.php)
 
-![Provider data flows: Gmail synchronization and Telegram live read](docs/architecture-visuals/provider-data-flows-dark.svg)
+![UML sequence diagram: authenticated Gmail page synchronization with loop and alternatives](docs/architecture-visuals/uml-gmail-sequence-dark.svg)
 
-[Provider design](docs/SDLC/04-system-design/provider-integration-design.md) · [Backend integration details](backend/README.md) · [Pre-release evidence](docs/Releases/v1/v1.0.0-mvp.2.md)
+[Editable PlantUML](docs/architecture-visuals/uml-gmail-sequence.puml) · [Synchronization service](backend/app/Services/GmailMessageSyncService.php) · [Pre-release evidence](docs/Releases/v1/v1.0.0-mvp.2.md)
+
+The SVG previews are hand-authored UML drawings; their corresponding PlantUML sources are editable textual views. [Previous architecture overview illustrations](docs/architecture-visuals/) remain available.
 
 ## Interactive prototype
 
