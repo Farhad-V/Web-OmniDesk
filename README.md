@@ -4,74 +4,41 @@
 | --- | --- |
 | [![Fictional Gmail conversation workspace](docs/prototype/gmail-light.webp)](docs/prototype/gmail-light.webp) | [![Fictional read-only Telegram conversation](docs/prototype/telegram-dark.webp)](docs/prototype/telegram-dark.webp) |
 
+OmniDesk is a unified communication workspace integrating Gmail and Telegram in a single interface.
+
+## V1 features
+
+- Gmail connection, synchronization, search and message organization.
+- Read-only Telegram integration through a local TDLib adapter.
+- Unified workspace with conversation views, filters, read/unread overview and responsive light/dark themes.
+
+**Release:** [v1.0.0-mvp.2](docs/Releases/v1/v1.0.0-mvp.2.md) (pre-release, 12 October 2026). Both provider integrations were exercised in the development workspace. Message sending is outside the current MVP.
+
 ## Interactive prototype
 
-The following **offline interactive concept** illustrates the current V1 workspace using fictional records. It reuses the application's actual CSS and bundled typeface; it is not a recording of a connected account or a new release. No provider is contacted, authenticated or modified.
+[Open locally](docs/prototype/index.html) · [Run instructions](docs/prototype/README.md) · [Mobile preview](docs/prototype/mobile-dark.webp)
 
-**[Prototype entry point](docs/prototype/index.html) · [Run instructions and verification](docs/prototype/README.md)**
-
-[Responsive mobile view](docs/prototype/mobile-dark.webp). Explore providers, search/filter, select conversations, simulate synchronization and load older fictional messages. Sending remains unavailable. Open the entry point from a local checkout (GitHub displays source, not a hosted application).
+The offline prototype uses the application's actual CSS and bundled font with fictional records and simulated synchronization. It demonstrates the real workspace without accessing accounts or contacting providers. GitHub displays the HTML source; open it in a browser from a local checkout.
 
 ## Design system
 
-![OmniDesk source-derived light and dark palette, typography and status states](docs/prototype/design-system.svg)
+![OmniDesk light/dark palette, typography and status states](docs/prototype/design-system.svg)
 
-The HUD design uses Space Grotesk, sharp outlines, labeled semantic states, teal accent and lime primary actions. The [canonical design guide](DESIGN.md) and [application tokens](frontend/src/index.css) remain authoritative. The illustration samples actual light/dark colors.
+[Design guide](DESIGN.md) · [Application design tokens](frontend/src/index.css)
 
-OmniDesk is a unified communication workspace for managing supported communication providers in one application.
+## Technology and architecture
 
-## V1 Scope
+- **Backend:** Laravel · PHP · PostgreSQL · Redis
+- **Frontend:** React · TypeScript
+- **Architecture:** Modular monolith · Provider adapters · REST/JSON
 
-The current V1 baseline includes:
+## Engineering and quality
 
-- Gmail integration
-- Read-only Telegram integration through the local TDLib adapter
-- A unified communication workspace
-- Search, filtering, and message organization
-- Secure synchronization, authentication, testing, and deployment preparation
+- **SDLC:** [Planning](docs/SDLC/01-project-planning/project-planning-overview.md) · [Requirements](docs/SDLC/02-requirements-engineering/functional-requirements.md) · [Architecture](docs/SDLC/04-system-design/system-architecture-diagram.md) · [Implementation](docs/SDLC/05-implementation/implementation-overview.md)
+- **STLC:** [Test strategy and evidence](docs/SDLC/06-testing/testing-overview.md) · [Traceability](docs/SDLC/02-requirements-engineering/requirements-traceability-matrix.md) · [Prototype verification](docs/prototype/README.md)
+- **Release verification:** 120 backend, 57 frontend and 22 Telegram adapter tests passed for v1.0.0-mvp.2 ([release evidence](docs/Releases/v1/v1.0.0-mvp.2.md)). The offline prototype has separate browser smoke checks.
 
-Provider message sending is outside the current MVP scope.
-
-The current released milestone is [`v1.0.0-mvp.2`](./docs/Releases/v1/v1.0.0-mvp.2.md), released on 2026-10-12. It is a pre-release and does not claim production readiness.
-
-Additional communication providers and advanced capabilities are future-scope ideas and are **not** part of V1 unless the authoritative scope is explicitly changed.
-
-## Engineering Baseline
-
-- **Backend:** Laravel
-- **Frontend:** React + TypeScript
-- **Database:** PostgreSQL
-- **Caching / Queue:** Redis
-- **API style:** REST / JSON where appropriate
-- **Architecture style:** Modular Monolith
-- **Integration approach:** provider connector / adapter abstractions
-- **Development approach:** Agile, iterative, incremental, with a lightweight Scrum-style workflow
-
-## SDLC and STLC traceability
-
-| Lifecycle stage | Project evidence |
-| --- | --- |
-| Planning and requirements | [Planning](docs/SDLC/01-project-planning/project-planning-overview.md), [functional requirements](docs/SDLC/02-requirements-engineering/functional-requirements.md), [traceability matrix](docs/SDLC/02-requirements-engineering/requirements-traceability-matrix.md) |
-| Analysis and architecture | [Provider connection states](docs/SDLC/03-system-analysis/provider-connection-state-diagram.md), [data flow](docs/SDLC/03-system-analysis/data-flow-diagram.md), [system architecture](docs/SDLC/04-system-design/system-architecture-diagram.md) |
-| Implementation | [Implementation overview](docs/SDLC/05-implementation/implementation-overview.md), [backend](backend), [frontend](frontend) |
-| Testing and quality | [Test overview](docs/SDLC/06-testing/testing-overview.md), [workspace tests](frontend/src/components/Workspace.test.tsx), [Gmail sync tests](backend/tests/Feature/GmailSyncTest.php), [Telegram integration tests](backend/tests/Feature/TelegramIntegrationTest.php) |
-| Delivery and maintenance | [Deployment](docs/SDLC/07-deployment/deployment-overview.md), [maintenance](docs/SDLC/08-maintenance/maintenance-overview.md), [release evidence](docs/Releases/v1/v1.0.0-mvp.2.md) |
-
-**STLC:** trace requirements and security risks to scenarios; design positive, empty-state, provider-boundary and regression cases; execute component/feature and prototype smoke checks; record defects, retest changes and consult release evidence. This documentation change adds a verified offline browser smoke suite only. It does not claim a new product release, live provider verification or a fresh full application test run.
-
-## Documentation
-
-Start with the [Documentation Map](./docs/README.md).
-
-Key areas:
-
-- [Project Definition](./docs/Project-Definition/)
-- [SDLC](./docs/SDLC/)
-- [Project Management](./docs/Project-Management/)
-- [Sprints](./docs/Sprints/)
-- [Releases](./docs/Releases/)
-
-The repository documentation is organized to demonstrate the project's engineering lifecycle, decision-making, implementation, verification, delivery, and evolution without treating the folder structure as an industry-mandated standard.
+[Documentation map](docs/README.md) · [Deployment](docs/SDLC/07-deployment/deployment-overview.md) · [Maintenance](docs/SDLC/08-maintenance/maintenance-overview.md)
 
 ## License
 
