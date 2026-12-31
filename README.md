@@ -16,6 +16,20 @@ OmniDesk is a unified communication workspace integrating Gmail and Telegram in 
 
 **Release:** [v1.0.0-mvp.2](docs/Releases/v1/v1.0.0-mvp.2.md) (pre-release, 12 October 2026). Both provider integrations were exercised in the development workspace. Message sending is outside the current MVP.
 
+## Architecture at a glance
+
+![System architecture: client, Laravel, PostgreSQL, Gmail and Telegram boundaries](docs/architecture-visuals/system-architecture-dark.svg)
+
+[System design source](docs/SDLC/04-system-design/system-architecture-diagram.md) · [Technology decisions](docs/SDLC/04-system-design/technology-decisions-summary.md)
+
+![Software architecture: client, controllers, authorization and integration components](docs/architecture-visuals/software-architecture-dark.svg)
+
+[Component design](docs/SDLC/04-system-design/component-diagram.md) · [Module boundaries](docs/SDLC/04-system-design/module-boundary-diagram.md) · [API routes](backend/routes/api.php)
+
+![Provider data flows: Gmail synchronization and Telegram live read](docs/architecture-visuals/provider-data-flows-dark.svg)
+
+[Provider design](docs/SDLC/04-system-design/provider-integration-design.md) · [Backend integration details](backend/README.md) · [Pre-release evidence](docs/Releases/v1/v1.0.0-mvp.2.md)
+
 ## Interactive prototype
 
 [Open locally](docs/prototype/index.html) · [Run instructions](docs/prototype/README.md) · [Mobile preview](docs/prototype/mobile-dark.webp)
