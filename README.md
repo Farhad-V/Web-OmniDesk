@@ -4,6 +4,8 @@
 | --- | --- |
 | [![Fictional Gmail conversation workspace](docs/prototype/gmail-light.webp)](docs/prototype/gmail-light.webp) | [![Fictional read-only Telegram conversation](docs/prototype/telegram-dark.webp)](docs/prototype/telegram-dark.webp) |
 
+![Technologies: PHP, Laravel, React, TypeScript, PostgreSQL, REST API, OAuth 2.0, Gmail API, Telegram TDLib, Python, CSS, Vite, PHPUnit, Vitest, GitHub Actions](docs/prototype/technology-badges.svg)
+
 OmniDesk is a unified communication workspace integrating Gmail and Telegram in a single interface.
 
 ## V1 features
@@ -26,11 +28,13 @@ The offline prototype uses the application's actual CSS and bundled font with fi
 
 [Design guide](DESIGN.md) · [Application design tokens](frontend/src/index.css)
 
-## Technology and architecture
+## Technology decisions
 
-- **Backend:** Laravel · PHP · PostgreSQL · Redis
-- **Frontend:** React · TypeScript
-- **Architecture:** Modular monolith · Provider adapters · REST/JSON
+- **Modular monolith + Laravel:** clear module boundaries, simpler operation and mature API/authentication tooling.
+- **React + TypeScript:** reusable, typed interactive workspace; **PostgreSQL:** relational integrity and transactional synchronization.
+- **REST/JSON + provider adapters:** stable client boundary; isolate Gmail OAuth/API and Telegram TDLib integration from core logic.
+
+[Technology choices and trade-offs](docs/SDLC/04-system-design/technology-decisions-summary.md) · [Architecture](docs/SDLC/04-system-design/system-architecture-diagram.md)
 
 ## Engineering and quality
 
