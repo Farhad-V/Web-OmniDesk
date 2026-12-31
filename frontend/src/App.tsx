@@ -3,7 +3,8 @@ import './App.css'
 import GoogleCaptcha from './components/GoogleCaptcha'
 import LoginVerification from './components/LoginVerification'
 import Workspace from './components/Workspace'
-import { BrandMark, ConnectionDiagram, HudIcon, MotionToggle } from './components/HudGraphics'
+import { AuthControls, AuthIntro, BackendStatusCard } from './components/AuthScreenChrome'
+import { HudIcon } from './components/HudGraphics'
 import {
   getCaptchaChallenge,
   getCurrentUser,
@@ -53,7 +54,6 @@ function readGmailFeedback(): GmailFeedback | null {
     ? { type: 'error', message: messages[result] }
     : null
 }
-
 
 function App() {
   const isCaptchaEnabled =
@@ -307,56 +307,35 @@ function App() {
     }
   }
 
+  const handleLoginVerified = (verifiedUser: AuthUser) => {
+    setUser(verifiedUser)
+    setLoginChallenge(null)
+  }
+
+  const handleVerificationBack = () => {
+    setLoginChallenge(null)
+    setCaptchaNonce((current) => current + 1)
+  }
+
   return (
     <main className="app">
       {!user && (
-        <div className="auth-controls">
-        <MotionToggle />
-        <button
-          type="button"
-          className="app-theme-toggle"
-          onClick={() => setTheme((current) => current === 'light' ? 'dark' : 'light')}
-          aria-label={theme === 'light' ? 'Switch to dark mode' : 'Switch to light mode'}
-        >
-          <HudIcon kind={theme === 'light' ? 'moon' : 'sun'} />
-          {theme === 'light' ? 'Dark mode' : 'Light mode'}
-        </button>
-        </div>
+        <AuthControls
+          theme={theme}
+          onToggleTheme={() => setTheme((current) => current === 'light' ? 'dark' : 'light')}
+        />
       )}
 
       <section className={user ? 'hero hero-authenticated' : 'hero hero-authentication'}>
         {!user && (
-          <div className="hero-copy">
-            <div className="auth-brand"><BrandMark /><strong>OmniDesk</strong><span>Gmail + Telegram</span></div>
-
-            <h1>All your conversations, one focused workspace.</h1>
-
-            <p className="description">
-              Bring Gmail and Telegram into one workspace. Connect your accounts,
-              find what matters, and give every conversation your full attention.
-            </p>
-            <ConnectionDiagram />
-          </div>
-        )}
-
-        {!user && (
-          <div className="status-card" data-status={isHealthLoading ? 'loading' : healthError ? 'error' : 'connected'} aria-live="polite">
-            <span className="status-indicator" aria-hidden="true" />
-
-            {isHealthLoading && (
-              <p className="status loading">Checking backend connection...</p>
-            )}
-
-            {!isHealthLoading && health && (
-              <p className="status success">
-                Backend is connected. Status: {health.status}
-              </p>
-            )}
-
-            {!isHealthLoading && healthError && (
-              <p className="status failure">{healthError}</p>
-            )}
-          </div>
+          <>
+            <AuthIntro />
+            <BackendStatusCard
+              isLoading={isHealthLoading}
+              health={health}
+              error={healthError}
+            />
+          </>
         )}
 
         {gmailFeedback && (
@@ -377,9 +356,11 @@ function App() {
               onGmailFeedback={setGmailFeedback}
             />
           ) : loginChallenge ? (
-            <LoginVerification challenge={loginChallenge}
-              onSuccess={(verifiedUser) => { setUser(verifiedUser); setLoginChallenge(null) }}
-              onBack={() => { setLoginChallenge(null); setCaptchaNonce(current => current + 1) }} />
+            <LoginVerification
+              challenge={loginChallenge}
+              onSuccess={handleLoginVerified}
+              onBack={handleVerificationBack}
+            />
           ) : (
             <>
               <div className="auth-tabs" role="tablist">
@@ -522,8 +503,15 @@ function App() {
 
                 {isCaptchaEnabled && captchaError && (
                   <div className="captcha-recovery">
-                    <p className="captcha-error" role="alert">{captchaError}</p>
-                    <button type="button" className="secondary-button" onClick={() => setCaptchaNonce(current => current + 1)} disabled={authLoading}>
+                    <p className="captcha-error" role="alert">
+                      {captchaError}
+                    </p>
+                    <button
+                      type="button"
+                      className="secondary-button"
+                      onClick={() => setCaptchaNonce((current) => current + 1)}
+                      disabled={authLoading}
+                    >
                       Retry security check
                     </button>
                   </div>
@@ -551,7 +539,10 @@ function App() {
                       : 'Create account'}
                 </button>
               </form>
-              <p className="auth-card-footer"><HudIcon kind="mail" />Your accounts. Your conversations. One workspace.</p>
+              <p className="auth-card-footer">
+                <HudIcon kind="mail" />
+                Your accounts. Your conversations. One workspace.
+              </p>
             </>
           )}
         </div>
