@@ -38,6 +38,8 @@ The offline prototype uses the application's actual CSS and bundled font with fi
 
 ## Engineering and quality
 
+[Core SDLC deliverables by phase](docs/SDLC/DELIVERABLES.md)
+
 - **SDLC:** [Planning](docs/SDLC/01-project-planning/project-planning-overview.md) · [Requirements](docs/SDLC/02-requirements-engineering/functional-requirements.md) · [Architecture](docs/SDLC/04-system-design/system-architecture-diagram.md) · [Implementation](docs/SDLC/05-implementation/implementation-overview.md)
 - **STLC:** [Test strategy and evidence](docs/SDLC/06-testing/testing-overview.md) · [Traceability](docs/SDLC/02-requirements-engineering/requirements-traceability-matrix.md) · [Prototype verification](docs/prototype/README.md)
 - **Release verification:** 120 backend, 57 frontend and 22 Telegram adapter tests passed for v1.0.0-mvp.2 ([release evidence](docs/Releases/v1/v1.0.0-mvp.2.md)). The offline prototype has separate browser smoke checks.
