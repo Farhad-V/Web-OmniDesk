@@ -1,7 +1,7 @@
 {
   "name": "frontend",
   "private": true,
-  "license": "UNLICENSED",
+  "license": "MIT",
   "version": "1.0.0-mvp.2",
   "type": "module",
   "scripts": {

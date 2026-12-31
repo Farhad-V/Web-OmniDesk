@@ -1,7 +1,7 @@
 {
     "$schema": "https://www.schemastore.org/package.json",
     "private": true,
-    "license": "UNLICENSED",
+    "license": "MIT",
     "type": "module",
     "scripts": {
         "build": "vite build",

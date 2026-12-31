@@ -48,11 +48,7 @@ The offline prototype uses the application's actual CSS and bundled font with fi
 
 ## License
 
-OmniDesk is proprietary software. Copyright (c) 2026 Farhad Valizadegan.
-All rights reserved. No permission to use, copy, modify, distribute,
-sublicense, or sell the copyright holder's code or documentation is granted
-without prior written authorization, except where applicable law permits.
-See [LICENSE](./LICENSE).
+OmniDesk's original software and documentation are licensed under the [MIT License](./LICENSE).
+Copyright (c) 2026 Farhad Valizadegan.
 
-Third-party components remain under their respective licenses. This notice
-does not revoke permissions previously granted for copies distributed under MIT.
+Third-party components and materials remain under their respective licenses and notices, including the bundled [Space Grotesk font](frontend/public/fonts/OFL.txt) under SIL OFL 1.1. Preserve all applicable third-party attributions and license notices.
