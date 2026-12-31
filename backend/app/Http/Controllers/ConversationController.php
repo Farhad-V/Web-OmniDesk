@@ -21,33 +21,30 @@ class ConversationController extends Controller
             'per_page' => ['nullable', 'integer', 'min:1', 'max:100'],
         ]);
 
-        $conversations = $request->user()
-            ->conversations()
-            ->with('latestMessage')
-            ->when(
-                isset($validated['search']),
-                function ($query) use ($validated): void {
-                    $search = $validated['search'];
+        $query = $request->user()->conversations()->with('latestMessage');
 
-                    $query->where(function ($query) use ($search): void {
-                        $query
-                            ->where('subject', 'like', "%{$search}%")
-                            ->orWhere('provider', 'like', "%{$search}%");
-                    });
-                },
-            )
-            ->when(
-                isset($validated['status']),
-                fn ($query) => $query->where('status', $validated['status']),
-            )
-            ->when(
-                array_key_exists('is_read', $validated),
-                fn ($query) => $query->where('is_read', $validated['is_read']),
-            )
-            ->when(
-                isset($validated['label']),
-                fn ($query) => $query->whereJsonContains('labels', $validated['label']),
-            )
+        if (isset($validated['search'])) {
+            $search = $validated['search'];
+            $query->where(function ($query) use ($search): void {
+                $query
+                    ->where('subject', 'like', "%{$search}%")
+                    ->orWhere('provider', 'like', "%{$search}%");
+            });
+        }
+
+        if (isset($validated['status'])) {
+            $query->where('status', $validated['status']);
+        }
+
+        if (array_key_exists('is_read', $validated)) {
+            $query->where('is_read', $validated['is_read']);
+        }
+
+        if (isset($validated['label'])) {
+            $query->whereJsonContains('labels', $validated['label']);
+        }
+
+        $conversations = $query
             ->orderByDesc('last_message_at')
             ->paginate($validated['per_page'] ?? 20);
 

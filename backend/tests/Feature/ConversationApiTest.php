@@ -71,6 +71,36 @@ class ConversationApiTest extends TestCase
             ->assertJsonPath('data.0.subject', 'Project Alpha');
     }
 
+    public function test_provider_search_respects_ownership_and_unread_filter(): void
+    {
+        $user = User::factory()->create();
+        $otherUser = User::factory()->create();
+
+        Conversation::factory()->for($user)->create([
+            'subject' => 'Owned unread',
+            'provider' => 'gmail',
+            'is_read' => false,
+        ]);
+
+        Conversation::factory()->for($user)->create([
+            'subject' => 'Owned read',
+            'provider' => 'gmail',
+            'is_read' => true,
+        ]);
+
+        Conversation::factory()->for($otherUser)->create([
+            'subject' => 'Other unread',
+            'provider' => 'gmail',
+            'is_read' => false,
+        ]);
+
+        $this->actingAs($user, 'sanctum')
+            ->getJson('/api/conversations?search=gmail&is_read=0')
+            ->assertOk()
+            ->assertJsonCount(1, 'data')
+            ->assertJsonPath('data.0.subject', 'Owned unread');
+    }
+
     public function test_user_cannot_access_another_users_conversation(): void
     {
         $user = User::factory()->create();
