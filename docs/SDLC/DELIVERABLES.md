@@ -31,15 +31,21 @@ These concise engineering outputs organize the existing lifecycle artifacts by p
 
 ## 06 testing
 
+[Planning and Integration](06-testing/01-(PI)-Planning-and-Integration.md) · [System and Acceptance](06-testing/02-(SA)-System-and-Acceptance.md) · [Performance and Security](06-testing/03-(PS)-Performance-and-Security.md) · [User Experience](06-testing/04-(UX)-User-Experience.md)
+
 - [STLC test plan](06-testing/Deliverables/01-Planning/STLC-TEST-PLAN.md)
 - [Test report: recorded pre-release](06-testing/Deliverables/02-Results/TEST-REPORT.md)
 
 ## 07 deployment
 
+[Production Preparation](07-deployment/01-(PP)-Production-Preparation.md) · [Release Planning](07-deployment/02-(RP)-Release-Planning.md) · [Production Release](07-deployment/03-(PR)-Production-Release.md) · [Go-Live and Handover](07-deployment/04-(GLH)-Go-Live-and-Handover.md)
+
 - [Release readiness](07-deployment/Deliverables/01-Release/RELEASE-READINESS.md)
 - [Deployment runbook (development only)](07-deployment/Deliverables/02-Operations/DEPLOYMENT-RUNBOOK.md)
 
 ## 08 maintenance
+
+[Monitoring and Reliability](08-maintenance/01-(MR)-Monitoring-and-Reliability.md) · [Corrective and Preventive](08-maintenance/02-(CP)-Corrective-and-Preventive.md) · [Support and Incidents](08-maintenance/03-(SI)-Support-and-Incidents.md) · [Adaptive and Improvements](08-maintenance/04-(AI)-Adaptive-and-Improvements.md)
 
 - [Maintenance plan](08-maintenance/Deliverables/01-Operations/MAINTENANCE-PLAN.md)
 - [Known limitations](08-maintenance/Deliverables/02-Risks/KNOWN-LIMITATIONS.md)

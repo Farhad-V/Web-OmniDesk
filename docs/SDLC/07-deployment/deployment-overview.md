@@ -2,6 +2,13 @@
 
 > Status: Planned
 
+## Phase artifacts
+
+- [Production Preparation](01-(PP)-Production-Preparation.md)
+- [Release Planning](02-(RP)-Release-Planning.md)
+- [Production Release](03-(PR)-Production-Release.md)
+- [Go-Live and Handover](04-(GLH)-Go-Live-and-Handover.md)
+
 ## Purpose
 
 This directory represents the Deployment phase of the OmniDesk SDLC.

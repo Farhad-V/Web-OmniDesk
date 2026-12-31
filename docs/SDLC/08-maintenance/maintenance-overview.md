@@ -2,6 +2,13 @@
 
 > Status: Planned
 
+## Phase artifacts
+
+- [Monitoring and Reliability](01-(MR)-Monitoring-and-Reliability.md)
+- [Corrective and Preventive](02-(CP)-Corrective-and-Preventive.md)
+- [Support and Incidents](03-(SI)-Support-and-Incidents.md)
+- [Adaptive and Improvements](04-(AI)-Adaptive-and-Improvements.md)
+
 ## Purpose
 
 This directory represents the Maintenance phase of the OmniDesk SDLC.
