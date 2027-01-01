@@ -1,0 +1,91 @@
+@startuml
+skinparam backgroundColor #0B1422
+skinparam defaultFontName SansSerif
+skinparam defaultFontColor #E8F3FF
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam ArrowColor #7DD3FC
+skinparam ArrowFontColor #DCEBFA
+skinparam lineColor #7DD3FC
+skinparam stereotypeFontColor #E8F3FF
+skinparam TitleFontColor #67E8F9
+skinparam CaptionFontColor #A5C3DF
+skinparam noteBackgroundColor #24384F
+skinparam noteBorderColor #FBBF24
+skinparam noteFontColor #F1F7FF
+skinparam packageBackgroundColor #122237
+skinparam packageBorderColor #60A5FA
+skinparam packageFontColor #93C5FD
+skinparam actorBorderColor #67E8F9
+skinparam actorFontColor #E7F5FF
+skinparam usecaseBackgroundColor #163C4A
+skinparam usecaseBorderColor #67E8F9
+skinparam usecaseFontColor #F3FAFF
+skinparam classBackgroundColor #18364F
+skinparam classBorderColor #60A5FA
+skinparam classFontColor #F1F7FF
+skinparam classAttributeFontColor #D9EAFE
+skinparam classStereotypeFontColor #93C5FD
+skinparam classFontStyle bold
+skinparam componentBackgroundColor #173E4A
+skinparam componentBorderColor #67E8F9
+skinparam componentFontColor #F2F9FF
+skinparam rectangleBackgroundColor #1A344D
+skinparam rectangleBorderColor #60A5FA
+skinparam rectangleFontColor #EAF6FF
+skinparam databaseBackgroundColor #40304D
+skinparam databaseBorderColor #C084FC
+skinparam databaseFontColor #F6EAFE
+skinparam nodeBackgroundColor #18364F
+skinparam nodeBorderColor #60A5FA
+skinparam nodeFontColor #EAF6FF
+skinparam artifactBackgroundColor #174A43
+skinparam artifactBorderColor #5EEAD4
+skinparam artifactFontColor #F0FDFA
+skinparam activityBackgroundColor #163C4A
+skinparam activityBorderColor #67E8F9
+skinparam activityFontColor #F0FAFF
+skinparam activityDiamondBackgroundColor #4B3651
+skinparam activityDiamondBorderColor #C084FC
+skinparam activityDiamondFontColor #FAF0FF
+skinparam activityStartColor #5EEAD4
+skinparam activityEndColor #5EEAD4
+skinparam stateBackgroundColor #1B3C52
+skinparam stateBorderColor #7DD3FC
+skinparam stateFontColor #EAF6FF
+skinparam stateStartColor #5EEAD4
+skinparam stateEndColor #5EEAD4
+skinparam sequenceParticipantBorderColor #7DD3FC
+skinparam sequenceParticipantBackgroundColor #163C4A
+skinparam sequenceParticipantFontColor #F3FAFF
+skinparam sequenceLifeLineBorderColor #5D85AA
+skinparam sequenceArrowColor #7DD3FC
+skinparam sequenceArrowFontColor #E8F3FF
+skinparam sequenceGroupBorderColor #A78BFA
+skinparam sequenceGroupHeaderFontColor #E9D5FF
+skinparam sequenceGroupBackgroundColor #20324B
+skinparam sequenceDividerBackgroundColor #24384F
+skinparam sequenceDividerFontColor #E8F3FF
+skinparam responseMessageBelowArrow true
+title OmniDesk • negative owner isolation test design
+actor "User A / test principal" as U #2B6D7B
+participant "API / Sanctum" as API #174A43
+participant "Conversation / provider controller" as C #1E4269
+database "Owned fixture records\nA and B" as DB #40304D
+participant "Private runtime B" as RT #4D3D28
+U -> API : bearer A, request conversation B
+API -> C : resolved principal A
+C -> DB : lookup and ownership check
+DB --> C : B owned record
+C --> U : 404 foreign resource / no body disclosure
+U -> API : bearer A, provider/media ID B
+API -> C : resolved principal A
+C -> DB : current user's provider connection only
+C -x RT : must not open B runtime
+C --> U : deny / safe error
+note over C,DB
+ Verify both response and absence of\nB data mutations/runtime effects.
+ Existing seams tested; full matrix SEC-007 pending.
+end note
+caption Existing ConversationApiTest and media/provider cases plus broader proposed matrix.
+@enduml

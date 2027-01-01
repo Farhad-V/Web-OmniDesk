@@ -7,7 +7,7 @@ This phase contains the canonical numbered deliverables below. Project-specific 
 - [Performance and Security](03-%28PS%29-Performance-and-Security.md)
 - [User Experience](04-%28UX%29-User-Experience.md)
 
-**Evidence:** [Detailed source records](Evidence/) · [Diagrams and editable sources](Diagrams/)
+**Evidence:** [Documentation expansion and UML verification](Evidence/documentation-expansion-verification.md) · [Detailed source records](Evidence/) · [Diagrams and editable sources](Diagrams/)
 
 ## Phase diagram
 
