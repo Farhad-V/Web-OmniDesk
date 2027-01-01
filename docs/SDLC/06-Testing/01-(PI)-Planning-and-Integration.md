@@ -88,7 +88,7 @@ Do not run destructive migrations against actual data or use production secrets.
 
 ### OmniDesk • Gmail synchronization and failure invariant
 
-![OmniDesk • Gmail synchronization and failure invariant](../04-System-Design/Diagrams/gmail-sync-sequence-dark.svg)
+[View OmniDesk • Gmail synchronization and failure invariant](../04-System-Design/Diagrams/gmail-sync-sequence-dark.svg) · [Diagram context](../04-System-Design/02-%28LLD%29-Low-Level-Design.md)
 
 *Source-backed cursor/snapshot/dedup behavior; no provider write path.* [Editable PlantUML source](../04-System-Design/Diagrams/gmail-sync-sequence-dark.puml).
 

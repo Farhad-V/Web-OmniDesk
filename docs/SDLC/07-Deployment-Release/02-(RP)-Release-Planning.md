@@ -47,7 +47,7 @@ No release if a required security/privacy gate unresolved, CI fails or SHA moved
 
 ### OmniDesk • proposed production deployment
 
-![OmniDesk • proposed production deployment](diagrams/proposed-deployment-uml-dark.svg)
+[View OmniDesk • proposed production deployment](diagrams/proposed-deployment-uml-dark.svg) · [Diagram context](01-%28PP%29-Production-Preparation.md)
 
 *Proposed only; host, service manager, data protection and acceptance require approval.* [Editable PlantUML source](diagrams/proposed-deployment-uml-dark.puml).
 

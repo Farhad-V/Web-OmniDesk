@@ -56,12 +56,12 @@ Offline browser fixture exercises simulated account and provider flows, paginati
 
 ### OmniDesk • user-facing navigation and feedback states
 
-![OmniDesk • user-facing navigation and feedback states](../04-System-Design/Diagrams/ui-navigation-state-dark.svg)
+[View OmniDesk • user-facing navigation and feedback states](../04-System-Design/Diagrams/ui-navigation-state-dark.svg) · [Diagram context](../04-System-Design/03-%28UX%29-User-Experience-Design.md)
 
 *Current runtime plus fixture journey; no send state in V1.* [Editable PlantUML source](../04-System-Design/Diagrams/ui-navigation-state-dark.puml).
 
 ### OmniDesk • frontend modules and interaction boundaries
 
-![OmniDesk • frontend modules and interaction boundaries](Diagrams/frontend-modules-dark.svg)
+[View OmniDesk • frontend modules and interaction boundaries](Diagrams/frontend-modules-dark.svg) · [Diagram context](03-%28UIF%29-UI-Foundation.md)
 
 *Source-backed React modules; static prototype does not call application API.* [Editable PlantUML source](Diagrams/frontend-modules-dark.puml).

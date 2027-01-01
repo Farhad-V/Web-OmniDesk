@@ -11,8 +11,8 @@ This phase contains the canonical numbered deliverables below. Project-specific 
 
 Original [project definition](Evidence/Project-Definition/) and [project management](Evidence/Project-Management/) records are preserved; their source decisions remain authoritative.
 
-## Phase diagram
+## Diagram reference
 
-![Representative project planning diagram](Diagrams/scope-boundary-diagram.svg)
+[View Representative project planning diagram](Diagrams/scope-boundary-diagram.svg) · [Diagram context](Evidence/Project-Definition/scope-boundary-diagram.md)
 
 [SDLC map](../README.md) · [Deliverables index](../DELIVERABLES.md) · [Documentation home](../../README.md)

@@ -48,24 +48,24 @@ Before adding feature, map requirements/AC/backlog/risk, write focused regressio
 
 ### OmniDesk • implementation component and trust boundaries
 
-![OmniDesk • implementation component and trust boundaries](../04-System-Design/Diagrams/runtime-components-dark.svg)
+[View OmniDesk • implementation component and trust boundaries](../04-System-Design/Diagrams/runtime-components-dark.svg) · [Diagram context](../04-System-Design/01-%28HLD%29-High-Level-Design.md)
 
 *Current source topology; deployment infrastructure not established.* [Editable PlantUML source](../04-System-Design/Diagrams/runtime-components-dark.puml).
 
 ### OmniDesk • password sign-in / OTP sequence
 
-![OmniDesk • password sign-in / OTP sequence](../04-System-Design/Diagrams/password-otp-sequence-dark.svg)
+[View OmniDesk • password sign-in / OTP sequence](../04-System-Design/Diagrams/password-otp-sequence-dark.svg) · [Diagram context](../04-System-Design/02-%28LLD%29-Low-Level-Design.md)
 
 *Current login path: registration currently issues direct token; SEC-005 lifecycle remains separate.* [Editable PlantUML source](../04-System-Design/Diagrams/password-otp-sequence-dark.puml).
 
 ### OmniDesk • Gmail synchronization and failure invariant
 
-![OmniDesk • Gmail synchronization and failure invariant](../04-System-Design/Diagrams/gmail-sync-sequence-dark.svg)
+[View OmniDesk • Gmail synchronization and failure invariant](../04-System-Design/Diagrams/gmail-sync-sequence-dark.svg) · [Diagram context](../04-System-Design/02-%28LLD%29-Low-Level-Design.md)
 
 *Source-backed cursor/snapshot/dedup behavior; no provider write path.* [Editable PlantUML source](../04-System-Design/Diagrams/gmail-sync-sequence-dark.puml).
 
 ### OmniDesk • owner-scoped Telegram runtime sequence
 
-![OmniDesk • owner-scoped Telegram runtime sequence](../04-System-Design/Diagrams/telegram-runtime-sequence-dark.svg)
+[View OmniDesk • owner-scoped Telegram runtime sequence](../04-System-Design/Diagrams/telegram-runtime-sequence-dark.svg) · [Diagram context](../04-System-Design/02-%28LLD%29-Low-Level-Design.md)
 
 *Source-backed per-user authorization/history/media boundary; provider sends excluded.* [Editable PlantUML source](../04-System-Design/Diagrams/telegram-runtime-sequence-dark.puml).

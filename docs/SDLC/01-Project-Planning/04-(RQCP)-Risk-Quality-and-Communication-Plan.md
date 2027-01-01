@@ -65,6 +65,6 @@ Update risk registers when likelihood/impact/control evidence changes; retain hi
 
 ### OmniDesk • milestone and release gates
 
-![OmniDesk • milestone and release gates](Diagrams/milestone-gates-dark.svg)
+[View OmniDesk • milestone and release gates](Diagrams/milestone-gates-dark.svg) · [Diagram context](03-%28SBP%29-Schedule-and-Budget-Plan.md)
 
 *Milestones are outcomes, not fixed dates or a waterfall.* [Editable PlantUML source](Diagrams/milestone-gates-dark.puml).

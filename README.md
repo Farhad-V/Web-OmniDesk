@@ -28,24 +28,24 @@ OmniDesk is a unified communication workspace integrating Gmail and Telegram in 
 
 ## UML architecture
 
-![UML deployment diagram: development host, execution environments, artifacts and external services](docs/SDLC/04-System-Design/Diagrams/uml-deployment-dark.svg)
+[View UML deployment diagram: development host, execution environments, artifacts and external services](docs/SDLC/04-System-Design/Diagrams/uml-deployment-dark.svg) · [Diagram context](docs/SDLC/04-System-Design/01-%28HLD%29-High-Level-Design.md)
 
 [Editable PlantUML](docs/SDLC/04-System-Design/Diagrams/uml-deployment.puml) · [Deployment design](docs/SDLC/04-System-Design/Evidence/deployment-architecture.md) · [Development setup](backend/README.md)
 
-![UML component diagram: React, REST interface, Laravel controllers, persistence and adapters](docs/SDLC/04-System-Design/Diagrams/uml-component-dark.svg)
+[Earlier formal UML model: UML component diagram: React, REST interface, Laravel controllers, persistence and adapters](docs/SDLC/04-System-Design/Diagrams/uml-component-dark.svg) · [Current design view](docs/SDLC/04-System-Design/01-%28HLD%29-High-Level-Design.md)
 
 [Editable PlantUML](docs/SDLC/04-System-Design/Diagrams/uml-component.puml) · [Component design](docs/SDLC/04-System-Design/Evidence/component-diagram.md) · [API routes](backend/routes/api.php)
 
-![UML sequence diagram: authenticated Gmail page synchronization with loop and alternatives](docs/SDLC/04-System-Design/Diagrams/uml-gmail-sequence-dark.svg)
+[Earlier formal UML model: UML sequence diagram: authenticated Gmail page synchronization with loop and alternatives](docs/SDLC/04-System-Design/Diagrams/uml-gmail-sequence-dark.svg) · [Current design view](docs/SDLC/04-System-Design/02-%28LLD%29-Low-Level-Design.md)
 
 [Editable PlantUML](docs/SDLC/04-System-Design/Diagrams/uml-gmail-sequence.puml) · [Synchronization service](backend/app/Services/GmailMessageSyncService.php) · [Pre-release evidence](docs/SDLC/07-Deployment-Release/Release-History/v1.0.0-mvp.2.md)
 
-The SVG previews are hand-authored UML drawings; their corresponding PlantUML sources are editable textual views. [Previous architecture overview illustrations](docs/SDLC/04-System-Design/Diagrams/) remain available.
+Each formal UML visual links to its specialized engineering context and editable PlantUML source. Earlier formal views remain available for historical comparison. [Previous architecture overview illustrations](docs/SDLC/04-System-Design/Diagrams/) remain available.
 
 
 ## Design system
 
-![OmniDesk light/dark palette, typography and status states](docs/prototype/design-system.svg)
+[View OmniDesk light/dark palette, typography and status states](docs/prototype/design-system.svg) · [Diagram context](docs/SDLC/04-System-Design/04-%28UI%29-User-Interface-Design.md)
 
 [Design guide](DESIGN.md) · [Application design tokens](frontend/src/index.css)
 

@@ -43,7 +43,7 @@ Candidate/previous SHA, approved environment, time/owner, change/migration revie
 
 ### OmniDesk • controlled production release and rollback
 
-![OmniDesk • controlled production release and rollback](diagrams/release-rollback-gates-dark.svg)
+[View OmniDesk • controlled production release and rollback](diagrams/release-rollback-gates-dark.svg) · [Diagram context](02-%28RP%29-Release-Planning.md)
 
 *Planned procedure only; no production actions performed.* [Editable PlantUML source](diagrams/release-rollback-gates-dark.puml).
 

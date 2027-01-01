@@ -11,8 +11,8 @@ This phase contains the canonical numbered deliverables below. Project-specific 
 
 [Release-History](Release-History/) preserves the actual pre-release records and upgrade/rollback notes. No production go-live has been recorded.
 
-## Phase diagram
+## Diagram reference
 
-![Representative deployment release diagram](diagrams/deployment-architecture.svg)
+[View Representative deployment release diagram](diagrams/deployment-architecture.svg) · [Diagram context](01-%28PP%29-Production-Preparation.md)
 
 [SDLC map](../README.md) · [Deliverables index](../DELIVERABLES.md) · [Documentation home](../../README.md)

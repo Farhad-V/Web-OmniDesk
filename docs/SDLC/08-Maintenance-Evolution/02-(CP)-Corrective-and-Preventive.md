@@ -38,12 +38,12 @@ Frequency and operator are not established until real deployment owner approves 
 
 ### OmniDesk • incident classification and recovery
 
-![OmniDesk • incident classification and recovery](diagrams/incident-response-workflow-dark.svg)
+[View OmniDesk • incident classification and recovery](diagrams/incident-response-workflow-dark.svg) · [Diagram context](03-%28SI%29-Support-and-Incidents.md)
 
 *Proposed process; illustrative scenarios are not real production incidents.* [Editable PlantUML source](diagrams/incident-response-workflow-dark.puml).
 
 ### OmniDesk • controlled change and improvement states
 
-![OmniDesk • controlled change and improvement states](diagrams/adaptive-improvement-lifecycle-dark.svg)
+[View OmniDesk • controlled change and improvement states](diagrams/adaptive-improvement-lifecycle-dark.svg) · [Diagram context](04-%28AI%29-Adaptive-and-Improvements.md)
 
 *Proposed improvement governance; original PB/SEC status remains authoritative.* [Editable PlantUML source](diagrams/adaptive-improvement-lifecycle-dark.puml).

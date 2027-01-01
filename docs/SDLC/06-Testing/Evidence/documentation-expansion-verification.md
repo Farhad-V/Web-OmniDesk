@@ -2,6 +2,8 @@
 
 **Baseline:** `9b61465e9b20e3a16413befa60a276a6e6737093` (main, January 1, 2027). This is documentation acceptance evidence; not production sign-off.
 
+> This record describes the expansion baseline before the later diagram-ownership review. See the [diagram ownership and restyling audit](diagram-ownership-and-restyling.md) for the current placement and visual inventory.
+
 ## Canonical deliverable inventory
 
 Word counts are simple whitespace-based counts including Markdown table cells; section counts count level-two headings. UML references count newly added editable PlantUML models rendered to SVG. These measurements establish coverage, not an independent approval of engineering or production readiness.

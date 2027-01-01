@@ -33,7 +33,7 @@ No monitoring platform, SLA, baseline threshold, production RPO/RTO or alert des
 
 ### OmniDesk • protected backup and restore drill
 
-![OmniDesk • protected backup and restore drill](../07-Deployment-Release/diagrams/protected-backup-recovery-dark.svg)
+[View OmniDesk • protected backup and restore drill](../07-Deployment-Release/diagrams/protected-backup-recovery-dark.svg) · [Diagram context](../07-Deployment-Release/03-%28PR%29-Production-Release.md)
 
 *Proposal only: backup policy, RPO/RTO and restore evidence unresolved.* [Editable PlantUML source](../07-Deployment-Release/diagrams/protected-backup-recovery-dark.puml).
 

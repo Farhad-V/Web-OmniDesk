@@ -47,12 +47,12 @@ An offline demo on GitHub Pages is a showcase with fictional identity and no API
 
 ### OmniDesk • proposed production deployment
 
-![OmniDesk • proposed production deployment](diagrams/proposed-deployment-uml-dark.svg)
+[View OmniDesk • proposed production deployment](diagrams/proposed-deployment-uml-dark.svg) · [Diagram context](01-%28PP%29-Production-Preparation.md)
 
 *Proposed only; host, service manager, data protection and acceptance require approval.* [Editable PlantUML source](diagrams/proposed-deployment-uml-dark.puml).
 
 ### OmniDesk • controlled production release and rollback
 
-![OmniDesk • controlled production release and rollback](diagrams/release-rollback-gates-dark.svg)
+[View OmniDesk • controlled production release and rollback](diagrams/release-rollback-gates-dark.svg) · [Diagram context](02-%28RP%29-Release-Planning.md)
 
 *Planned procedure only; no production actions performed.* [Editable PlantUML source](diagrams/release-rollback-gates-dark.puml).

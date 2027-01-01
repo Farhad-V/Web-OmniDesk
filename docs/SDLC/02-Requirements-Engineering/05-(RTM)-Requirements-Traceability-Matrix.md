@@ -99,7 +99,7 @@ Current SPR-021 is tested and SEC-004 recorded complete; other listed controls r
 
 New or changed requirement must retain unique ID, origin, priority, current acceptance, source/PR, verified test and evidence or explicit pending state. Reevaluate after provider/architecture change. A missing acceptance row remains a gap; don't assign a pass to an unexecuted production scenario. Release owner approves any change of disposition with evidence.
 
-![Engineering traceability model](Diagrams/traceability.svg)
+[View Engineering traceability model](Diagrams/traceability.svg) · [Diagram context](../01-Project-Planning/Evidence/Project-Management/traceability.md)
 
 ## Source evidence and traceability
 

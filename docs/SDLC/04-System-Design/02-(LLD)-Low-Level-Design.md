@@ -41,7 +41,7 @@ All paths have the Laravel `/api` prefix; the design proposal `/api/v1` is not c
 
 ## Current schema and invariants
 
-![Existing conceptual ERD; actual migrations described below](Diagrams/data-model-and-erd.svg)
+[View Existing conceptual ERD; actual migrations described below](Diagrams/data-model-and-erd.svg) · [Diagram context](Evidence/data-model-and-erd.md)
 
 | Current table / store | Key fields / relationship / constraint | Integrity and protection |
 | --- | --- | --- |
@@ -56,7 +56,7 @@ The conceptual ERD includes potential labels/synchronization entities; current m
 
 ## Sequence, state and error handling
 
-![Formal UML Gmail synchronization sequence](Diagrams/uml-gmail-sequence-dark.svg)
+[Earlier formal UML model: Formal UML Gmail synchronization sequence](Diagrams/uml-gmail-sequence-dark.svg) · [Current design view](02-%28LLD%29-Low-Level-Design.md)
 
 1. Auth validates password/CAPTCHA; OTP challenge 64-char random, six-digit hashed code; active challenge tied to user/account fingerprint under lock, expiry 600s, five wrong attempts, resend 60s. Password change invalidates challenge. Successful verification deletes challenge and issues token. Registration currently creates token directly (SEC-005 lifecycle gap).
 2. Gmail authorizes explicit read scope; callback validates state and account identity; own provider connection resolves token, refreshes when needed. Full sync snapshots/paginates; incremental history cursor advances only after processed success. Idempotent keys and deletion recompute thread metadata. Failure leaves cursor/snapshot and user receives safe feedback.
@@ -79,7 +79,7 @@ Cross-user access never derived from provider ID alone; check current user's con
 
 ### OmniDesk • current core domain and provider boundary
 
-![OmniDesk • current core domain and provider boundary](../03-System-Analysis/Diagrams/current-domain-class-dark.svg)
+[View OmniDesk • current core domain and provider boundary](../03-System-Analysis/Diagrams/current-domain-class-dark.svg) · [Diagram context](../03-System-Analysis/03-%28PDM%29-Process-and-Data-Models.md)
 
 *Source-backed current migration/model relationships, not a future conceptual schema.* [Editable PlantUML source](../03-System-Analysis/Diagrams/current-domain-class-dark.puml).
 

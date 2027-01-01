@@ -60,6 +60,6 @@ Validate with actual executable behaviors and historical release results. Revisi
 
 ### OmniDesk • provider connection state model
 
-![OmniDesk • provider connection state model](Diagrams/provider-connection-state-dark.svg)
+[View OmniDesk • provider connection state model](Diagrams/provider-connection-state-dark.svg) · [Diagram context](03-%28PDM%29-Process-and-Data-Models.md)
 
 *Conceptual state abstraction; Gmail and Telegram use provider-specific actual states.* [Editable PlantUML source](Diagrams/provider-connection-state-dark.puml).

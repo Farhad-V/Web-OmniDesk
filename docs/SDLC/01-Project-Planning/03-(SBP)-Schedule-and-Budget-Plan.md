@@ -17,7 +17,7 @@ Sprints are assigned progressively from prioritized backlog and do not have a gu
 
 ## Milestone plan and evidence boundary
 
-![Milestone timeline from original planning](Diagrams/milestone-timeline.svg)
+[View Milestone timeline from original planning](Diagrams/milestone-timeline.svg) · [Diagram context](Evidence/Project-Management/milestone-timeline.md)
 
 | Work sequencing gate | Evidence of readiness | Next gate |
 | --- | --- | --- |

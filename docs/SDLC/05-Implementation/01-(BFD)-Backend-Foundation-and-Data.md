@@ -70,7 +70,7 @@ Windows equivalent in backend README uses `Copy-Item` and `vendor\bin\pint.bat -
 
 ### OmniDesk • implementation component and trust boundaries
 
-![OmniDesk • implementation component and trust boundaries](../04-System-Design/Diagrams/runtime-components-dark.svg)
+[View OmniDesk • implementation component and trust boundaries](../04-System-Design/Diagrams/runtime-components-dark.svg) · [Diagram context](../04-System-Design/01-%28HLD%29-High-Level-Design.md)
 
 *Current source topology; deployment infrastructure not established.* [Editable PlantUML source](../04-System-Design/Diagrams/runtime-components-dark.puml).
 
