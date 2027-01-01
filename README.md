@@ -1,18 +1,18 @@
 # OmniDesk
 
-[**Open the interactive prototype**](https://farhad-v.github.io/Web-OmniDesk/) · [Mobile preview](docs/prototype/mobile-dark.webp) · [Walkthrough](docs/prototype/README.md)
+## Interactive Prototype / Demo
 
-### Prototype preview — sign in
+[**Open live Interactive Prototype / Demo**](https://farhad-v.github.io/Web-OmniDesk/)
 
-[![Fictional OmniDesk sign-in screen in light mode](docs/prototype/login-light.webp)](docs/prototype/login-light.webp)
+[![OmniDesk interactive demo — populated Gmail workspace](docs/prototype/gmail-light.webp)](https://farhad-v.github.io/Web-OmniDesk/)
 
-### Prototype preview — communication workspace
+*Click the preview above to open the live interactive prototype.* Select the sample account, tick the simulated security check and enter the displayed verification code (`246810`).
 
-| Gmail workspace (light) | Telegram conversation (dark) |
-| --- | --- |
-| [![Fictional Gmail conversation workspace](docs/prototype/gmail-light.webp)](docs/prototype/gmail-light.webp) | [![Fictional read-only Telegram conversation](docs/prototype/telegram-dark.webp)](docs/prototype/telegram-dark.webp) |
+[![OmniDesk interactive demo — sign-in screen](docs/prototype/login-light.webp)](https://farhad-v.github.io/Web-OmniDesk/)
 
-The screenshots are captured from the browser-only prototype with fictional accounts and messages; no live provider data or production deployment is shown.
+[Telegram screenshot](docs/prototype/telegram-dark.webp) · [Mobile screenshot](docs/prototype/mobile-dark.webp) · [Prototype walkthrough](docs/prototype/README.md)
+
+The browser-only demo uses the application's actual CSS and bundled font, fictional messages, and generated sample avatars. Explore login, registration, Gmail and Telegram connection states, search/filter, message detail/history and logout without accessing real accounts. It is not production deployment.
 
 ![Technologies: PHP, Laravel, React, TypeScript, PostgreSQL, REST API, OAuth 2.0, Gmail API, Telegram TDLib, Python, CSS, Vite, PHPUnit, Vitest, GitHub Actions](docs/prototype/technology-badges.svg)
 
@@ -42,11 +42,6 @@ OmniDesk is a unified communication workspace integrating Gmail and Telegram in 
 
 The SVG previews are hand-authored UML drawings; their corresponding PlantUML sources are editable textual views. [Previous architecture overview illustrations](docs/SDLC/04-System-Design/Diagrams/) remain available.
 
-## Interactive prototype
-
-[Open the hosted interactive demo](https://farhad-v.github.io/Web-OmniDesk/) · [Login preview](docs/prototype/login-light.webp) · [Run instructions](docs/prototype/README.md) · [Mobile preview](docs/prototype/mobile-dark.webp)
-
-The prototype uses the application's actual CSS and bundled font with fictional records and generated sample avatars. Explore login and verification, registration, Gmail and Telegram connection states, search/filter, message detail/history, and logout without accessing accounts or contacting providers. The GitHub Pages demo is static, not a production deployment.
 
 ## Design system
 

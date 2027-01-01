@@ -1,6 +1,12 @@
 # OmniDesk interactive prototype
 
-[Open the hosted demo](https://farhad-v.github.io/Web-OmniDesk/) · [Login preview](login-light.webp) · [Gmail workspace](gmail-light.webp) · [Telegram workspace](telegram-dark.webp) · [Mobile preview](mobile-dark.webp)
+[**Open live Interactive Prototype / Demo**](https://farhad-v.github.io/Web-OmniDesk/)
+
+[![OmniDesk populated Gmail workspace — click to launch interactive demo](gmail-light.webp)](https://farhad-v.github.io/Web-OmniDesk/)
+
+[![OmniDesk sample login — click to launch interactive demo](login-light.webp)](https://farhad-v.github.io/Web-OmniDesk/)
+
+Click either preview or the link above to open the actual interactive demo. For visual reference only: [Telegram screenshot](telegram-dark.webp) · [Mobile screenshot](mobile-dark.webp).
 
 This static, fictional demonstration uses OmniDesk's actual CSS and bundled Space Grotesk font. All data is in memory; reload restores it. No provider connections, credentials, API requests, account changes, or message sending occur. All portraits are generated fictional illustrations and do not depict the people named in sample data.
 
