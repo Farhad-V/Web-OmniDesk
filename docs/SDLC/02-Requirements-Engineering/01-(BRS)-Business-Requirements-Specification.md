@@ -33,6 +33,10 @@ BO identifiers are this document's cross-reference labels, not replacement stake
 - Product success depends on real-provider acceptance under approved environments in addition to synthetic demonstrations. Technical completeness cannot be inferred from docs, POC or one historical dev session.
 - Production business readiness includes capacity, secure deployment, privacy lifecycle, recovery and accountability. Record owner approval; current gate M5 remains open.
 
+[View OmniDesk • charter and scope boundaries](../01-Project-Planning/Diagrams/charter-stakeholder-scope-dark.svg) · [Diagram context](../01-Project-Planning/01-%28PC%29-Project-Charter.md)
+
+*Current V1 scope; dashed item is explicitly excluded.* [Editable PlantUML source](../01-Project-Planning/Diagrams/charter-stakeholder-scope-dark.puml).
+
 ## Business requirement validation and change
 
 Trace objectives to SN/FR/NFR/SPR/IR and AC IDs; use owner review before adding capability. Acceptance evidence must distinguish actual release, candidate, pending item and static sample. When an external policy removes capability, revisit objective and risks rather than promising unsupported functionality.
@@ -42,11 +46,3 @@ Trace objectives to SN/FR/NFR/SPR/IR and AC IDs; use owner review before adding 
 - [Scope](../01-Project-Planning/Evidence/Project-Definition/project-scope.md)
 - [Project success criteria](../01-Project-Planning/Evidence/Project-Definition/project-success-criteria.md)
 - [Stakeholder catalog](Evidence/stakeholder-needs.md)
-
-## Dark-mode UML views
-
-### OmniDesk • charter and scope boundaries
-
-[View OmniDesk • charter and scope boundaries](../01-Project-Planning/Diagrams/charter-stakeholder-scope-dark.svg) · [Diagram context](../01-Project-Planning/01-%28PC%29-Project-Charter.md)
-
-*Current V1 scope; dashed item is explicitly excluded.* [Editable PlantUML source](../01-Project-Planning/Diagrams/charter-stakeholder-scope-dark.puml).

@@ -21,6 +21,10 @@ Verify migration and ownership behaviors against current tests, not by reading t
 | Python/TDLib | external Python adapter/runtime path and configured process timeout | Python unittest; development provider evidence, target installation pending |
 | Auth/mail | Sanctum bearer, CAPTCHA config, mail delivery transport required for OTP | authentication and CAPTCHA tests; no live mail exercised by docs |
 
+[View OmniDesk • implementation component and trust boundaries](../04-System-Design/Diagrams/runtime-components-dark.svg) · [Diagram context](../04-System-Design/01-%28HLD%29-High-Level-Design.md)
+
+*Current source topology; deployment infrastructure not established.* [Editable PlantUML source](../04-System-Design/Diagrams/runtime-components-dark.puml).
+
 ## Database migration inventory
 
 | Migration family | Observable structure |
@@ -57,6 +61,10 @@ Windows equivalent in backend README uses `Copy-Item` and `vendor\bin\pint.bat -
 
 ![Current source/verification seams](Diagrams/implementation-evidence-map.svg)
 
+![OmniDesk • local backend foundation and verification](Diagrams/backend-implementation-flow-dark.svg)
+
+*Developer environment only; no commands target production.* [Editable PlantUML source](Diagrams/backend-implementation-flow-dark.puml).
+
 ## Source evidence and traceability
 
 - [Composer manifest](../../../backend/composer.json)
@@ -65,17 +73,3 @@ Windows equivalent in backend README uses `Copy-Item` and `vendor\bin\pint.bat -
 - [Migrations](../../../backend/database/migrations/0001_01_01_000000_create_users_table.php)
 - [CI workflow](../../../.github/workflows/ci.yml)
 - [Implementation evidence](Evidence/implementation-overview.md)
-
-## Dark-mode UML views
-
-### OmniDesk • implementation component and trust boundaries
-
-[View OmniDesk • implementation component and trust boundaries](../04-System-Design/Diagrams/runtime-components-dark.svg) · [Diagram context](../04-System-Design/01-%28HLD%29-High-Level-Design.md)
-
-*Current source topology; deployment infrastructure not established.* [Editable PlantUML source](../04-System-Design/Diagrams/runtime-components-dark.puml).
-
-### OmniDesk • local backend foundation and verification
-
-![OmniDesk • local backend foundation and verification](Diagrams/backend-implementation-flow-dark.svg)
-
-*Developer environment only; no commands target production.* [Editable PlantUML source](Diagrams/backend-implementation-flow-dark.puml).

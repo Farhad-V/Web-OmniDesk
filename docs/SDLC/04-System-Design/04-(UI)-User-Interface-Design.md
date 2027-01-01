@@ -28,6 +28,8 @@ Use the canonical CSS and design system rather than inventing new visual variant
 
 Typography is local Space Grotesk (300–700, bundled font license) with system fallback. Root/body min-width 320px; consistent box sizing, visible three-pixel focus outline and reduced-motion support. Semantic token use should preserve readability, not promise a conformance grade. Use actual CSS classes (`hero-authentication`, `gmail-panel`, `conversation-list`, `telegram-layout`, `inbox-telemetry`) rather than unrelated style libraries.
 
+![Actual design-system illustration](../../prototype/design-system.svg)
+
 ## Component visual contract
 
 | Surface | Required state variants | Layout/accessibility guidance |
@@ -38,11 +40,13 @@ Typography is local Space Grotesk (300–700, bundled font license) with system 
 | Telegram chat and media | history pending/loading, partial failure, photo/video/voice controls, unsupported/read-only | no auto-send or autoplay; preserve accessible labels |
 | Telemetry/filter | loaded/unread counts, filter collapsed/expanded, theme/motion | counts correspond only to current loaded view; avoid color-only distinction |
 
-![Actual design-system illustration](../../prototype/design-system.svg)
-
 [![Live demo login light](../../prototype/login-light.webp)](https://farhad-v.github.io/Web-OmniDesk/)
 
 [![Live demo Telegram dark](../../prototype/telegram-dark.webp)](https://farhad-v.github.io/Web-OmniDesk/)
+
+[View OmniDesk • user-facing navigation and feedback states](Diagrams/ui-navigation-state-dark.svg) · [Diagram context](03-%28UX%29-User-Experience-Design.md)
+
+*Current runtime plus fixture journey; no send state in V1.* [Editable PlantUML source](Diagrams/ui-navigation-state-dark.puml).
 
 ## Visual review criteria
 
@@ -57,11 +61,3 @@ Verify 320/390px and desktop with both themes; text wrapping, labels, contrast, 
 - [Login preview](../../prototype/login-light.webp)
 - [Gmail workspace](../../prototype/gmail-light.webp)
 - [Telegram workspace](../../prototype/telegram-dark.webp)
-
-## Dark-mode UML views
-
-### OmniDesk • user-facing navigation and feedback states
-
-[View OmniDesk • user-facing navigation and feedback states](Diagrams/ui-navigation-state-dark.svg) · [Diagram context](03-%28UX%29-User-Experience-Design.md)
-
-*Current runtime plus fixture journey; no send state in V1.* [Editable PlantUML source](Diagrams/ui-navigation-state-dark.puml).

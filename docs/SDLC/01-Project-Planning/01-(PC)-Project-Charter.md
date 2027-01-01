@@ -36,6 +36,10 @@ People who alternate between email and messages lose context, perform repeated s
 | Provider | Own upstream OAuth/Telegram policies, rate limits and permission controls | External dependency; no provider endorsement implied |
 | Reviewer | Review reproducibility, traceability, quality and evidence | Documentation map, actual source, automated checks |
 
+![OmniDesk • charter and scope boundaries](Diagrams/charter-stakeholder-scope-dark.svg)
+
+*Current V1 scope; dashed item is explicitly excluded.* [Editable PlantUML source](Diagrams/charter-stakeholder-scope-dark.puml).
+
 ## Success and acceptance criteria
 
 | Deliverable target | Evidence needed | Current state |
@@ -56,11 +60,3 @@ Accept new business scope only via a traceable requirement/backlog item with sec
 - [Goals and objectives](Evidence/Project-Definition/project-goals-and-objectives.md)
 - [Stakeholders](Evidence/Project-Definition/stakeholders-and-external-systems.md)
 - [Historical release record](../07-Deployment-Release/Release-History/v1.0.0-mvp.2.md)
-
-## Dark-mode UML views
-
-### OmniDesk • charter and scope boundaries
-
-![OmniDesk • charter and scope boundaries](Diagrams/charter-stakeholder-scope-dark.svg)
-
-*Current V1 scope; dashed item is explicitly excluded.* [Editable PlantUML source](Diagrams/charter-stakeholder-scope-dark.puml).

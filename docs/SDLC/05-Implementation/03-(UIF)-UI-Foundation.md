@@ -25,6 +25,10 @@ Run frontend CI and targeted interaction tests to verify build/quality rather th
 
 Manifest declares React/ReactDOM ^19.2.8, TypeScript ~6.0.2, Vite ^8.2.2, Vitest ^5.0.0 and ESLint ^10.9.0. Use locked dependency versions in `package-lock.json`; CI installs Node 24 rather than relying on random system Node.
 
+![OmniDesk • frontend modules and interaction boundaries](Diagrams/frontend-modules-dark.svg)
+
+*Source-backed React modules; static prototype does not call application API.* [Editable PlantUML source](Diagrams/frontend-modules-dark.puml).
+
 ## Developer workflow and build acceptance
 
 From repository root in isolated checkout (no live provider requests required):
@@ -45,6 +49,10 @@ VITE_API_PROXY_TARGET=http://127.0.0.1:18001 npm run dev
 
 Auth API result at password step is a challenge not a normal token; registration currently returns token. Client invalidates token/UI session after 401 and clears it even when logout fails. Provider routing should ensure stale responses never replace current selection; telemetry reflects loaded sample/view. Static `docs/prototype` imports actual CSS but has no external API or real accounts; browser smoke test separate from React/Vitest. Current CI (baseline) 57 frontend tests across six files; exact run linked in Testing. Additional user/assistive-tech and production provider browser acceptance pending.
 
+[View OmniDesk • user-facing navigation and feedback states](../04-System-Design/Diagrams/ui-navigation-state-dark.svg) · [Diagram context](../04-System-Design/03-%28UX%29-User-Experience-Design.md)
+
+*Current runtime plus fixture journey; no send state in V1.* [Editable PlantUML source](../04-System-Design/Diagrams/ui-navigation-state-dark.puml).
+
 ## Source evidence and traceability
 
 - [Frontend manifest](../../../frontend/package.json)
@@ -53,17 +61,3 @@ Auth API result at password step is a challenge not a normal token; registration
 - [Style implementation](../../../frontend/src/App.css)
 - [Prototype](../../prototype/README.md)
 - [Build evidence](Evidence/Deliverables/02-Verification/BUILD-AND-VERIFICATION.md)
-
-## Dark-mode UML views
-
-### OmniDesk • user-facing navigation and feedback states
-
-[View OmniDesk • user-facing navigation and feedback states](../04-System-Design/Diagrams/ui-navigation-state-dark.svg) · [Diagram context](../04-System-Design/03-%28UX%29-User-Experience-Design.md)
-
-*Current runtime plus fixture journey; no send state in V1.* [Editable PlantUML source](../04-System-Design/Diagrams/ui-navigation-state-dark.puml).
-
-### OmniDesk • frontend modules and interaction boundaries
-
-![OmniDesk • frontend modules and interaction boundaries](Diagrams/frontend-modules-dark.svg)
-
-*Source-backed React modules; static prototype does not call application API.* [Editable PlantUML source](Diagrams/frontend-modules-dark.puml).

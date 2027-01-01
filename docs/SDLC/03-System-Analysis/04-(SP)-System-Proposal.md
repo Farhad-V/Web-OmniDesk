@@ -35,6 +35,12 @@ Alternative decisions and tradeoffs belong in system design; do not interpret a 
 
 Current interpretation: OQ-001 sending remains outside V1. OQ-002 selected TDLib with historical validation; production runtime acceptance separate. OQ-004/005/006/007/008 retention, sync frequency, feature mapping, exact performance measurement and deletion policy require explicit design/operational decisions. Existing Gmail/Telegram behavior provides a concrete baseline, not universal provider parity.
 
+## Proposed system evolution
+
+![Proposed system evolution and decision boundaries](Diagrams/proposed-system-evolution-dark.svg)
+
+*Current baseline feeds proposed policy and measured behavior decisions. The conditional hardening target requires verified controls and approval; no deployment or provider expansion is claimed.* [Editable PlantUML source](Diagrams/proposed-system-evolution-dark.puml).
+
 ## Proposed scope, architectural constraints and success
 
 | Recommendation | Rationale | Acceptance / decision boundary |
@@ -44,6 +50,10 @@ Current interpretation: OQ-001 sending remains outside V1. OQ-002 selected TDLib
 | Keep read-only V1 | Reduce risk of unauthorized write/send and broad permissions | No send endpoint or UI, deferred decisions visible |
 | Prefer incremental Gmail synchronization | Avoid repeated full scans; preserve cursor consistency | Current integration tests and failure recovery |
 | Stage production hardening | Sensitive data and operations demand approved target | M5 acceptance; TLS, secrets, monitoring, restore and release gates unresolved |
+
+[View OmniDesk • provider connection state model](Diagrams/provider-connection-state-dark.svg) · [Diagram context](03-%28PDM%29-Process-and-Data-Models.md)
+
+*Conceptual state abstraction; Gmail and Telegram use provider-specific actual states.* [Editable PlantUML source](Diagrams/provider-connection-state-dark.puml).
 
 ## Proposal validation and alternatives trigger
 
@@ -55,11 +65,3 @@ Validate with actual executable behaviors and historical release results. Revisi
 - [Business rules](Evidence/business-rules-catalog.md)
 - [System analysis](Evidence/system-analysis-overview.md)
 - [Technology design decisions](../04-System-Design/Evidence/technology-decisions-summary.md)
-
-## Dark-mode UML views
-
-### OmniDesk • provider connection state model
-
-[View OmniDesk • provider connection state model](Diagrams/provider-connection-state-dark.svg) · [Diagram context](03-%28PDM%29-Process-and-Data-Models.md)
-
-*Conceptual state abstraction; Gmail and Telegram use provider-specific actual states.* [Editable PlantUML source](Diagrams/provider-connection-state-dark.puml).

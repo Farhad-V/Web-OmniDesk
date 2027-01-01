@@ -38,6 +38,14 @@ The active acceptance catalog is reproduced with exact AC IDs in the SRS. The ma
 
 Historical omitted AC-011/012/013/014/016 are not active criteria and not reintroduced. Provider sending remains out of V1. AC cases map to acceptance criteria, not invented test counts. See [exact CI evidence](01-%28PI%29-Planning-and-Integration.md) and [RTM](../02-Requirements-Engineering/05-%28RTM%29-Requirements-Traceability-Matrix.md) for item-level current status.
 
+[View OmniDesk • password sign-in / OTP sequence](../04-System-Design/Diagrams/password-otp-sequence-dark.svg) · [Diagram context](../04-System-Design/02-%28LLD%29-Low-Level-Design.md)
+
+*Current login path: registration currently issues direct token; SEC-005 lifecycle remains separate.* [Editable PlantUML source](../04-System-Design/Diagrams/password-otp-sequence-dark.puml).
+
+[View OmniDesk • negative owner isolation test design](Diagrams/authorization-negative-sequence-dark.svg) · [Diagram context](03-%28PS%29-Performance-and-Security.md)
+
+*Existing ConversationApiTest and media/provider cases plus broader proposed matrix.* [Editable PlantUML source](Diagrams/authorization-negative-sequence-dark.puml).
+
 ## Proposed target-level end-to-end acceptance protocol (not yet executed)
 
 1. Record approved target, candidate SHA, configuration revision, test users A/B and rollback authorization; prepare sanitized test records and mail transport.
@@ -47,22 +55,6 @@ Historical omitted AC-011/012/013/014/016 are not active criteria and not reintr
 5. Cross-user attempts across all supported endpoints and media path guard; verify no content in error/logs. Check both themes/mobile and assistive technology; measure approved performance targets separately.
 6. Record expected vs actual, screenshots sanitized, defect IDs, disposition and sign-off owner/date. Block release on unresolved required security/privacy or failed acceptance. A static demo cannot complete these steps.
 
-## Dark-mode UML views
-
-### OmniDesk • password sign-in / OTP sequence
-
-[View OmniDesk • password sign-in / OTP sequence](../04-System-Design/Diagrams/password-otp-sequence-dark.svg) · [Diagram context](../04-System-Design/02-%28LLD%29-Low-Level-Design.md)
-
-*Current login path: registration currently issues direct token; SEC-005 lifecycle remains separate.* [Editable PlantUML source](../04-System-Design/Diagrams/password-otp-sequence-dark.puml).
-
-### OmniDesk • STLC integration and release acceptance
-
 [View OmniDesk • STLC integration and release acceptance](Diagrams/stlc-evidence-gates-dark.svg) · [Diagram context](01-%28PI%29-Planning-and-Integration.md)
 
 *Exact CI evidence is separate from pending production acceptance.* [Editable PlantUML source](Diagrams/stlc-evidence-gates-dark.puml).
-
-### OmniDesk • negative owner isolation test design
-
-[View OmniDesk • negative owner isolation test design](Diagrams/authorization-negative-sequence-dark.svg) · [Diagram context](03-%28PS%29-Performance-and-Security.md)
-
-*Existing ConversationApiTest and media/provider cases plus broader proposed matrix.* [Editable PlantUML source](Diagrams/authorization-negative-sequence-dark.puml).

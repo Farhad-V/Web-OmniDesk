@@ -69,19 +69,19 @@ skinparam sequenceDividerFontColor #E8F3FF
 skinparam responseMessageBelowArrow true
 title OmniDesk • incident classification and recovery
 start
-#1E4269:Intake sanitized symptom, SHA, target and time;
-#214D5B:Classify provider / auth / data / UI / environment;
+:Intake sanitized symptom, SHA, target and time; <<#1E4269>>
+:Classify provider / auth / data / UI / environment; <<#214D5B>>
 if (Suspected owner boundary or secret exposure?) then (yes)
- #563044:Contain affected scope and escalate authorized owner;
+ :Contain affected scope and escalate authorized owner; <<#563044>>
 else (no)
- #4D3D28:Investigate bounded failure and preserve existing data;
+ :Investigate bounded failure and preserve existing data; <<#4D3D28>>
 endif
-#3D3565:Approve targeted correction / rollback / restore;
-#214D5B:Reproduce with safe fixture and add regression;
+:Approve targeted correction / rollback / restore; <<#3D3565>>
+:Reproduce with safe fixture and add regression; <<#214D5B>>
 if (Health and scoped acceptance restored?) then (yes)
- #174A43:Record actual evidence, root cause, preventive backlog;
+ :Record actual evidence, root cause, preventive backlog; <<#174A43>>
 else (no)
- #563044:Escalate, keep affected path restricted;
+ :Escalate, keep affected path restricted; <<#563044>>
 endif
 stop
 caption Proposed process; illustrative scenarios are not real production incidents.

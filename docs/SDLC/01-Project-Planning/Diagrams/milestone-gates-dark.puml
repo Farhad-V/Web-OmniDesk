@@ -69,16 +69,16 @@ skinparam sequenceDividerFontColor #E8F3FF
 skinparam responseMessageBelowArrow true
 title OmniDesk • milestone and release gates
 start
-#174A43:M0 engineering foundation\nlockfiles, migration, CI;
-#214D5B:M1 identity and workspace\nowner scope;
-#1E4269:M2 Gmail integration\nOAuth, cursor, dedup;
-#1E4269:M3 unified read-only inbox\nsearch and ordered detail;
-#3D3565:M4 Telegram integration\nprivate TDLib runtime;
-#493A2B:M5 production hardening\nSEC controls, load, recovery;
+:M0 engineering foundation\nlockfiles, migration, CI; <<#174A43>>
+:M1 identity and workspace\nowner scope; <<#214D5B>>
+:M2 Gmail integration\nOAuth, cursor, dedup; <<#1E4269>>
+:M3 unified read-only inbox\nsearch and ordered detail; <<#1E4269>>
+:M4 Telegram integration\nprivate TDLib runtime; <<#3D3565>>
+:M5 production hardening\nSEC controls, load, recovery; <<#493A2B>>
 if (Target approvals and\nactual acceptance complete?) then (yes, future)
-  #174A43:Approved release decision\nrecord SHA and evidence;
+  :Approved release decision\nrecord SHA and evidence; <<#174A43>>
 else (not yet)
-  #563044:Block production release\nretain verified development state;
+  :Block production release\nretain verified development state; <<#563044>>
 endif
 stop
 caption Milestones are outcomes, not fixed dates or a waterfall.

@@ -91,17 +91,13 @@ The tables below reproduce the recorded source backlog; links retain original it
 
 For each candidate record purpose, requirement IDs, dependencies, scope/non-goals, testable acceptance, privacy/security considerations, estimate and readiness. Assign priority and sprint only in refinement/planning. Completed means source evidence supports the item's own acceptance, not current production status. Do not renumber retired IDs or reuse historical IDs; do not change source status just because docs or demo were enhanced.
 
+[View OmniDesk • requirement trace and backlog acceptance](Diagrams/traceability-decision-flow-dark.svg) · [Diagram context](05-%28RTM%29-Requirements-Traceability-Matrix.md)
+
+*Active IDs remain authoritative; historic or deferred IDs do not become features.* [Editable PlantUML source](Diagrams/traceability-decision-flow-dark.puml).
+
 ## Source evidence and traceability
 
 - [Canonical product backlog](../01-Project-Planning/Evidence/Project-Management/product-backlog.md)
 - [Backlog refinement](../01-Project-Planning/Evidence/Project-Management/backlog-refinement.md)
 - [Future scope](../01-Project-Planning/Evidence/Project-Management/future-scope.md)
 - [Milestone model](../01-Project-Planning/Evidence/Project-Management/milestones.md)
-
-## Dark-mode UML views
-
-### OmniDesk • requirement trace and backlog acceptance
-
-[View OmniDesk • requirement trace and backlog acceptance](Diagrams/traceability-decision-flow-dark.svg) · [Diagram context](05-%28RTM%29-Requirements-Traceability-Matrix.md)
-
-*Active IDs remain authoritative; historic or deferred IDs do not become features.* [Editable PlantUML source](Diagrams/traceability-decision-flow-dark.puml).

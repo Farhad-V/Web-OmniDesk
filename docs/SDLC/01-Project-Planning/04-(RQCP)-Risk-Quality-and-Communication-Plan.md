@@ -42,6 +42,10 @@ The preceding likelihood ratings are historical initial assessments. A fresh res
 | User experience | Authentication, empty/error, pagination, read-only and mobile/theme scenarios | UI tests; separate static prototype smoke |
 | Release | Approved target, load/restore, recovery/rollback and operational responsibility | Release plan and M5 gate; currently unresolved |
 
+[View OmniDesk • milestone and release gates](Diagrams/milestone-gates-dark.svg) · [Diagram context](03-%28SBP%29-Schedule-and-Budget-Plan.md)
+
+*Milestones are outcomes, not fixed dates or a waterfall.* [Editable PlantUML source](Diagrams/milestone-gates-dark.puml).
+
 ## Communication plan
 
 | Event | Information shared | Audience / channel | Escalation |
@@ -60,11 +64,3 @@ Update risk registers when likelihood/impact/control evidence changes; retain hi
 - [Security threat model](../03-System-Analysis/Evidence/security-threat-model-and-risk-register.md)
 - [Risk summary](Evidence/Deliverables/02-Risks/RISK-REGISTER.md)
 - [Sprint workflow](Evidence/Project-Management/sprint-workflow.md)
-
-## Dark-mode UML views
-
-### OmniDesk • milestone and release gates
-
-[View OmniDesk • milestone and release gates](Diagrams/milestone-gates-dark.svg) · [Diagram context](03-%28SBP%29-Schedule-and-Budget-Plan.md)
-
-*Milestones are outcomes, not fixed dates or a waterfall.* [Editable PlantUML source](Diagrams/milestone-gates-dark.puml).

@@ -36,10 +36,6 @@ The published prototype is browser-only. Prior #162 verified register/login/emai
 
 Record each new UX case with requirement ID, browser/build/viewport/theme, steps, expected vs actual, defect or pass and reviewer. Block release on inaccessible critical operation or privacy leakage; retest changed component and journey.
 
-## Dark-mode UML views
-
-### OmniDesk • UX acceptance scenario flow
-
 ![OmniDesk • UX acceptance scenario flow](Diagrams/ux-verification-flow-dark.svg)
 
 *Prototype smoke is fictional; actual runtime accessibility/provider acceptance remains separate.* [Editable PlantUML source](Diagrams/ux-verification-flow-dark.puml).

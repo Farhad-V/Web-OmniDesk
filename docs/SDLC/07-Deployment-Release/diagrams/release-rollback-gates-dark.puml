@@ -69,20 +69,20 @@ skinparam sequenceDividerFontColor #E8F3FF
 skinparam responseMessageBelowArrow true
 title OmniDesk • controlled production release and rollback
 start
-#1E4269:Confirm exact approved candidate / target / owner;
-#214D5B:Require green PR/main CI + reviewed security gates;
-#3D3565:Review migration, backup and isolated restore rehearsal;
+:Confirm exact approved candidate / target / owner; <<#1E4269>>
+:Require green PR/main CI + reviewed security gates; <<#214D5B>>
+:Review migration, backup and isolated restore rehearsal; <<#3D3565>>
 if (Go/no-go approval and\nevidence ready?) then (yes, future)
- #174A43:Stage pinned artifact with protected config;
- #1E4269:Run reviewed migration / activate owned services;
+ :Stage pinned artifact with protected config; <<#174A43>>
+ :Run reviewed migration / activate owned services; <<#1E4269>>
  if (Health, test login, owner scope\nand authorized provider smoke pass?) then (yes)
-  #174A43:Monitor baseline + handover, record actual release;
+  :Monitor baseline + handover, record actual release; <<#174A43>>
  else (no)
-  #563044:Stop promotion and preserve safe evidence;
-  #4D3D28:Approved rollback / compatible prior artifact\nor reviewed recovery plan;
+  :Stop promotion and preserve safe evidence; <<#563044>>
+  :Approved rollback / compatible prior artifact\nor reviewed recovery plan; <<#4D3D28>>
  endif
 else (not established)
- #563044:Block production deployment;
+ :Block production deployment; <<#563044>>
 endif
 stop
 caption Planned procedure only; no production actions performed.

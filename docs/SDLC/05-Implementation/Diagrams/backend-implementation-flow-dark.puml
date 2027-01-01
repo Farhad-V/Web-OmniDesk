@@ -69,20 +69,20 @@ skinparam sequenceDividerFontColor #E8F3FF
 skinparam responseMessageBelowArrow true
 title OmniDesk • local backend foundation and verification
 start
-#1E4269:Select isolated checkout + review lockfiles;
-#214D5B:Install Composer dependencies / PHP extensions;
-#3D3565:Prepare fresh local environment\nconfigure disposable PostgreSQL;
-#174A43:Generate fresh key only for new environment;
-#1E4269:Run migrations + inspect status;
+:Select isolated checkout + review lockfiles; <<#1E4269>>
+:Install Composer dependencies / PHP extensions; <<#214D5B>>
+:Prepare fresh local environment\nconfigure disposable PostgreSQL; <<#3D3565>>
+:Generate fresh key only for new environment; <<#174A43>>
+:Run migrations + inspect status; <<#1E4269>>
 if (Dependency / migration checks pass?) then (yes)
- #214D5B:Run Pint + PHPUnit + Python adapter tests;
+ :Run Pint + PHPUnit + Python adapter tests; <<#214D5B>>
  if (Tests pass?) then (yes)
-  #174A43:Record baseline SHA and execution evidence;
+  :Record baseline SHA and execution evidence; <<#174A43>>
  else (no)
-  #563044:Investigate isolated failure and retest;
+  :Investigate isolated failure and retest; <<#563044>>
  endif
 else (no)
- #563044:Stop; inspect configuration / schema;
+ :Stop; inspect configuration / schema; <<#563044>>
 endif
 stop
 caption Developer environment only; no commands target production.

@@ -11,6 +11,6 @@ This phase contains the canonical numbered deliverables below. Project-specific 
 
 ## Diagram reference
 
-[View Representative system analysis diagram](Diagrams/data-flow-diagram.svg) · [Diagram context](Evidence/data-flow-diagram.md)
+[Current system context](02-%28CSA%29-Current-System-Analysis.md) · [Current data flow and synchronization activity](03-%28PDM%29-Process-and-Data-Models.md) · [Proposed system evolution](04-%28SP%29-System-Proposal.md) · [Historical conceptual data flow](Evidence/data-flow-diagram.md)
 
 [SDLC map](../README.md) · [Deliverables index](../DELIVERABLES.md) · [Documentation home](../../README.md)

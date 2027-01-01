@@ -54,13 +54,42 @@ All paths have the Laravel `/api` prefix; the design proposal `/api/v1` is not c
 
 The conceptual ERD includes potential labels/synchronization entities; current migrations use JSON labels and connection sync state, not independent implemented Label/Synchronization tables. Data deletion/recovery needs approved lifecycle; nullable external IDs and provider-specific inputs should not be inferred as universal integrity guarantees beyond tested behavior.
 
+![Current physical core persistence ERD](Diagrams/current-physical-core-erd-dark.svg)
+
+*Migration-backed schema for the five application core tables; utility/framework stores and the private TDLib runtime are not represented as core relational entities. Sanctum token association is polymorphic, not a database-enforced foreign key.* [Editable PlantUML source](Diagrams/current-physical-core-erd-dark.puml).
+
+[View OmniDesk • current core domain and provider boundary](../03-System-Analysis/Diagrams/current-domain-class-dark.svg) · [Diagram context](../03-System-Analysis/03-%28PDM%29-Process-and-Data-Models.md)
+
+*Source-backed current migration/model relationships, not a future conceptual schema.* [Editable PlantUML source](../03-System-Analysis/Diagrams/current-domain-class-dark.puml).
+
 ## Sequence, state and error handling
 
-[Earlier formal UML model: Formal UML Gmail synchronization sequence](Diagrams/uml-gmail-sequence-dark.svg) · [Current design view](02-%28LLD%29-Low-Level-Design.md)
+[Earlier formal UML model: Formal UML Gmail synchronization sequence](Diagrams/uml-gmail-sequence-dark.svg) · [Current Gmail synchronization view](#gmail-synchronization)
 
-1. Auth validates password/CAPTCHA; OTP challenge 64-char random, six-digit hashed code; active challenge tied to user/account fingerprint under lock, expiry 600s, five wrong attempts, resend 60s. Password change invalidates challenge. Successful verification deletes challenge and issues token. Registration currently creates token directly (SEC-005 lifecycle gap).
-2. Gmail authorizes explicit read scope; callback validates state and account identity; own provider connection resolves token, refreshes when needed. Full sync snapshots/paginates; incremental history cursor advances only after processed success. Idempotent keys and deletion recompute thread metadata. Failure leaves cursor/snapshot and user receives safe feedback.
-3. Telegram authorization may progress phone → code → password → connected; reader uses owner runtime lock, bounded wait/deadline and partial discovery. Crashed disconnect cleanup retried by status. Media streamed only if path remains inside owner runtime; 100 MB preview limit documented; unsupported media can remain provider-side.
+### Password sign-in and OTP
+
+Auth validates password/CAPTCHA; OTP challenge 64-char random, six-digit hashed code; active challenge tied to user/account fingerprint under lock, expiry 600s, five wrong attempts, resend 60s. Password change invalidates challenge. Successful verification deletes challenge and issues token. Registration currently creates token directly (SEC-005 lifecycle gap).
+
+![OmniDesk • password sign-in / OTP sequence](Diagrams/password-otp-sequence-dark.svg)
+
+*Current login path: registration currently issues direct token; SEC-005 lifecycle remains separate.* [Editable PlantUML source](Diagrams/password-otp-sequence-dark.puml).
+
+### Gmail synchronization
+
+Gmail authorizes explicit read scope; callback validates state and account identity; own provider connection resolves token, refreshes when needed. Full sync snapshots/paginates; incremental history cursor advances only after processed success. Idempotent keys and deletion recompute thread metadata. Failure leaves cursor/snapshot and user receives safe feedback.
+
+![OmniDesk • Gmail synchronization and failure invariant](Diagrams/gmail-sync-sequence-dark.svg)
+
+*Source-backed cursor/snapshot/dedup behavior; no provider write path.* [Editable PlantUML source](Diagrams/gmail-sync-sequence-dark.puml).
+
+### Telegram authorization and runtime
+
+Telegram authorization may progress phone → code → password → connected; reader uses owner runtime lock, bounded wait/deadline and partial discovery. Crashed disconnect cleanup retried by status. Media streamed only if path remains inside owner runtime; 100 MB preview limit documented; unsupported media can remain provider-side.
+
+![OmniDesk • owner-scoped Telegram runtime sequence](Diagrams/telegram-runtime-sequence-dark.svg)
+
+*Source-backed per-user authorization/history/media boundary; provider sends excluded.* [Editable PlantUML source](Diagrams/telegram-runtime-sequence-dark.puml).
+
 
 ## Negative/security contract
 
@@ -74,29 +103,3 @@ Cross-user access never derived from provider ID alone; check current user's con
 - [Auth/authorization design](Evidence/authentication-and-authorization-design.md)
 - [TDLib boundary](Evidence/telegram-runtime-boundary-and-session-security.md)
 - [Error handling](Evidence/error-handling-design.md)
-
-## Dark-mode UML views
-
-### OmniDesk • current core domain and provider boundary
-
-[View OmniDesk • current core domain and provider boundary](../03-System-Analysis/Diagrams/current-domain-class-dark.svg) · [Diagram context](../03-System-Analysis/03-%28PDM%29-Process-and-Data-Models.md)
-
-*Source-backed current migration/model relationships, not a future conceptual schema.* [Editable PlantUML source](../03-System-Analysis/Diagrams/current-domain-class-dark.puml).
-
-### OmniDesk • password sign-in / OTP sequence
-
-![OmniDesk • password sign-in / OTP sequence](Diagrams/password-otp-sequence-dark.svg)
-
-*Current login path: registration currently issues direct token; SEC-005 lifecycle remains separate.* [Editable PlantUML source](Diagrams/password-otp-sequence-dark.puml).
-
-### OmniDesk • Gmail synchronization and failure invariant
-
-![OmniDesk • Gmail synchronization and failure invariant](Diagrams/gmail-sync-sequence-dark.svg)
-
-*Source-backed cursor/snapshot/dedup behavior; no provider write path.* [Editable PlantUML source](Diagrams/gmail-sync-sequence-dark.puml).
-
-### OmniDesk • owner-scoped Telegram runtime sequence
-
-![OmniDesk • owner-scoped Telegram runtime sequence](Diagrams/telegram-runtime-sequence-dark.svg)
-
-*Source-backed per-user authorization/history/media boundary; provider sends excluded.* [Editable PlantUML source](Diagrams/telegram-runtime-sequence-dark.puml).

@@ -69,20 +69,20 @@ skinparam sequenceDividerFontColor #E8F3FF
 skinparam responseMessageBelowArrow true
 title OmniDesk • UX acceptance scenario flow
 start
-#3D3565:Open candidate in declared viewport and theme;
-#1E4269:Auth flow, invalid/retry and keyboard focus;
-#214D5B:Provider status + filter / page / detail;
-#214D5B:Telegram history / error / media / read-only;
-#174A43:Check reduced motion and responsive controls;
+:Open candidate in declared viewport and theme; <<#3D3565>>
+:Auth flow, invalid/retry and keyboard focus; <<#1E4269>>
+:Provider status + filter / page / detail; <<#214D5B>>
+:Telegram history / error / media / read-only; <<#214D5B>>
+:Check reduced motion and responsive controls; <<#174A43>>
 if (Real runtime or fixture?) then (fixture)
- #1E4269:Record no provider network and synthetic state;
+ :Record no provider network and synthetic state; <<#1E4269>>
 else (authorized runtime)
- #4D3D28:Record actual auth/provider and accessibility evidence;
+ :Record actual auth/provider and accessibility evidence; <<#4D3D28>>
 endif
 if (Expected visible state?) then (yes)
- #174A43:Save sanitized result with SHA/viewport;
+ :Save sanitized result with SHA/viewport; <<#174A43>>
 else (no)
- #563044:Record reproducible UX defect + retest;
+ :Record reproducible UX defect + retest; <<#563044>>
 endif
 stop
 caption Prototype smoke is fictional; actual runtime accessibility/provider acceptance remains separate.

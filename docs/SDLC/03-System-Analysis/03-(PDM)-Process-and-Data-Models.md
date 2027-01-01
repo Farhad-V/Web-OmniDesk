@@ -14,7 +14,11 @@ Models explicitly distinguish concept (User, ProviderAccount, Conversation, Mess
 
 ## Data flow and conceptual relationships
 
-[View Conceptual provider and communication data flows](Diagrams/data-flow-diagram.svg) · [Diagram context](Evidence/data-flow-diagram.md)
+![Current communication data flow](Diagrams/current-communication-data-flow-dark.svg)
+
+*Actual logical data boundaries: Gmail data uses persistent normalized records; Telegram chat/history/media is served through the private runtime. The two providers do not share one universal synchronization store.* [Editable PlantUML source](Diagrams/current-communication-data-flow-dark.puml).
+
+[Earlier conceptual data flow](Evidence/data-flow-diagram.md) remains available as historical analysis evidence.
 
 [View Conceptual domain model](Diagrams/domain-model.svg) · [Diagram context](Evidence/domain-model.md)
 
@@ -26,6 +30,18 @@ Models explicitly distinguish concept (User, ProviderAccount, Conversation, Mess
 | Telegram → private runtime | chat/history/media from user's session | owner directory, lock, bounded wait; partial discovery notice and cancellation |
 | Core → workspace | owned selected conversation, messages chronological, filter criteria and telemetry | 404 for foreign record; stale response cannot overwrite selected conversation |
 | Disconnect → cleanup | revoke status and owned records/private runtime deletion | report revocation/cleanup failure, retry interrupted cleanup; no unrelated user's data touched |
+
+![OmniDesk • current core domain and provider boundary](Diagrams/current-domain-class-dark.svg)
+
+*Source-backed current migration/model relationships, not a future conceptual schema.* [Editable PlantUML source](Diagrams/current-domain-class-dark.puml).
+
+## Provider-specific read and synchronization process
+
+![Current provider-specific read process](Diagrams/current-provider-read-workflow-dark.svg)
+
+*Logical activity diagram distinguishes Gmail page synchronization from Telegram runtime reads and their failure/partial-result handling.* [Editable PlantUML source](Diagrams/current-provider-read-workflow-dark.puml).
+
+[Earlier conceptual synchronization workflow](Evidence/synchronization-workflow.md) and [sequence model](Evidence/provider-synchronization-sequence-diagram.md) remain historical evidence.
 
 ## Full business rules catalog
 
@@ -53,6 +69,10 @@ Models explicitly distinguish concept (User, ProviderAccount, Conversation, Mess
 
 Connection state model is conceptual; Gmail status/cursors and Telegram pending authorization stages differ. Ownership is invariant across all transitions; provider-native identity must remain attached to records; failure does not fabricate empty data; repeated resync should preserve data integrity. In current DB, conversations belong directly to user and carry provider identity; messages belong to conversation and provider connection belongs to user. Conceptual Label/Synchronization entities are not separately claimed as current tables. Actual schema and uniqueness in LLD. Treat all provider data as untrusted; avoid exposing body, email, phone, tokens or local paths in logs or samples.
 
+![OmniDesk • provider connection state model](Diagrams/provider-connection-state-dark.svg)
+
+*Conceptual state abstraction; Gmail and Telegram use provider-specific actual states.* [Editable PlantUML source](Diagrams/provider-connection-state-dark.puml).
+
 ## Source evidence and traceability
 
 - [Domain model](Evidence/domain-model.md)
@@ -60,17 +80,3 @@ Connection state model is conceptual; Gmail status/cursors and Telegram pending 
 - [Synchronization workflow](Evidence/synchronization-workflow.md)
 - [Provider state model](Evidence/provider-connection-state-diagram.md)
 - [Sequence model](Evidence/provider-synchronization-sequence-diagram.md)
-
-## Dark-mode UML views
-
-### OmniDesk • current core domain and provider boundary
-
-![OmniDesk • current core domain and provider boundary](Diagrams/current-domain-class-dark.svg)
-
-*Source-backed current migration/model relationships, not a future conceptual schema.* [Editable PlantUML source](Diagrams/current-domain-class-dark.puml).
-
-### OmniDesk • provider connection state model
-
-![OmniDesk • provider connection state model](Diagrams/provider-connection-state-dark.svg)
-
-*Conceptual state abstraction; Gmail and Telegram use provider-specific actual states.* [Editable PlantUML source](Diagrams/provider-connection-state-dark.puml).

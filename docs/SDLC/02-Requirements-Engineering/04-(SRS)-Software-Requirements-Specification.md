@@ -46,6 +46,10 @@ User = authenticated workspace account; provider connection = user's authorized 
 | FR-025 | The system shall maintain a provider-independent internal communication model. | SN-013 | Should Have |
 | FR-026 | The system shall record relevant synchronization and user actions for operational review. | SN-010 | Should Have |
 
+![OmniDesk • active requirement use cases](Diagrams/requirements-use-cases-dark.svg)
+
+*Requirement labels map to active SRS; no provider sending.* [Editable PlantUML source](Diagrams/requirements-use-cases-dark.puml).
+
 ## Non-functional requirements — full active catalog
 
 | ID | Category | Requirement | Priority |
@@ -157,11 +161,3 @@ Retain source IDs; numbers omitted from active catalogs intentionally remain abs
 - [Integration requirements](Evidence/integration-requirements.md)
 - [Security/privacy](Evidence/security-and-privacy-requirements.md)
 - [Original SRS summary](Evidence/Deliverables/01-Specification/SRS.md)
-
-## Dark-mode UML views
-
-### OmniDesk • active requirement use cases
-
-![OmniDesk • active requirement use cases](Diagrams/requirements-use-cases-dark.svg)
-
-*Requirement labels map to active SRS; no provider sending.* [Editable PlantUML source](Diagrams/requirements-use-cases-dark.puml).
