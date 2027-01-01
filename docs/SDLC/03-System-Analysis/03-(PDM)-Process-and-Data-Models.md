@@ -14,9 +14,9 @@ Models explicitly distinguish concept (User, ProviderAccount, Conversation, Mess
 
 ## Data flow and conceptual relationships
 
-![Conceptual provider and communication data flows](Diagrams/data-flow-diagram.svg)
+[View Conceptual provider and communication data flows](Diagrams/data-flow-diagram.svg) · [Diagram context](Evidence/data-flow-diagram.md)
 
-![Conceptual domain model](Diagrams/domain-model.svg)
+[View Conceptual domain model](Diagrams/domain-model.svg) · [Diagram context](Evidence/domain-model.md)
 
 | Flow | Data and trust boundary | Failure/guard |
 | --- | --- | --- |
@@ -49,7 +49,7 @@ Models explicitly distinguish concept (User, ProviderAccount, Conversation, Mess
 
 ## State and invariants
 
-![Provider connection conceptual state model](Diagrams/provider-connection-state-diagram.svg)
+[View Provider connection conceptual state model](Diagrams/provider-connection-state-diagram.svg) · [Diagram context](Evidence/provider-connection-state-diagram.md)
 
 Connection state model is conceptual; Gmail status/cursors and Telegram pending authorization stages differ. Ownership is invariant across all transitions; provider-native identity must remain attached to records; failure does not fabricate empty data; repeated resync should preserve data integrity. In current DB, conversations belong directly to user and carry provider identity; messages belong to conversation and provider connection belongs to user. Conceptual Label/Synchronization entities are not separately claimed as current tables. Actual schema and uniqueness in LLD. Treat all provider data as untrusted; avoid exposing body, email, phone, tokens or local paths in logs or samples.
 

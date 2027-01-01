@@ -51,18 +51,18 @@ Historical omitted AC-011/012/013/014/016 are not active criteria and not reintr
 
 ### OmniDesk • password sign-in / OTP sequence
 
-![OmniDesk • password sign-in / OTP sequence](../04-System-Design/Diagrams/password-otp-sequence-dark.svg)
+[View OmniDesk • password sign-in / OTP sequence](../04-System-Design/Diagrams/password-otp-sequence-dark.svg) · [Diagram context](../04-System-Design/02-%28LLD%29-Low-Level-Design.md)
 
 *Current login path: registration currently issues direct token; SEC-005 lifecycle remains separate.* [Editable PlantUML source](../04-System-Design/Diagrams/password-otp-sequence-dark.puml).
 
 ### OmniDesk • STLC integration and release acceptance
 
-![OmniDesk • STLC integration and release acceptance](Diagrams/stlc-evidence-gates-dark.svg)
+[View OmniDesk • STLC integration and release acceptance](Diagrams/stlc-evidence-gates-dark.svg) · [Diagram context](01-%28PI%29-Planning-and-Integration.md)
 
 *Exact CI evidence is separate from pending production acceptance.* [Editable PlantUML source](Diagrams/stlc-evidence-gates-dark.puml).
 
 ### OmniDesk • negative owner isolation test design
 
-![OmniDesk • negative owner isolation test design](Diagrams/authorization-negative-sequence-dark.svg)
+[View OmniDesk • negative owner isolation test design](Diagrams/authorization-negative-sequence-dark.svg) · [Diagram context](03-%28PS%29-Performance-and-Security.md)
 
 *Existing ConversationApiTest and media/provider cases plus broader proposed matrix.* [Editable PlantUML source](Diagrams/authorization-negative-sequence-dark.puml).

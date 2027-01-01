@@ -9,8 +9,8 @@ This phase contains the canonical numbered deliverables below. Project-specific 
 
 **Evidence:** [Detailed source records](Evidence/) · [Diagrams and editable sources](Diagrams/)
 
-## Phase diagram
+## Diagram reference
 
-![Representative system analysis diagram](Diagrams/data-flow-diagram.svg)
+[View Representative system analysis diagram](Diagrams/data-flow-diagram.svg) · [Diagram context](Evidence/data-flow-diagram.md)
 
 [SDLC map](../README.md) · [Deliverables index](../DELIVERABLES.md) · [Documentation home](../../README.md)

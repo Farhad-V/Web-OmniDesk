@@ -11,8 +11,8 @@ This phase contains the canonical numbered deliverables below. Project-specific 
 
 [Sprint records](Evidence/Sprints/) retain incremental development history and source dates.
 
-## Phase diagram
+## Diagram reference
 
-![Representative implementation diagram](Diagrams/implementation-evidence-map.svg)
+[View Representative implementation diagram](Diagrams/implementation-evidence-map.svg) · [Diagram context](01-%28BFD%29-Backend-Foundation-and-Data.md)
 
 [SDLC map](../README.md) · [Deliverables index](../DELIVERABLES.md) · [Documentation home](../../README.md)

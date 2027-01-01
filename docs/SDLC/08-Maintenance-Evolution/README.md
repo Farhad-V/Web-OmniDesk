@@ -9,8 +9,8 @@ This phase contains the canonical numbered deliverables below. Project-specific 
 
 **Evidence:** [Detailed source records](Evidence/) · [Diagrams and editable sources](diagrams/)
 
-## Phase diagram
+## Diagram reference
 
-![Representative maintenance evolution diagram](diagrams/incident-triage.svg)
+[View Representative maintenance evolution diagram](diagrams/incident-triage.svg) · [Diagram context](03-%28SI%29-Support-and-Incidents.md)
 
 [SDLC map](../README.md) · [Deliverables index](../DELIVERABLES.md) · [Documentation home](../../README.md)

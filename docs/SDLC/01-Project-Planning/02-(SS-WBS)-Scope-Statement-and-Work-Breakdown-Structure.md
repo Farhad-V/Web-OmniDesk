@@ -18,7 +18,7 @@ Scope expansion requires explicit backlog/requirements review. The product canno
 
 ## Scope baseline
 
-![Project scope boundary](Diagrams/scope-boundary-diagram.svg)
+[View Project scope boundary](Diagrams/scope-boundary-diagram.svg) · [Diagram context](Evidence/Project-Definition/scope-boundary-diagram.md)
 
 | In scope | Boundary / out of scope |
 | --- | --- |
@@ -59,6 +59,6 @@ Submit scope change with rationale, affected requirements, dependencies, cost/sc
 
 ### OmniDesk • charter and scope boundaries
 
-![OmniDesk • charter and scope boundaries](Diagrams/charter-stakeholder-scope-dark.svg)
+[View OmniDesk • charter and scope boundaries](Diagrams/charter-stakeholder-scope-dark.svg) · [Diagram context](01-%28PC%29-Project-Charter.md)
 
 *Current V1 scope; dashed item is explicitly excluded.* [Editable PlantUML source](Diagrams/charter-stakeholder-scope-dark.puml).

@@ -9,8 +9,8 @@ This phase contains the canonical numbered deliverables below. Project-specific 
 
 **Evidence:** [Detailed source records](Evidence/) · [Diagrams and editable sources](Diagrams/)
 
-## Phase diagram
+## Diagram reference
 
-![Representative system design diagram](Diagrams/uml-component-dark.svg)
+[Earlier formal UML model: Representative system design diagram](Diagrams/uml-component-dark.svg) · [Current design view](01-%28HLD%29-High-Level-Design.md)
 
 [SDLC map](../README.md) · [Deliverables index](../DELIVERABLES.md) · [Documentation home](../../README.md)

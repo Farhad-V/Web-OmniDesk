@@ -54,6 +54,6 @@ Use original stakeholder and project definition records plus use cases/user stor
 
 ### OmniDesk • active requirement use cases
 
-![OmniDesk • active requirement use cases](Diagrams/requirements-use-cases-dark.svg)
+[View OmniDesk • active requirement use cases](Diagrams/requirements-use-cases-dark.svg) · [Diagram context](04-%28SRS%29-Software-Requirements-Specification.md)
 
 *Requirement labels map to active SRS; no provider sending.* [Editable PlantUML source](Diagrams/requirements-use-cases-dark.puml).

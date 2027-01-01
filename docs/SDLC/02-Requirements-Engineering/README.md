@@ -11,8 +11,8 @@ This phase contains the canonical numbered deliverables below. Project-specific 
 
 **Evidence:** [Detailed source records](Evidence/) · [Diagrams and editable sources](Diagrams/)
 
-## Phase diagram
+## Diagram reference
 
-![Representative requirements engineering diagram](Diagrams/traceability.svg)
+[View Representative requirements engineering diagram](Diagrams/traceability.svg) · [Diagram context](../01-Project-Planning/Evidence/Project-Management/traceability.md)
 
 [SDLC map](../README.md) · [Deliverables index](../DELIVERABLES.md) · [Documentation home](../../README.md)

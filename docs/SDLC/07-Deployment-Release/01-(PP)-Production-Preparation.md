@@ -71,7 +71,7 @@ Record candidate SHA, topology/region/hostname, roles, DB user/storage policy, k
 
 ### OmniDesk • local backend foundation and verification
 
-![OmniDesk • local backend foundation and verification](../05-Implementation/Diagrams/backend-implementation-flow-dark.svg)
+[View OmniDesk • local backend foundation and verification](../05-Implementation/Diagrams/backend-implementation-flow-dark.svg) · [Diagram context](../05-Implementation/01-%28BFD%29-Backend-Foundation-and-Data.md)
 
 *Developer environment only; no commands target production.* [Editable PlantUML source](../05-Implementation/Diagrams/backend-implementation-flow-dark.puml).
 
@@ -83,6 +83,6 @@ Record candidate SHA, topology/region/hostname, roles, DB user/storage policy, k
 
 ### OmniDesk • protected backup and restore drill
 
-![OmniDesk • protected backup and restore drill](diagrams/protected-backup-recovery-dark.svg)
+[View OmniDesk • protected backup and restore drill](diagrams/protected-backup-recovery-dark.svg) · [Diagram context](03-%28PR%29-Production-Release.md)
 
 *Proposal only: backup policy, RPO/RTO and restore evidence unresolved.* [Editable PlantUML source](diagrams/protected-backup-recovery-dark.puml).

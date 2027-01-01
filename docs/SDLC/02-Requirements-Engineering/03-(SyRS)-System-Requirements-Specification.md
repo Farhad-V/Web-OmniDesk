@@ -14,7 +14,7 @@ Use the existing system context and integration/security catalogs for full IDs, 
 
 ## Context and external interfaces
 
-![System context and external interface model](Diagrams/system-context-diagram.svg)
+[View System context and external interface model](Diagrams/system-context-diagram.svg) · [Diagram context](Evidence/system-context-diagram.md)
 
 | Interface | Inputs | Outputs / system limit |
 | --- | --- | --- |
@@ -85,6 +85,6 @@ Targets NFR-007/008 are three seconds in stated normal MVP conditions, not measu
 
 ### OmniDesk • active requirement use cases
 
-![OmniDesk • active requirement use cases](Diagrams/requirements-use-cases-dark.svg)
+[View OmniDesk • active requirement use cases](Diagrams/requirements-use-cases-dark.svg) · [Diagram context](04-%28SRS%29-Software-Requirements-Specification.md)
 
 *Requirement labels map to active SRS; no provider sending.* [Editable PlantUML source](Diagrams/requirements-use-cases-dark.puml).

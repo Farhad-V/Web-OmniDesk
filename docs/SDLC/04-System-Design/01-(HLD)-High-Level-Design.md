@@ -16,7 +16,7 @@ Architecture rationale focuses on modularity, provider isolation and simpler dep
 
 ## Architecture views
 
-![Formal UML component view](Diagrams/uml-component-dark.svg)
+[Earlier formal UML model: Formal UML component view](Diagrams/uml-component-dark.svg) · [Current design view](01-%28HLD%29-High-Level-Design.md)
 
 ![Formal UML deployment view of development execution](Diagrams/uml-deployment-dark.svg)
 
@@ -70,6 +70,6 @@ Browser and provider input untrusted. Never trust client-supplied user IDs; deri
 
 ### OmniDesk • owner-scoped Telegram runtime sequence
 
-![OmniDesk • owner-scoped Telegram runtime sequence](Diagrams/telegram-runtime-sequence-dark.svg)
+[View OmniDesk • owner-scoped Telegram runtime sequence](Diagrams/telegram-runtime-sequence-dark.svg) · [Diagram context](02-%28LLD%29-Low-Level-Design.md)
 
 *Source-backed per-user authorization/history/media boundary; provider sends excluded.* [Editable PlantUML source](Diagrams/telegram-runtime-sequence-dark.puml).

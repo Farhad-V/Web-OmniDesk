@@ -1,6 +1,6 @@
 # Diagram catalogue
 
-Project diagrams are located beside their lifecycle evidence. Original PlantUML and SVG assets retain the existing model; proposed operational and evidence flows use editable Graphviz `.dot` sources (render with `dot -Tsvg INPUT.dot -o OUTPUT.svg`). Formal UML deployment, component and Gmail synchronization sequence remain in the design phase. Historical/draft diagrams preserve their scope; the current source model is authoritative for implementation.
+Project diagrams are located beside their lifecycle evidence. Historical PlantUML sources preserve original model statements and relationships with the same refreshed dark palette; proposed operational and evidence flows use editable Graphviz `.dot` sources (render with `dot -Tsvg INPUT.dot -o OUTPUT.svg`). Formal UML deployment, component and Gmail synchronization sequence remain in the design phase. Historical/draft diagrams preserve their scope; the current source model is authoritative for implementation.
 
 ## Project planning
 
@@ -69,7 +69,7 @@ Project diagrams are located beside their lifecycle evidence. Original PlantUML 
 
 ## Expanded dark-mode UML catalogue
 
-These diagrams are actual PlantUML rendered to SVG (PlantUML 1.2026.10). Source files are editable. Distinguish current implementation, conceptual models and proposed production procedures by diagram caption. Existing diagrams remain preserved.
+These diagrams are actual PlantUML rendered to SVG (PlantUML 1.2026.10). Source files are editable. Distinguish current implementation, conceptual models and proposed production procedures by diagram caption. Earlier diagrams remain available as distinctly labeled planning/conceptual or development models. Each rendered visual has one inline owner; repeated references are links, not repeated images. Two overlapping formal design previews are retained as link-only historical comparisons. [Ownership and restyling audit](SDLC/06-Testing/Evidence/diagram-ownership-and-restyling.md).
 
 - **Use case — OmniDesk • charter and scope boundaries** · [SVG](SDLC/01-Project-Planning/Diagrams/charter-stakeholder-scope-dark.svg) · [Editable PlantUML](SDLC/01-Project-Planning/Diagrams/charter-stakeholder-scope-dark.puml) — Current V1 scope; dashed item is explicitly excluded.
 - **Activity — OmniDesk • milestone and release gates** · [SVG](SDLC/01-Project-Planning/Diagrams/milestone-gates-dark.svg) · [Editable PlantUML](SDLC/01-Project-Planning/Diagrams/milestone-gates-dark.puml) — Milestones are outcomes, not fixed dates or a waterfall.

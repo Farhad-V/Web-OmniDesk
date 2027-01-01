@@ -47,6 +47,6 @@ Trace objectives to SN/FR/NFR/SPR/IR and AC IDs; use owner review before adding 
 
 ### OmniDesk • charter and scope boundaries
 
-![OmniDesk • charter and scope boundaries](../01-Project-Planning/Diagrams/charter-stakeholder-scope-dark.svg)
+[View OmniDesk • charter and scope boundaries](../01-Project-Planning/Diagrams/charter-stakeholder-scope-dark.svg) · [Diagram context](../01-Project-Planning/01-%28PC%29-Project-Charter.md)
 
 *Current V1 scope; dashed item is explicitly excluded.* [Editable PlantUML source](../01-Project-Planning/Diagrams/charter-stakeholder-scope-dark.puml).

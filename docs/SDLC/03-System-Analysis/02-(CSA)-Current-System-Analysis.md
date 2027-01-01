@@ -18,7 +18,7 @@ Current source routes/components are the implementation boundary; prior domain/s
 
 ## System boundary, as-is and improvement gaps
 
-![OmniDesk analysis boundary](Diagrams/system-boundary-and-context-analysis.svg)
+[View OmniDesk analysis boundary](Diagrams/system-boundary-and-context-analysis.svg) · [Diagram context](Evidence/system-boundary-and-context-analysis.md)
 
 | Area | As-is source and data behavior | Gap / impact |
 | --- | --- | --- |
@@ -45,6 +45,6 @@ Preserve owner boundary when moving between providers; distinguish failed reques
 
 ### OmniDesk • current core domain and provider boundary
 
-![OmniDesk • current core domain and provider boundary](Diagrams/current-domain-class-dark.svg)
+[View OmniDesk • current core domain and provider boundary](Diagrams/current-domain-class-dark.svg) · [Diagram context](03-%28PDM%29-Process-and-Data-Models.md)
 
 *Source-backed current migration/model relationships, not a future conceptual schema.* [Editable PlantUML source](Diagrams/current-domain-class-dark.puml).

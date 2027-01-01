@@ -9,8 +9,8 @@ This phase contains the canonical numbered deliverables below. Project-specific 
 
 **Evidence:** [Documentation expansion and UML verification](Evidence/documentation-expansion-verification.md) · [Detailed source records](Evidence/) · [Diagrams and editable sources](Diagrams/)
 
-## Phase diagram
+## Diagram reference
 
-![Representative testing diagram](Diagrams/verification-layers.svg)
+[View Representative testing diagram](Diagrams/verification-layers.svg) · [Diagram context](01-%28PI%29-Planning-and-Integration.md)
 
 [SDLC map](../README.md) · [Deliverables index](../DELIVERABLES.md) · [Documentation home](../../README.md)

@@ -62,6 +62,6 @@ Verify 320/390px and desktop with both themes; text wrapping, labels, contrast, 
 
 ### OmniDesk • user-facing navigation and feedback states
 
-![OmniDesk • user-facing navigation and feedback states](Diagrams/ui-navigation-state-dark.svg)
+[View OmniDesk • user-facing navigation and feedback states](Diagrams/ui-navigation-state-dark.svg) · [Diagram context](03-%28UX%29-User-Experience-Design.md)
 
 *Current runtime plus fixture journey; no send state in V1.* [Editable PlantUML source](Diagrams/ui-navigation-state-dark.puml).

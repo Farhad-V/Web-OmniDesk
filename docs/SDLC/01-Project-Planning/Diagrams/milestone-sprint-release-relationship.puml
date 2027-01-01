@@ -1,34 +1,112 @@
 @startuml
+skinparam backgroundColor #0B1422
+skinparam defaultFontName SansSerif
+skinparam defaultFontColor #E8F3FF
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam ArrowColor #7DD3FC
+skinparam ArrowFontColor #DCEBFA
+skinparam lineColor #7DD3FC
+skinparam stereotypeFontColor #E8F3FF
+skinparam TitleFontColor #67E8F9
+skinparam CaptionFontColor #A5C3DF
+skinparam noteBackgroundColor #24384F
+skinparam noteBorderColor #FBBF24
+skinparam noteFontColor #F1F7FF
+skinparam packageBackgroundColor #122237
+skinparam packageBorderColor #60A5FA
+skinparam packageFontColor #93C5FD
+skinparam actorBorderColor #67E8F9
+skinparam actorFontColor #E7F5FF
+skinparam usecaseBackgroundColor #163C4A
+skinparam usecaseBorderColor #67E8F9
+skinparam usecaseFontColor #F3FAFF
+skinparam classBackgroundColor #18364F
+skinparam classBorderColor #60A5FA
+skinparam classFontColor #F1F7FF
+skinparam classAttributeFontColor #D9EAFE
+skinparam classStereotypeFontColor #93C5FD
+skinparam classFontStyle bold
+skinparam componentBackgroundColor #173E4A
+skinparam componentBorderColor #67E8F9
+skinparam componentFontColor #F2F9FF
+skinparam rectangleBackgroundColor #1A344D
+skinparam rectangleBorderColor #60A5FA
+skinparam rectangleFontColor #EAF6FF
+skinparam databaseBackgroundColor #40304D
+skinparam databaseBorderColor #C084FC
+skinparam databaseFontColor #F6EAFE
+skinparam nodeBackgroundColor #18364F
+skinparam nodeBorderColor #60A5FA
+skinparam nodeFontColor #EAF6FF
+skinparam artifactBackgroundColor #174A43
+skinparam artifactBorderColor #5EEAD4
+skinparam artifactFontColor #F0FDFA
+skinparam activityBackgroundColor #163C4A
+skinparam activityBorderColor #67E8F9
+skinparam activityFontColor #F0FAFF
+skinparam activityDiamondBackgroundColor #4B3651
+skinparam activityDiamondBorderColor #C084FC
+skinparam activityDiamondFontColor #FAF0FF
+skinparam activityStartColor #5EEAD4
+skinparam activityEndColor #5EEAD4
+skinparam stateBackgroundColor #1B3C52
+skinparam stateBorderColor #7DD3FC
+skinparam stateFontColor #EAF6FF
+skinparam stateStartColor #5EEAD4
+skinparam stateEndColor #5EEAD4
+skinparam sequenceParticipantBorderColor #7DD3FC
+skinparam sequenceParticipantBackgroundColor #163C4A
+skinparam sequenceParticipantFontColor #F3FAFF
+skinparam sequenceLifeLineBorderColor #5D85AA
+skinparam sequenceArrowColor #7DD3FC
+skinparam sequenceArrowFontColor #E8F3FF
+skinparam sequenceGroupBorderColor #A78BFA
+skinparam sequenceGroupHeaderFontColor #E9D5FF
+skinparam sequenceGroupBackgroundColor #20324B
+skinparam sequenceDividerBackgroundColor #24384F
+skinparam sequenceDividerFontColor #E8F3FF
+skinparam responseMessageBelowArrow true
+skinparam entityBackgroundColor #18364F
+skinparam entityBorderColor #60A5FA
+skinparam entityFontColor #EAF6FF
+skinparam interfaceBackgroundColor #174A43
+skinparam interfaceBorderColor #5EEAD4
+skinparam interfaceFontColor #E8F3FF
+skinparam legendBackgroundColor #20324B
+skinparam legendBorderColor #A78BFA
+skinparam legendFontColor #F1F7FF
+
 title OmniDesk Milestone, Sprint, and Release Relationship
 
 left to right direction
 skinparam componentStyle rectangle
 
-rectangle "Product Backlog" as Backlog
-rectangle "Sprint Planning" as Planning
+rectangle "Product Backlog" as Backlog #1D4060
+rectangle "Sprint Planning" as Planning #1D4060
 
 package "Milestones" {
-  rectangle "M0\nEngineering Foundation" as M0
-  rectangle "M1\nAuthentication and Workspace" as M1
-  rectangle "M2\nGmail Integration" as M2
-  rectangle "M3\nUnified Inbox" as M3
-  rectangle "M4\nTelegram Integration" as M4
-  rectangle "M5\nProduction Hardening" as M5
+  rectangle "M0\nEngineering Foundation" as M0 #1D4060
+  rectangle "M1\nAuthentication and Workspace" as M1 #1D4060
+  rectangle "M2\nGmail Integration" as M2 #40345C
+  rectangle "M3\nUnified Inbox" as M3 #1D4060
+  rectangle "M4\nTelegram Integration" as M4 #40345C
+  rectangle "M5\nProduction Hardening" as M5 #1D4060
 }
 
 package "Sprints" {
-  rectangle "Sprint 00" as S00
-  rectangle "Sprint 01" as S01
-  rectangle "Sprint 02" as S02
-  rectangle "Sprint 03" as S03
-  rectangle "Sprint 04" as S04
-  rectangle "Sprint 05" as S05
-  rectangle "Sprint 06" as S06
-  rectangle "Future Sprint(s)\nAssigned during Sprint Planning" as SF
+  rectangle "Sprint 00" as S00 #1D4060
+  rectangle "Sprint 01" as S01 #1D4060
+  rectangle "Sprint 02" as S02 #1D4060
+  rectangle "Sprint 03" as S03 #1D4060
+  rectangle "Sprint 04" as S04 #1D4060
+  rectangle "Sprint 05" as S05 #1D4060
+  rectangle "Sprint 06" as S06 #1D4060
+  rectangle "Future Sprint(s)\nAssigned during Sprint Planning" as SF #1D4060
 }
 
-rectangle "Release Review" as Review
-rectangle "Versioned Release" as Release
+rectangle "Release Review" as Review #51402C
+rectangle "Versioned Release" as Release #51402C
 
 Backlog --> Planning : select items
 
@@ -77,4 +155,5 @@ A milestone may contribute to
 one or more releases.
 end note
 
+caption Historical planning or conceptual design view; consult numbered deliverables for current status.
 @enduml

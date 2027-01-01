@@ -24,7 +24,7 @@ Project direction and sign-off are tracked in the original records; the numbered
 
 People who alternate between email and messages lose context, perform repeated searches and need to manage privacy separately. OmniDesk's product hypothesis is that a read-only workspace with explicit provider connections reduces that friction while retaining provider identity and account control. Primary benefit: find an existing conversation without switching applications. A separate engineering goal is a reviewable portfolio, with end-to-end decisions tied to source and evidence. This is not a claim of market adoption or measured efficiency improvement.
 
-![OmniDesk system context: user, OmniDesk and external providers](Diagrams/project-context-diagram.svg)
+[View OmniDesk system context: user, OmniDesk and external providers](Diagrams/project-context-diagram.svg) · [Diagram context](Evidence/Project-Definition/project-context-diagram.md)
 
 ## Charter decision boundaries and accountability
 

@@ -102,6 +102,6 @@ For each candidate record purpose, requirement IDs, dependencies, scope/non-goal
 
 ### OmniDesk • requirement trace and backlog acceptance
 
-![OmniDesk • requirement trace and backlog acceptance](Diagrams/traceability-decision-flow-dark.svg)
+[View OmniDesk • requirement trace and backlog acceptance](Diagrams/traceability-decision-flow-dark.svg) · [Diagram context](05-%28RTM%29-Requirements-Traceability-Matrix.md)
 
 *Active IDs remain authoritative; historic or deferred IDs do not become features.* [Editable PlantUML source](Diagrams/traceability-decision-flow-dark.puml).
