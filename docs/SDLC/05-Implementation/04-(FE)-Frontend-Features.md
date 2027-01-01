@@ -28,12 +28,20 @@ The React source is authoritative for runtime behavior. Sending is unavailable; 
 | Visual system | HudGraphics, CSS tokens | telemetry/diagram render, motion per preference; representative responsive states historically checked |
 | Read-only guard | route/source and UI scope | no send endpoint or send behavior; unsupported actions explicit |
 
+[View OmniDesk • frontend modules and interaction boundaries](Diagrams/frontend-modules-dark.svg) · [Diagram context](03-%28UIF%29-UI-Foundation.md)
+
+*Source-backed React modules; static prototype does not call application API.* [Editable PlantUML source](Diagrams/frontend-modules-dark.puml).
+
 ## Interaction and acceptance details
 
 - Changing search/filter or selected conversation starts a new logical request. Ignore stale response so selection and details remain consistent; sort local ordered messages by sent time and load later pages. Distinguish unavailable data vs empty state.
 - Provider disconnection should update connection status and reload conversation state; warning if external revocation fails after local cleanup. Telegram refresh or older history must maintain owner connection and show partial/timeout failure safely.
 - Media downloaded only under authenticated owner request and rendered/exposed as controlled object URL; release resource when component unmounts. Email HTML rendering constrained by sandbox and sanitized link behavior; systematic remote-content review pending.
 - Read/unread presentation, provider badges and filters do not implement user-managed local mutations or dedicated starred/tags/settings views; do not claim proposed PB items delivered.
+
+[View OmniDesk • user-facing navigation and feedback states](../04-System-Design/Diagrams/ui-navigation-state-dark.svg) · [Diagram context](../04-System-Design/03-%28UX%29-User-Experience-Design.md)
+
+*Current runtime plus fixture journey; no send state in V1.* [Editable PlantUML source](../04-System-Design/Diagrams/ui-navigation-state-dark.puml).
 
 ## Prototype vs application evidence
 
@@ -51,17 +59,3 @@ Offline browser fixture exercises simulated account and provider flows, paginati
 - [Workspace](../../../frontend/src/components/Workspace.tsx)
 - [Telegram media](../../../frontend/src/components/TelegramMedia.tsx)
 - [Historical release](../07-Deployment-Release/Release-History/v1.0.0-mvp.2.md)
-
-## Dark-mode UML views
-
-### OmniDesk • user-facing navigation and feedback states
-
-[View OmniDesk • user-facing navigation and feedback states](../04-System-Design/Diagrams/ui-navigation-state-dark.svg) · [Diagram context](../04-System-Design/03-%28UX%29-User-Experience-Design.md)
-
-*Current runtime plus fixture journey; no send state in V1.* [Editable PlantUML source](../04-System-Design/Diagrams/ui-navigation-state-dark.puml).
-
-### OmniDesk • frontend modules and interaction boundaries
-
-[View OmniDesk • frontend modules and interaction boundaries](Diagrams/frontend-modules-dark.svg) · [Diagram context](03-%28UIF%29-UI-Foundation.md)
-
-*Source-backed React modules; static prototype does not call application API.* [Editable PlantUML source](Diagrams/frontend-modules-dark.puml).

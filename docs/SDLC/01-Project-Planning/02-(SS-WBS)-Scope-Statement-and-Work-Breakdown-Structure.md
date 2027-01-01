@@ -28,6 +28,10 @@ Scope expansion requires explicit backlog/requirements review. The product canno
 | Unified responsive workspace with provider navigation and search/filter | Starred/Labels/Settings dedicated views deferred |
 | Engineering tests, documentation and offline prototype | GitHub Pages does not host Laravel or private data; live production deployment separately approved |
 
+[View OmniDesk • charter and scope boundaries](Diagrams/charter-stakeholder-scope-dark.svg) · [Diagram context](01-%28PC%29-Project-Charter.md)
+
+*Current V1 scope; dashed item is explicitly excluded.* [Editable PlantUML source](Diagrams/charter-stakeholder-scope-dark.puml).
+
 ## Work-package completion criteria and dependencies
 
 | WBS | Deliverable / acceptance evidence | Dependency | Evidence state |
@@ -54,11 +58,3 @@ Submit scope change with rationale, affected requirements, dependencies, cost/sc
 - [Approved milestones](Evidence/Project-Management/milestones.md)
 - [Backlog](Evidence/Project-Management/product-backlog.md)
 - [Planning overview](Evidence/project-planning-overview.md)
-
-## Dark-mode UML views
-
-### OmniDesk • charter and scope boundaries
-
-[View OmniDesk • charter and scope boundaries](Diagrams/charter-stakeholder-scope-dark.svg) · [Diagram context](01-%28PC%29-Project-Charter.md)
-
-*Current V1 scope; dashed item is explicitly excluded.* [Editable PlantUML source](Diagrams/charter-stakeholder-scope-dark.puml).

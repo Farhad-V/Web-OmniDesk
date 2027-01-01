@@ -1,0 +1,163 @@
+@startuml
+skinparam backgroundColor #0B1422
+skinparam defaultFontName SansSerif
+skinparam defaultFontColor #E8F3FF
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam ArrowColor #7DD3FC
+skinparam ArrowFontColor #DCEBFA
+skinparam lineColor #7DD3FC
+skinparam stereotypeFontColor #E8F3FF
+skinparam TitleFontColor #67E8F9
+skinparam CaptionFontColor #A5C3DF
+skinparam noteBackgroundColor #24384F
+skinparam noteBorderColor #FBBF24
+skinparam noteFontColor #F1F7FF
+skinparam packageBackgroundColor #122237
+skinparam packageBorderColor #60A5FA
+skinparam packageFontColor #93C5FD
+skinparam actorBorderColor #67E8F9
+skinparam actorFontColor #E7F5FF
+skinparam usecaseBackgroundColor #163C4A
+skinparam usecaseBorderColor #67E8F9
+skinparam usecaseFontColor #F3FAFF
+skinparam classBackgroundColor #18364F
+skinparam classBorderColor #60A5FA
+skinparam classFontColor #F1F7FF
+skinparam classAttributeFontColor #D9EAFE
+skinparam classStereotypeFontColor #93C5FD
+skinparam classFontStyle bold
+skinparam componentBackgroundColor #173E4A
+skinparam componentBorderColor #67E8F9
+skinparam componentFontColor #F2F9FF
+skinparam rectangleBackgroundColor #1A344D
+skinparam rectangleBorderColor #60A5FA
+skinparam rectangleFontColor #EAF6FF
+skinparam databaseBackgroundColor #40304D
+skinparam databaseBorderColor #C084FC
+skinparam databaseFontColor #F6EAFE
+skinparam nodeBackgroundColor #18364F
+skinparam nodeBorderColor #60A5FA
+skinparam nodeFontColor #EAF6FF
+skinparam artifactBackgroundColor #174A43
+skinparam artifactBorderColor #5EEAD4
+skinparam artifactFontColor #F0FDFA
+skinparam activityBackgroundColor #163C4A
+skinparam activityBorderColor #67E8F9
+skinparam activityFontColor #F0FAFF
+skinparam activityDiamondBackgroundColor #4B3651
+skinparam activityDiamondBorderColor #C084FC
+skinparam activityDiamondFontColor #FAF0FF
+skinparam activityStartColor #5EEAD4
+skinparam activityEndColor #5EEAD4
+skinparam stateBackgroundColor #1B3C52
+skinparam stateBorderColor #7DD3FC
+skinparam stateFontColor #EAF6FF
+skinparam stateStartColor #5EEAD4
+skinparam stateEndColor #5EEAD4
+skinparam sequenceParticipantBorderColor #7DD3FC
+skinparam sequenceParticipantBackgroundColor #163C4A
+skinparam sequenceParticipantFontColor #F3FAFF
+skinparam sequenceLifeLineBorderColor #5D85AA
+skinparam sequenceArrowColor #7DD3FC
+skinparam sequenceArrowFontColor #E8F3FF
+skinparam sequenceGroupBorderColor #A78BFA
+skinparam sequenceGroupHeaderFontColor #E9D5FF
+skinparam sequenceGroupBackgroundColor #20324B
+skinparam sequenceDividerBackgroundColor #24384F
+skinparam sequenceDividerFontColor #E8F3FF
+skinparam responseMessageBelowArrow true
+title OmniDesk • physical core persistence ERD
+hide circle
+hide methods
+skinparam linetype ortho
+entity "users" as U #1D4060 {
+ * id : bigint PK
+ --
+ * name : string
+ * email : string UNIQUE
+ * password : string
+ email_verified_at : timestamp NULL
+ remember_token : string NULL
+ created_at, updated_at : timestamps
+}
+entity "provider_connections" as C #40345C {
+ * id : bigint PK
+ * user_id : bigint FK
+ --
+ * provider : varchar(50)
+ provider_account_id : string NULL
+ account_email : string NULL
+ account_avatar_url : text NULL
+ access_token, refresh_token : text NULL
+ token_expires_at : timestamp NULL
+ scopes : JSON NULL
+ * status : varchar(30)
+ history_id : string NULL
+ gmail_sync_page_token : text NULL
+ gmail_sync_snapshot_history_id : string NULL
+ * gmail_sync_completed : boolean
+ sync_state : JSON NULL
+ telegram_phone, telegram_database_key : text NULL
+ created_at, updated_at : timestamps
+}
+entity "conversations" as V #174A43 {
+ * id : bigint PK
+ * user_id : bigint FK
+ --
+ * provider : varchar(50)
+ provider_conversation_id : string NULL
+ subject : string NULL
+ * status : varchar(30)
+ * is_read : boolean
+ last_message_at : timestamp NULL
+ labels : JSON NULL
+ created_at, updated_at : timestamps
+}
+entity "messages" as M #174A43 {
+ * id : bigint PK
+ * conversation_id : bigint FK
+ --
+ * provider : varchar(50)
+ provider_message_id : string NULL
+ * sender_name : string
+ sender_address, recipient_name : string NULL
+ recipient_address, subject : string NULL
+ * body : text
+ * sent_at : timestamp
+ * is_read : boolean
+ metadata : JSON NULL
+ created_at, updated_at : timestamps
+}
+entity "personal_access_tokens" as T #51402C {
+ * id : bigint PK
+ --
+ * tokenable_type : string
+ * tokenable_id : bigint
+ * name : text
+ * token : varchar(64) UNIQUE
+ abilities : text NULL
+ last_used_at, expires_at : timestamp NULL
+ created_at, updated_at : timestamps
+}
+U ||--o{ C : user_id FK CASCADE
+U ||--o{ V : user_id FK CASCADE
+V ||--o{ M : conversation_id FK CASCADE
+U ..> T : Sanctum polymorphic association\n(no SQL foreign key)
+note right of C
+ UNIQUE(user_id, provider, provider_account_id)
+ INDEX(user_id, provider, status)
+ Encrypted fields enforced by model casts.
+end note
+note right of V
+ UNIQUE(user_id, provider, provider_conversation_id)
+ INDEX(user_id, status)
+ INDEX(user_id, is_read)
+ INDEX(user_id, last_message_at)
+end note
+note right of M
+ UNIQUE(conversation_id, provider, provider_message_id)
+ INDEX(conversation_id, sent_at)
+end note
+caption Migration-backed core application schema; framework utility tables and private TDLib runtime are separate.
+@enduml

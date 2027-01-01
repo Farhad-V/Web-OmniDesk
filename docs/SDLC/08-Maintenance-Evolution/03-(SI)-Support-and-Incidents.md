@@ -16,7 +16,7 @@ Use [error-handling design](../04-System-Design/Evidence/error-handling-design.m
 
 ## Incident handling and proposed severity criteria
 
-![Proposed incident triage and containment workflow](diagrams/incident-triage.svg)
+[Earlier incident triage illustration](diagrams/incident-triage.svg) (conceptual comparison; see the detailed incident response below).
 
 | Severity label (proposal) | Example condition | Initial containment / escalation |
 | --- | --- | --- |
@@ -26,6 +26,10 @@ Use [error-handling design](../04-System-Design/Evidence/error-handling-design.m
 | Low | cosmetic/UI issue or safe documentation defect | log reproducible issue and prioritize backlog |
 
 These roles/severities are proposed, not a staffed on-call SLA or policy claim. Actual support channels, response times, retention and incident commander must be approved before public production. Avoid unauthorized communications or processing unrelated provider data.
+
+![OmniDesk • incident classification and recovery](diagrams/incident-response-workflow-dark.svg)
+
+*Proposed process; illustrative scenarios are not real production incidents.* [Editable PlantUML source](diagrams/incident-response-workflow-dark.puml).
 
 ## Illustrative incident walkthroughs — not actual recorded incidents
 
@@ -39,11 +43,3 @@ These roles/severities are proposed, not a staffed on-call SLA or policy claim. 
 ## Incident record and review outputs (template)
 
 Incident ID, opened time/target/version, reporter and role, symptom, severity, evidence (sanitized), suspected/confirmed impact, containment/decision owner, recovery/rollback and tested outcome, root cause, preventive item, closure review. Do not infer impact from missing logs; do not store personal messages, token/OTP, phone, password or local session contents. Review monitoring/redaction and regression needs after closure; actual incidents must be dated and evidenced. Existing release notes document local development corrective changes, not production incident history.
-
-## Dark-mode UML views
-
-### OmniDesk • incident classification and recovery
-
-![OmniDesk • incident classification and recovery](diagrams/incident-response-workflow-dark.svg)
-
-*Proposed process; illustrative scenarios are not real production incidents.* [Editable PlantUML source](diagrams/incident-response-workflow-dark.puml).

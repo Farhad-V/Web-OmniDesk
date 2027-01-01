@@ -1,0 +1,97 @@
+@startuml
+skinparam backgroundColor #0B1422
+skinparam defaultFontName SansSerif
+skinparam defaultFontColor #E8F3FF
+skinparam defaultFontSize 14
+skinparam shadowing false
+skinparam ArrowColor #7DD3FC
+skinparam ArrowFontColor #DCEBFA
+skinparam lineColor #7DD3FC
+skinparam stereotypeFontColor #E8F3FF
+skinparam TitleFontColor #67E8F9
+skinparam CaptionFontColor #A5C3DF
+skinparam noteBackgroundColor #24384F
+skinparam noteBorderColor #FBBF24
+skinparam noteFontColor #F1F7FF
+skinparam packageBackgroundColor #122237
+skinparam packageBorderColor #60A5FA
+skinparam packageFontColor #93C5FD
+skinparam actorBorderColor #67E8F9
+skinparam actorFontColor #E7F5FF
+skinparam usecaseBackgroundColor #163C4A
+skinparam usecaseBorderColor #67E8F9
+skinparam usecaseFontColor #F3FAFF
+skinparam classBackgroundColor #18364F
+skinparam classBorderColor #60A5FA
+skinparam classFontColor #F1F7FF
+skinparam classAttributeFontColor #D9EAFE
+skinparam classStereotypeFontColor #93C5FD
+skinparam classFontStyle bold
+skinparam componentBackgroundColor #173E4A
+skinparam componentBorderColor #67E8F9
+skinparam componentFontColor #F2F9FF
+skinparam rectangleBackgroundColor #1A344D
+skinparam rectangleBorderColor #60A5FA
+skinparam rectangleFontColor #EAF6FF
+skinparam databaseBackgroundColor #40304D
+skinparam databaseBorderColor #C084FC
+skinparam databaseFontColor #F6EAFE
+skinparam nodeBackgroundColor #18364F
+skinparam nodeBorderColor #60A5FA
+skinparam nodeFontColor #EAF6FF
+skinparam artifactBackgroundColor #174A43
+skinparam artifactBorderColor #5EEAD4
+skinparam artifactFontColor #F0FDFA
+skinparam activityBackgroundColor #163C4A
+skinparam activityBorderColor #67E8F9
+skinparam activityFontColor #F0FAFF
+skinparam activityDiamondBackgroundColor #4B3651
+skinparam activityDiamondBorderColor #C084FC
+skinparam activityDiamondFontColor #FAF0FF
+skinparam activityStartColor #5EEAD4
+skinparam activityEndColor #5EEAD4
+skinparam stateBackgroundColor #1B3C52
+skinparam stateBorderColor #7DD3FC
+skinparam stateFontColor #EAF6FF
+skinparam stateStartColor #5EEAD4
+skinparam stateEndColor #5EEAD4
+skinparam sequenceParticipantBorderColor #7DD3FC
+skinparam sequenceParticipantBackgroundColor #163C4A
+skinparam sequenceParticipantFontColor #F3FAFF
+skinparam sequenceLifeLineBorderColor #5D85AA
+skinparam sequenceArrowColor #7DD3FC
+skinparam sequenceArrowFontColor #E8F3FF
+skinparam sequenceGroupBorderColor #A78BFA
+skinparam sequenceGroupHeaderFontColor #E9D5FF
+skinparam sequenceGroupBackgroundColor #20324B
+skinparam sequenceDividerBackgroundColor #24384F
+skinparam sequenceDividerFontColor #E8F3FF
+skinparam responseMessageBelowArrow true
+title OmniDesk • current communication data flow (logical DFD)
+top to bottom direction
+actor "Authenticated owner" as User
+rectangle "P1 • Identity and provider authorization" as P1 #1D4060
+rectangle "P2 • Gmail read synchronization\nNormalize / upsert / cursor" as P2 #174A43
+rectangle "P3 • Telegram read adapter\nAuthorized chat / history / media" as P3 #40345C
+rectangle "P4 • Unified workspace\nFilter / select / render / status" as P4 #1D4060
+rectangle "Gmail OAuth and API" as Gmail #40345C
+rectangle "Telegram service" as Telegram #40345C
+database "D1 • PostgreSQL\nUser + provider connections\nEncrypted credentials / Gmail cursor" as D1 #40304D
+database "D2 • PostgreSQL\nOwned conversations + messages" as D2 #40304D
+database "D3 • Private per-user TDLib runtime\nSession and authorized media" as D3 #51402C
+User --> P1 : credentials / provider consent
+P1 --> D1 : owner and provider state
+P1 <--> Gmail : OAuth
+P1 <--> P3 : Telegram authorization
+D1 --> P2 : Gmail connection
+P2 <--> Gmail : request / mail page
+P2 --> D2 : normalized upsert
+P2 --> D1 : update Gmail cursor / page state
+D2 --> P4 : owner-scoped records
+D1 --> P3 : Telegram connection
+P3 <--> Telegram : read request / provider result
+P3 <--> D3 : private session / media
+P3 --> P4 : runtime chat / history / warning
+User <--> P4 : query / results / status
+caption Source-backed logical DFD. Telegram history is not claimed to populate the common durable Gmail store.
+@enduml

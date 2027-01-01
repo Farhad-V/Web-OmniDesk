@@ -39,6 +39,10 @@ Maintain need priority, rationale and links to functional/nonfunctional requirem
 | Developer wants extensibility | Premature service complexity increases operations | Modular monolith, provider adapter; new integration needs explicit approval |
 | Reviewer wants a credible demo | Private account data cannot be a public reproduction | Fictional static demo separated from deployment/integration evidence |
 
+[View OmniDesk • active requirement use cases](Diagrams/requirements-use-cases-dark.svg) · [Diagram context](04-%28SRS%29-Software-Requirements-Specification.md)
+
+*Requirement labels map to active SRS; no provider sending.* [Editable PlantUML source](Diagrams/requirements-use-cases-dark.puml).
+
 ## Elicitation and validation approach
 
 Use original stakeholder and project definition records plus use cases/user stories. Prioritize Must Have vs Should Have as cataloged; review scope with owner and validate acceptance criteria via scenario review, automated checks and separately authorized provider exercise. Historical omitted needs SN-007/008/011 relate to earlier proposed provider-write/other functionality and are not reinstated from historical RTM. SN-009 safety remains reflected in FR-020/021 no sending; it is referenced historically but not a row in the active stakeholder catalog. Record evidence or resolution for each proposed addition; do not fabricate external stakeholder interviews or approval.
@@ -49,11 +53,3 @@ Use original stakeholder and project definition records plus use cases/user stor
 - [User stories](Evidence/user-stories.md)
 - [Use cases](Evidence/use-cases.md)
 - [Acceptance criteria](Evidence/acceptance-criteria.md)
-
-## Dark-mode UML views
-
-### OmniDesk • active requirement use cases
-
-[View OmniDesk • active requirement use cases](Diagrams/requirements-use-cases-dark.svg) · [Diagram context](04-%28SRS%29-Software-Requirements-Specification.md)
-
-*Requirement labels map to active SRS; no provider sending.* [Editable PlantUML source](Diagrams/requirements-use-cases-dark.puml).

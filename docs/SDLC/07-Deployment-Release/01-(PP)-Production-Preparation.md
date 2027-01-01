@@ -11,13 +11,17 @@
 - Install backend dependencies and frontend lockfile with `composer install` and `npm ci`; copy `.env.example` in a disposable development environment, generate its app key once, configure test database and migrate. Build frontend assets with `npm run build`. Development start/proxy specifics are in the [runbook](Evidence/Deliverables/02-Operations/DEPLOYMENT-RUNBOOK.md), not a production recipe.
 - For a real deployment, approve hosting topology, supported versions, TLS/domain, worker/runtime separation, least privilege and filesystem permissions. Define backup retention and encrypted secret/key access; never copy live credentials into fixtures.
 
+[View OmniDesk • local backend foundation and verification](../05-Implementation/Diagrams/backend-implementation-flow-dark.svg) · [Diagram context](../05-Implementation/01-%28BFD%29-Backend-Foundation-and-Data.md)
+
+*Developer environment only; no commands target production.* [Editable PlantUML source](../05-Implementation/Diagrams/backend-implementation-flow-dark.puml).
+
 ## Readiness checklist (not yet executed in production)
 
 Confirm database migration review, capacity measurement, encrypted backups and restore exercise, monitoring, provider callback URLs and private runtime boundaries. Capture baseline and sign-off for each target; stop if data, credential or restore questions are unresolved.
 
 ## Environment inventory and preparation checklist
 
-![Proposed production topology, not a deployed system](diagrams/deployment-architecture.svg)
+[Earlier proposed topology illustration](diagrams/deployment-architecture.svg) (conceptual comparison; see the formal deployment view below).
 
 | Component | Development/CI known | Production preparation requirement |
 | --- | --- | --- |
@@ -50,6 +54,10 @@ npm run build
 
 `php artisan serve` is local developer path, not proposed production process manager. Optional seeded fixtures are development-only. Telegram must have supported Python/TDLib and a private writable per-connection runtime; the development validation happened historically, not from these docs.
 
+![OmniDesk • proposed production deployment](diagrams/proposed-deployment-uml-dark.svg)
+
+*Proposed only; host, service manager, data protection and acceptance require approval.* [Editable PlantUML source](diagrams/proposed-deployment-uml-dark.puml).
+
 ## Configuration and secret inventory (names only)
 
 | Variable family | Purpose and safe handling |
@@ -66,22 +74,6 @@ npm run build
 ## Production readiness and security gate (pending)
 
 Record candidate SHA, topology/region/hostname, roles, DB user/storage policy, key location (not contents), provider registrations/scopes, secret access, build/migration, restore/rollback and monitoring responsibilities. Rehearse on isolated staging with synthetic data; verify current route health plus authorized test accounts, owner isolation, TLS/headers, performance, recovery and privacy lifecycle. Do not proceed if required SEC controls, production target, backup restore, migration impact or go-live owner lack evidence. No approval or deployment occurred through this artifact.
-
-## Dark-mode UML views
-
-### OmniDesk • local backend foundation and verification
-
-[View OmniDesk • local backend foundation and verification](../05-Implementation/Diagrams/backend-implementation-flow-dark.svg) · [Diagram context](../05-Implementation/01-%28BFD%29-Backend-Foundation-and-Data.md)
-
-*Developer environment only; no commands target production.* [Editable PlantUML source](../05-Implementation/Diagrams/backend-implementation-flow-dark.puml).
-
-### OmniDesk • proposed production deployment
-
-![OmniDesk • proposed production deployment](diagrams/proposed-deployment-uml-dark.svg)
-
-*Proposed only; host, service manager, data protection and acceptance require approval.* [Editable PlantUML source](diagrams/proposed-deployment-uml-dark.puml).
-
-### OmniDesk • protected backup and restore drill
 
 [View OmniDesk • protected backup and restore drill](diagrams/protected-backup-recovery-dark.svg) · [Diagram context](03-%28PR%29-Production-Release.md)
 

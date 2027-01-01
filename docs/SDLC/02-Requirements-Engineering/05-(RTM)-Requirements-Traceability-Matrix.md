@@ -18,6 +18,10 @@ Change control: preserve requirement IDs; trace source need → requirement → 
 
 Each current requirement has an explicit mapping below (all 80 active FR/NFR/IR/SPR IDs). **Test-backed** means named source checks exercise a relevant behavior at the stated boundary, not formal production acceptance. **Partial** means evidence exists but the full catalog intent is wider. **Pending** means planned control or target not established. **Conditional/boundary** means not an implemented send feature. Source tests are linked in the Testing phase; latest baseline CI evidence is [run 53062056435](https://github.com/Farhad-V/Web-OmniDesk/actions/runs/53062056435). Acceptance derives from current criteria, not invented test IDs. Historical source IDs are preserved below rather than silently edited.
 
+![OmniDesk • requirement trace and backlog acceptance](Diagrams/traceability-decision-flow-dark.svg)
+
+*Active IDs remain authoritative; historic or deferred IDs do not become features.* [Editable PlantUML source](Diagrams/traceability-decision-flow-dark.puml).
+
 ## Original stakeholder-to-acceptance matrix (historical snapshot)
 
 | Stakeholder Need | Functional / Quality Requirement | User Story | Use Case | Acceptance Criteria |
@@ -107,11 +111,3 @@ New or changed requirement must retain unique ID, origin, priority, current acce
 - [Previous RTM deliverable](Evidence/Deliverables/02-Traceability/RTM.md)
 - [Acceptance criteria](Evidence/acceptance-criteria.md)
 - [Traceability process](../01-Project-Planning/Evidence/Project-Management/traceability.md)
-
-## Dark-mode UML views
-
-### OmniDesk • requirement trace and backlog acceptance
-
-![OmniDesk • requirement trace and backlog acceptance](Diagrams/traceability-decision-flow-dark.svg)
-
-*Active IDs remain authoritative; historic or deferred IDs do not become features.* [Editable PlantUML source](Diagrams/traceability-decision-flow-dark.puml).

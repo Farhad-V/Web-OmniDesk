@@ -2,6 +2,8 @@
 
 **Baseline:** 29c501f21f9948b2bf8c392f84303ff03f808bc1 (main, January 1, 2027). This is a presentation and documentation revision, not a new product or production acceptance.
 
+> The inventory below records the restyling baseline. The subsequent contextual-layout review adds four distinct current/proposed System Analysis models and one migration-backed physical ERD, each embedded exactly once; all 34 numbered deliverables now place related diagrams and references beside the relevant explanatory section. No historical evidence was moved or removed. See the [current analysis catalogue](../../../diagram-guide.md#current-system-analysis-visual-additions).
+
 ## Inline image policy
 
 Each rendered model is embedded in one specialized numbered deliverable or its original historical evidence document. Other contexts link to both the SVG and its owner. Historical conceptual models are retained separately from the latest source-backed views. Two overlapping earlier formal architecture models are link-only; they remain available with their editable source. Prototype screenshots and assets are unchanged.
@@ -92,3 +94,11 @@ Each rendered model is embedded in one specialized numbered deliverable or its o
 - Non-PlantUML assets (Graphviz diagrams, hand-authored SVGs, design assets) remain as-is; they have no PlantUML source counterpart. Historical artifacts are not presented as current production evidence.
 
 [Diagram catalogue](../../../diagram-guide.md) · [Expansion verification](documentation-expansion-verification.md)
+
+## Contextual-layout follow-up
+
+- Phase 03: feasibility (1), current system analysis (1), process and data models (4), system proposal (1) inline SVG views. Historical diagrams remain in place and linked distinctly from the source-backed current models.
+- Phase 04: architecture visuals sit with architecture; physical ERD with schema/invariants; authentication, Gmail, and Telegram sequence views each follow their own explanatory paragraph; navigation model and visual design system sit with their respective design sections.
+- All 34 canonical numbered documents were checked and end-of-document diagram galleries removed. Three overlapping secondary conceptual Graphviz views were converted to links, not deleted.
+- Five new PlantUML models were rendered. Nine prior activity diagrams also received the renderer's supported color syntax, preserving action and decision content while eliminating deprecated-syntax warning banners.
+- Current inventory: 59 editable PlantUML/SVG pairs, 62 inline SVG occurrences across docs and root README, zero duplicate occurrences. All 1,104 relative Markdown links and anchors pass; all 59 rendered SVGs parse with the dark background and no renderer warning. No original tracked file removed.

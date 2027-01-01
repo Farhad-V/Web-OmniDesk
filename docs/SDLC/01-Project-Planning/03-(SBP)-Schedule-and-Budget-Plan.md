@@ -30,6 +30,10 @@ Sprints are assigned progressively from prioritized backlog and do not have a gu
 
 Historical release dates: **2026-10-02** v1.0.0-mvp.1 and **2026-10-12** v1.0.0-mvp.2 development pre-releases. These are achieved historical dates, not a future project schedule. There is no committed completion date for M5 or production. Sprint selection requires ready acceptance criteria, risk/dependencies and capacity; record planned vs actual dates only when available.
 
+![OmniDesk • milestone and release gates](Diagrams/milestone-gates-dark.svg)
+
+*Milestones are outcomes, not fixed dates or a waterfall.* [Editable PlantUML source](Diagrams/milestone-gates-dark.puml).
+
 ## Budget estimate worksheet (unapproved, values deliberately unset)
 
 | Cost category | Estimate basis | Approval / evidence needed |
@@ -52,11 +56,3 @@ Provider API changes, additional SEC control, failed release gate, cross-user ac
 - [Milestone timeline](Evidence/Project-Management/milestone-timeline.md)
 - [Product roadmap](Evidence/Project-Management/product-roadmap.md)
 - [Release record](../07-Deployment-Release/Release-History/v1.0.0-mvp.2.md)
-
-## Dark-mode UML views
-
-### OmniDesk • milestone and release gates
-
-![OmniDesk • milestone and release gates](Diagrams/milestone-gates-dark.svg)
-
-*Milestones are outcomes, not fixed dates or a waterfall.* [Editable PlantUML source](Diagrams/milestone-gates-dark.puml).

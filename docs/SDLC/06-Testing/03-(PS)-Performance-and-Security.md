@@ -59,6 +59,10 @@ The above table is original historical threat register. RISK-002 no-second-facto
 | Rendering/errors | Workspace sanitized link/sandbox tests, provider safe error classification, media auth and object URL cleanup | SEC-010/011 systematic unsafe/remote content and SEC-013 redaction verification |
 | Platform/operations | CI tests/Pint/ESLint/build, private runtime and reader timeout | SEC-014 TLS/headers/CORS, SEC-017 security/SBOM/secret gates as approved, SEC-021 monitoring/incident process |
 
+![OmniDesk • negative owner isolation test design](Diagrams/authorization-negative-sequence-dark.svg)
+
+*Existing ConversationApiTest and media/provider cases plus broader proposed matrix.* [Editable PlantUML source](Diagrams/authorization-negative-sequence-dark.puml).
+
 ## Proposed security acceptance checklist
 
 - Use two synthetic owners and attempt object IDs, provider status/sync/delete/media across boundary; assert no foreign data or runtime effects. Verify access denial and scoped side effects, not only HTTP status.
@@ -67,11 +71,3 @@ The above table is original historical threat register. RISK-002 no-second-facto
 - Review encryption and data retention, recover a synthetic backup in isolated environment, restore app key securely and verify owner boundary. Review secrets/dependencies and logs before release, record evidence or block.
 
 No destructive or external-provider attacks are run by this revision. Exact CI run is linked in test planning; full penetration/security certification is not asserted.
-
-## Dark-mode UML views
-
-### OmniDesk • negative owner isolation test design
-
-![OmniDesk • negative owner isolation test design](Diagrams/authorization-negative-sequence-dark.svg)
-
-*Existing ConversationApiTest and media/provider cases plus broader proposed matrix.* [Editable PlantUML source](Diagrams/authorization-negative-sequence-dark.puml).

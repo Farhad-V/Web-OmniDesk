@@ -94,3 +94,14 @@ These diagrams are actual PlantUML rendered to SVG (PlantUML 1.2026.10). Source 
 - **Activity — OmniDesk • incident classification and recovery** · [SVG](SDLC/08-Maintenance-Evolution/diagrams/incident-response-workflow-dark.svg) · [Editable PlantUML](SDLC/08-Maintenance-Evolution/diagrams/incident-response-workflow-dark.puml) — Proposed process; illustrative scenarios are not real production incidents.
 - **State — OmniDesk • controlled change and improvement states** · [SVG](SDLC/08-Maintenance-Evolution/diagrams/adaptive-improvement-lifecycle-dark.svg) · [Editable PlantUML](SDLC/08-Maintenance-Evolution/diagrams/adaptive-improvement-lifecycle-dark.puml) — Proposed improvement governance; original PB/SEC status remains authoritative.
 - **Activity — OmniDesk feasibility review decision gates** · [SVG](SDLC/03-System-Analysis/Diagrams/feasibility-go-no-go-dark.svg) · [Editable PlantUML](SDLC/03-System-Analysis/Diagrams/feasibility-go-no-go-dark.puml) — analysis decision aid; production feasibility unapproved.
+
+## Current system analysis visual additions
+
+- **OmniDesk • current system context and data boundary** · [SVG](SDLC/03-System-Analysis/Diagrams/current-system-context-dark.svg) · [Editable PlantUML](SDLC/03-System-Analysis/Diagrams/current-system-context-dark.puml)
+- **OmniDesk • current communication data flow (logical DFD)** · [SVG](SDLC/03-System-Analysis/Diagrams/current-communication-data-flow-dark.svg) · [Editable PlantUML](SDLC/03-System-Analysis/Diagrams/current-communication-data-flow-dark.puml)
+- **OmniDesk • provider-specific read process and failure handling** · [SVG](SDLC/03-System-Analysis/Diagrams/current-provider-read-workflow-dark.svg) · [Editable PlantUML](SDLC/03-System-Analysis/Diagrams/current-provider-read-workflow-dark.puml)
+- **OmniDesk • proposed system evolution and decision boundaries** · [SVG](SDLC/03-System-Analysis/Diagrams/proposed-system-evolution-dark.svg) · [Editable PlantUML](SDLC/03-System-Analysis/Diagrams/proposed-system-evolution-dark.puml)
+
+## Physical persistence design
+
+- **Current physical core persistence ERD** · [SVG](SDLC/04-System-Design/Diagrams/current-physical-core-erd-dark.svg) · [Editable PlantUML](SDLC/04-System-Design/Diagrams/current-physical-core-erd-dark.puml) — Migration-backed tables, FK/UK/index boundaries and polymorphic token association.

@@ -69,20 +69,20 @@ skinparam sequenceDividerFontColor #E8F3FF
 skinparam responseMessageBelowArrow true
 title OmniDesk • requirement trace and backlog acceptance
 start
-#214D5B:Record stakeholder need / requirement ID;
-#1E4269:Define priority, acceptance and risk;
+:Record stakeholder need / requirement ID; <<#214D5B>>
+:Define priority, acceptance and risk; <<#1E4269>>
 if (Current approved V1 scope?) then (yes)
-  #3D3565:Map design + backlog PB/SEC + source seam;
-  #214D5B:Design positive, negative, owner-boundary cases;
+  :Map design + backlog PB/SEC + source seam; <<#3D3565>>
+  :Design positive, negative, owner-boundary cases; <<#214D5B>>
   if (Actual check evidence recorded?) then (yes)
-    #174A43:Record exact test boundary and SHA\nTest-backed / Partial;
+    :Record exact test boundary and SHA\nTest-backed / Partial; <<#174A43>>
   else (no)
-    #493A2B:Mark pending / evidence gap;
+    :Mark pending / evidence gap; <<#493A2B>>
   endif
 else (deferred / conditional)
-  #563044:Preserve historical ID\nno implementation claim;
+  :Preserve historical ID\nno implementation claim; <<#563044>>
 endif
-#1E4269:Review at next refinement/release;
+:Review at next refinement/release; <<#1E4269>>
 stop
 caption Active IDs remain authoritative; historic or deferred IDs do not become features.
 @enduml

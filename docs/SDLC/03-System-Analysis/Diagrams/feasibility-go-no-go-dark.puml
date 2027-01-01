@@ -69,19 +69,19 @@ skinparam sequenceDividerFontColor #E8F3FF
 skinparam responseMessageBelowArrow true
 title OmniDesk • feasibility review decision gates
 start
-#214D5B:Review read-only V1 needs and provider policy;
-#1E4269:Compare local/adapter architecture options;
+:Review read-only V1 needs and provider policy; <<#214D5B>>
+:Compare local/adapter architecture options; <<#1E4269>>
 if (Source-backed local feasibility?) then (tested development)
- #174A43:Preserve verified local read-only MVP;
+ :Preserve verified local read-only MVP; <<#174A43>>
 else (not supported)
- #563044:Revise scope or adapter assumption;
+ :Revise scope or adapter assumption; <<#563044>>
  stop
 endif
-#3D3565:Assess approved target, privacy and resource costs;
+:Assess approved target, privacy and resource costs; <<#3D3565>>
 if (Production security, recovery and load evidence?) then (future verified)
- #174A43:Recommend only approved candidate to release owner;
+ :Recommend only approved candidate to release owner; <<#174A43>>
 else (currently unresolved)
- #4D3D28:Retain local pre-release; document open M5 gates;
+ :Retain local pre-release; document open M5 gates; <<#4D3D28>>
 endif
 stop
 caption Analysis decision aid; production feasibility remains conditional and unapproved.

@@ -22,6 +22,10 @@ Track backlog and release notes; do not label planned patching, rotation or back
 | Verify | focused test then exact PR/final main CI, target smoke/release review if applicable |
 | Close | record source commit/run, actual effect, remaining limitation and preventive action; do not assert root cause without evidence |
 
+[View OmniDesk • incident classification and recovery](diagrams/incident-response-workflow-dark.svg) · [Diagram context](03-%28SI%29-Support-and-Incidents.md)
+
+*Proposed process; illustrative scenarios are not real production incidents.* [Editable PlantUML source](diagrams/incident-response-workflow-dark.puml).
+
 ## Preventive maintenance plan (check frequency to be approved)
 
 | Area | Work to review | Gate before change |
@@ -33,16 +37,6 @@ Track backlog and release notes; do not label planned patching, rotation or back
 | Documentation/CI | stale requirements/status, source path changes, dependency checks and broken tests | preserve historical evidence, update exact SHA/run and realistic status |
 
 Frequency and operator are not established until real deployment owner approves monitoring/maintenance plan. Prior v1.0.0-mvp.2 fixes to authentication deadlines and silent Telegram readers/locks are recorded historical corrective work; no production defects or maintenance events are claimed. For preventive changes, open a prioritized backlog item rather than silently updating live provider credentials/config. Ensure restore/rollback plan and no unauthorized destructive or real-account action.
-
-## Dark-mode UML views
-
-### OmniDesk • incident classification and recovery
-
-[View OmniDesk • incident classification and recovery](diagrams/incident-response-workflow-dark.svg) · [Diagram context](03-%28SI%29-Support-and-Incidents.md)
-
-*Proposed process; illustrative scenarios are not real production incidents.* [Editable PlantUML source](diagrams/incident-response-workflow-dark.puml).
-
-### OmniDesk • controlled change and improvement states
 
 [View OmniDesk • controlled change and improvement states](diagrams/adaptive-improvement-lifecycle-dark.svg) · [Diagram context](04-%28AI%29-Adaptive-and-Improvements.md)
 

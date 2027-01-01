@@ -69,26 +69,26 @@ skinparam sequenceDividerFontColor #E8F3FF
 skinparam responseMessageBelowArrow true
 title OmniDesk • STLC integration and release acceptance
 start
-#1E4269:Map active requirement + risk + acceptance;
-#214D5B:Prepare isolated PostgreSQL, fake providers, UI fixtures;
+:Map active requirement + risk + acceptance; <<#1E4269>>
+:Prepare isolated PostgreSQL, fake providers, UI fixtures; <<#214D5B>>
 fork
- #174A43:Backend PHPUnit + Pint\n121 tests / 510 assertions baseline;
+ :Backend PHPUnit + Pint\n121 tests / 510 assertions baseline; <<#174A43>>
 fork again
- #3D3565:Python adapter\n22 passed baseline;
+ :Python adapter\n22 passed baseline; <<#3D3565>>
 fork again
- #1E4269:Frontend Vitest / lint / build\n57 tests baseline;
+ :Frontend Vitest / lint / build\n57 tests baseline; <<#1E4269>>
 end fork
 if (Exact PR CI green?) then (yes)
- #174A43:Merge reviewed candidate\ncheck exact final main;
+ :Merge reviewed candidate\ncheck exact final main; <<#174A43>>
 else (no)
- #563044:Reproduce defect, repair, rerun;
+ :Reproduce defect, repair, rerun; <<#563044>>
  stop
 endif
-#214D5B:Static prototype Playwright separately;
+:Static prototype Playwright separately; <<#214D5B>>
 if (Approved target and real acceptance?) then (future verified)
- #174A43:Release owner records evidence;
+ :Release owner records evidence; <<#174A43>>
 else (pending)
- #4D3D28:No production approval from CI or demo;
+ :No production approval from CI or demo; <<#4D3D28>>
 endif
 stop
 caption Exact CI evidence is separate from pending production acceptance.

@@ -29,26 +29,20 @@ The [historical v1.0.0-mvp.2 rollback notes](Release-History/v1.0.0-mvp.2.md) ap
 
 Actual host, service manager, paths, database and deployment mechanism are unknown; this runbook intentionally cannot be executed verbatim on an unknown production machine. No change has been performed. Commands are examples of planned gates, not permission to deploy.
 
-## Backup and rollback decision
-
-![Proposed backup and recovery plan](diagrams/backup-recovery-activity.svg)
-
-Rollback trigger: failed migration/health/auth, cross-user exposure, provider outage attributable to candidate, sustained resource/latency breach relative to approved thresholds or unrecoverable inconsistency. Stop promotion and preserve sanitized evidence; owner approves rollback/recovery. Prefer previous compatible artifact/config. If schema backward incompatible or data mutated, execute reviewed migration/restore plan only after validating correct target, recovery point, encryption key and impact; don't assume `migrate:rollback` safe for production. Restore in isolated drill and recheck ownership/auth/session, provider scope, data integrity and metadata before activation. Never regenerate app key over existing encrypted tokens. Historical v1.0.0-mvp.2 rollback had no schema changes; not generalizable.
-
-## Actual release record template
-
-Candidate/previous SHA, approved environment, time/owner, change/migration review, backup/restore ID **not credentials**, commands/exit statuses, smoke case actual vs expected, observations, decision/rollback and follow-up. Populate after authorized execution, not invented approval. Current application is not deployed; static Pages history is distinct.
-
-## Dark-mode UML views
-
-### OmniDesk • controlled production release and rollback
-
 [View OmniDesk • controlled production release and rollback](diagrams/release-rollback-gates-dark.svg) · [Diagram context](02-%28RP%29-Release-Planning.md)
 
 *Planned procedure only; no production actions performed.* [Editable PlantUML source](diagrams/release-rollback-gates-dark.puml).
 
-### OmniDesk • protected backup and restore drill
+## Backup and rollback decision
+
+[Earlier backup/recovery activity illustration](diagrams/backup-recovery-activity.svg) (conceptual comparison; see the detailed restore drill below).
+
+Rollback trigger: failed migration/health/auth, cross-user exposure, provider outage attributable to candidate, sustained resource/latency breach relative to approved thresholds or unrecoverable inconsistency. Stop promotion and preserve sanitized evidence; owner approves rollback/recovery. Prefer previous compatible artifact/config. If schema backward incompatible or data mutated, execute reviewed migration/restore plan only after validating correct target, recovery point, encryption key and impact; don't assume `migrate:rollback` safe for production. Restore in isolated drill and recheck ownership/auth/session, provider scope, data integrity and metadata before activation. Never regenerate app key over existing encrypted tokens. Historical v1.0.0-mvp.2 rollback had no schema changes; not generalizable.
 
 ![OmniDesk • protected backup and restore drill](diagrams/protected-backup-recovery-dark.svg)
 
 *Proposal only: backup policy, RPO/RTO and restore evidence unresolved.* [Editable PlantUML source](diagrams/protected-backup-recovery-dark.puml).
+
+## Actual release record template
+
+Candidate/previous SHA, approved environment, time/owner, change/migration review, backup/restore ID **not credentials**, commands/exit statuses, smoke case actual vs expected, observations, decision/rollback and follow-up. Populate after authorized execution, not invented approval. Current application is not deployed; static Pages history is distinct.

@@ -26,9 +26,17 @@ Document date, owner, environment and sign-off. Verify access narrowly; provide 
 | Recovery | backup retention/storage/access, RPO/RTO, restore drill, rollback/restart and ownership | no approved backup/restore/SLA record |
 | User guidance | read-only scope, connect/disconnect and error recovery, partial data/media, no send/custom views | current UX docs and historical release |
 
+[View OmniDesk • proposed production deployment](diagrams/proposed-deployment-uml-dark.svg) · [Diagram context](01-%28PP%29-Production-Preparation.md)
+
+*Proposed only; host, service manager, data protection and acceptance require approval.* [Editable PlantUML source](diagrams/proposed-deployment-uml-dark.puml).
+
 ## Planned go-live checks and communication
 
 Inform authorized owner of exact change scope, maintenance window, impact and rollback trigger. Review approved production candidate and incident contact. Validate startup/health, migration status, TLS/security headers, account ownership/email OTP, provider connect/read-only/cleanup on authorized test accounts, privacy-safe logs and actual operating thresholds. Record test evidence and residual risks, handle issue with explicit stop/rollback; deployment approval requires actual decision, not a text checkbox.
+
+[View OmniDesk • controlled production release and rollback](diagrams/release-rollback-gates-dark.svg) · [Diagram context](02-%28RP%29-Release-Planning.md)
+
+*Planned procedure only; no production actions performed.* [Editable PlantUML source](diagrams/release-rollback-gates-dark.puml).
 
 ## Handover acceptance record (blank intentionally)
 
@@ -42,17 +50,3 @@ Inform authorized owner of exact change scope, maintenance window, impact and ro
 | Maintenance follow-up and next review | pending |
 
 An offline demo on GitHub Pages is a showcase with fictional identity and no API. It is not evidence of production application deployment, availability commitments or account access. No real deployment or handover executed by documentation work.
-
-## Dark-mode UML views
-
-### OmniDesk • proposed production deployment
-
-[View OmniDesk • proposed production deployment](diagrams/proposed-deployment-uml-dark.svg) · [Diagram context](01-%28PP%29-Production-Preparation.md)
-
-*Proposed only; host, service manager, data protection and acceptance require approval.* [Editable PlantUML source](diagrams/proposed-deployment-uml-dark.puml).
-
-### OmniDesk • controlled production release and rollback
-
-[View OmniDesk • controlled production release and rollback](diagrams/release-rollback-gates-dark.svg) · [Diagram context](02-%28RP%29-Release-Planning.md)
-
-*Planned procedure only; no production actions performed.* [Editable PlantUML source](diagrams/release-rollback-gates-dark.puml).

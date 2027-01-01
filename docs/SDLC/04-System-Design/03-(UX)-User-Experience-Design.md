@@ -32,6 +32,10 @@ Primary user wants to inspect existing Gmail/Telegram communication without cont
 - Gmail and Telegram represent different loading/connection/error states. Show explicit labels and actionable retry/reconnect instead of spinning indefinitely or claiming no data. Retain user context during asynchronous request transitions and ignore stale results.
 - Use readable labels, accessible names, focus indicators, clear disabled states and reduced-motion preference. Theme changes should preserve content and control meaning. Test actual assistive technology and contrast on production candidate; don't infer WCAG compliance from design tokens.
 
+![OmniDesk • user-facing navigation and feedback states](Diagrams/ui-navigation-state-dark.svg)
+
+*Current runtime plus fixture journey; no send state in V1.* [Editable PlantUML source](Diagrams/ui-navigation-state-dark.puml).
+
 ## Prototype journey and evidence
 
 [Open live interactive demo](https://farhad-v.github.io/Web-OmniDesk/). The fictional demo is separate from application routing and does not authenticate, send mail or call providers. It demonstrates simulated auth, consent, pagination/filtering, timeline/history, attachment metadata, themes/logout. Sample code is `246810`. Confirm visible account state, disabled sending and error/empty behavior with synthetic records; full runtime acceptance requires authorized provider test accounts and real mail delivery, not sample credentials.
@@ -44,11 +48,3 @@ Primary user wants to inspect existing Gmail/Telegram communication without cont
 - [Prototype walkthrough](../../prototype/README.md)
 - [Workspace source](../../../frontend/src/components/Workspace.tsx)
 - [Historical UX evidence](../07-Deployment-Release/Release-History/v1.0.0-mvp.2.md)
-
-## Dark-mode UML views
-
-### OmniDesk • user-facing navigation and feedback states
-
-![OmniDesk • user-facing navigation and feedback states](Diagrams/ui-navigation-state-dark.svg)
-
-*Current runtime plus fixture journey; no send state in V1.* [Editable PlantUML source](Diagrams/ui-navigation-state-dark.puml).

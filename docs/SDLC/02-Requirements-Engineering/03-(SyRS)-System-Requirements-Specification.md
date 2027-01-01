@@ -24,6 +24,10 @@ Use the existing system context and integration/security catalogs for full IDs, 
 | PostgreSQL | validated owned mutations, migrations | durable data and metadata; protected provider fields; proposed persisted-message protection open |
 | Mail transport | sign-in challenge email | delivery needed for actual login; fallback logging intentionally rejected |
 
+[View OmniDesk • active requirement use cases](Diagrams/requirements-use-cases-dark.svg) · [Diagram context](04-%28SRS%29-Software-Requirements-Specification.md)
+
+*Requirement labels map to active SRS; no provider sending.* [Editable PlantUML source](Diagrams/requirements-use-cases-dark.puml).
+
 ## Full integration requirements catalog
 
 | ID | Requirement | Provider | Priority |
@@ -80,11 +84,3 @@ Targets NFR-007/008 are three seconds in stated normal MVP conditions, not measu
 - [Integration requirements](Evidence/integration-requirements.md)
 - [Non-functional requirements](Evidence/non-functional-requirements.md)
 - [Security/privacy requirements](Evidence/security-and-privacy-requirements.md)
-
-## Dark-mode UML views
-
-### OmniDesk • active requirement use cases
-
-[View OmniDesk • active requirement use cases](Diagrams/requirements-use-cases-dark.svg) · [Diagram context](04-%28SRS%29-Software-Requirements-Specification.md)
-
-*Requirement labels map to active SRS; no provider sending.* [Editable PlantUML source](Diagrams/requirements-use-cases-dark.puml).

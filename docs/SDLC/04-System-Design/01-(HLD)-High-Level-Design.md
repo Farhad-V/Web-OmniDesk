@@ -31,6 +31,10 @@ Architecture rationale focuses on modularity, provider isolation and simpler dep
 | Persistence | PostgreSQL, Laravel migrations; DB/cache settings | relational ownership, IDs/uniques, metadata/label JSON, cache for OTP and execution locks; Redis optional |
 | External systems | Gmail API, Telegram service, SMTP-compatible mail delivery | user authorization, rate-limit and temporary failure boundary; no send provider endpoint |
 
+![OmniDesk • implementation component and trust boundaries](Diagrams/runtime-components-dark.svg)
+
+*Current source topology; deployment infrastructure not established.* [Editable PlantUML source](Diagrams/runtime-components-dark.puml).
+
 ## Design choices, alternatives and consequences
 
 | Decision | Chosen / rejected alternative | Consequence / review trigger |
@@ -50,6 +54,10 @@ Earlier DD-OPEN-001/002 authentication mechanism is now Sanctum bearer token wit
 
 Browser and provider input untrusted. Never trust client-supplied user IDs; derive principal from token; restrict queries, private runtime and file paths. Provider tokens and TDLib session key are encrypted casts and hidden in serialization, while message bodies are application-readable; do not claim end-to-end encryption or host/operator isolation. Retain private backup and app key policy for future deployment. Avoid treating actual dev nodes as production topology: TLS/domain, worker supervision, monitoring, recovery, secrets storage and capacity require approved target-specific design. Release architecture acceptance maps to SEC-014–018 and M5.
 
+[View OmniDesk • owner-scoped Telegram runtime sequence](Diagrams/telegram-runtime-sequence-dark.svg) · [Diagram context](02-%28LLD%29-Low-Level-Design.md)
+
+*Source-backed per-user authorization/history/media boundary; provider sends excluded.* [Editable PlantUML source](Diagrams/telegram-runtime-sequence-dark.puml).
+
 ## Source evidence and traceability
 
 - [System architecture](Evidence/system-architecture-diagram.md)
@@ -59,17 +67,3 @@ Browser and provider input untrusted. Never trust client-supplied user IDs; deri
 - [Formal UML deployment](Diagrams/uml-deployment-dark.svg)
 - [Formal UML component](Diagrams/uml-component-dark.svg)
 - [Formal UML Gmail sequence](Diagrams/uml-gmail-sequence-dark.svg)
-
-## Dark-mode UML views
-
-### OmniDesk • implementation component and trust boundaries
-
-![OmniDesk • implementation component and trust boundaries](Diagrams/runtime-components-dark.svg)
-
-*Current source topology; deployment infrastructure not established.* [Editable PlantUML source](Diagrams/runtime-components-dark.puml).
-
-### OmniDesk • owner-scoped Telegram runtime sequence
-
-[View OmniDesk • owner-scoped Telegram runtime sequence](Diagrams/telegram-runtime-sequence-dark.svg) · [Diagram context](02-%28LLD%29-Low-Level-Design.md)
-
-*Source-backed per-user authorization/history/media boundary; provider sends excluded.* [Editable PlantUML source](Diagrams/telegram-runtime-sequence-dark.puml).

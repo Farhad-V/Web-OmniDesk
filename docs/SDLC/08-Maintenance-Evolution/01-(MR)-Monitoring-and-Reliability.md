@@ -22,6 +22,10 @@ Record uptime and actual incidents only from an approved deployed environment. V
 
 No monitoring platform, SLA, baseline threshold, production RPO/RTO or alert destination established. Set thresholds based on measured target and accepted objectives, not arbitrary numbers; define aggregation window, severity, owner, escalation channel and privacy-safe retention before enabling. Do not record user phone/email, provider token, OTP or message content in telemetry. Historical pre-release documented Telegram reader timeout/lock cleanup; that is source evidence, not current monitored uptime.
 
+![OmniDesk • monitoring and reliability signals](diagrams/monitoring-boundaries-dark.svg)
+
+*Proposed signals and escalation, not a deployed monitoring stack.* [Editable PlantUML source](diagrams/monitoring-boundaries-dark.puml).
+
 ## Reliability acceptance and operations review
 
 1. Approve representative traffic/fixture size and measure API/DB/provider outcomes, establish baseline and threshold rationale.
@@ -29,16 +33,6 @@ No monitoring platform, SLA, baseline threshold, production RPO/RTO or alert des
 3. Confirm encrypted backups and isolated restore including app key access policy, verify health/ownership and compare appropriate data integrity with synthetic fixture.
 4. Record review timestamp, target, owner, threshold/event, actual observed result, action and retest. Tell owner only meaningful failures; use incident plan for security/data risk. Do not claim reliability from a healthy static Pages link.
 
-## Dark-mode UML views
-
-### OmniDesk • protected backup and restore drill
-
 [View OmniDesk • protected backup and restore drill](../07-Deployment-Release/diagrams/protected-backup-recovery-dark.svg) · [Diagram context](../07-Deployment-Release/03-%28PR%29-Production-Release.md)
 
 *Proposal only: backup policy, RPO/RTO and restore evidence unresolved.* [Editable PlantUML source](../07-Deployment-Release/diagrams/protected-backup-recovery-dark.puml).
-
-### OmniDesk • monitoring and reliability signals
-
-![OmniDesk • monitoring and reliability signals](diagrams/monitoring-boundaries-dark.svg)
-
-*Proposed signals and escalation, not a deployed monitoring stack.* [Editable PlantUML source](diagrams/monitoring-boundaries-dark.puml).

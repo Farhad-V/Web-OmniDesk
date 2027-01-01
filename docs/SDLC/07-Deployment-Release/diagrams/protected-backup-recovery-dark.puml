@@ -69,16 +69,16 @@ skinparam sequenceDividerFontColor #E8F3FF
 skinparam responseMessageBelowArrow true
 title OmniDesk • protected backup and restore drill
 start
-#3D3565:Approve data lifecycle, backup scope and key custody;
-#214D5B:Capture encrypted copy under restricted roles;
-#1E4269:Restore synthetic/authorized copy in isolated target;
-#174A43:Validate schema compatibility, key recovery, owner access;
+:Approve data lifecycle, backup scope and key custody; <<#3D3565>>
+:Capture encrypted copy under restricted roles; <<#214D5B>>
+:Restore synthetic/authorized copy in isolated target; <<#1E4269>>
+:Validate schema compatibility, key recovery, owner access; <<#174A43>>
 if (Integrity + safe application health confirmed?) then (yes)
- #174A43:Record measured recovery time / recovery point;
+ :Record measured recovery time / recovery point; <<#174A43>>
 else (no)
- #563044:Investigate failure; do not activate production;
+ :Investigate failure; do not activate production; <<#563044>>
 endif
-#1E4269:Review retention and access under approved policy;
+:Review retention and access under approved policy; <<#1E4269>>
 stop
 caption Proposal only: backup policy, RPO/RTO and restore evidence unresolved.
 @enduml

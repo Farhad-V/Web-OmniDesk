@@ -27,6 +27,22 @@ Provider sending, advanced workflow/settings and production hardening remain bou
 | Telegram authorization/status | normalize international phone, code/password continue own connection, isolated runtime/lock; reconcile interrupted state | TelegramIntegrationTest, TelegramAdapterEnvironmentTest | PB-024/025/026 remain recorded in progress |
 | Telegram discovery/media | bounded read-only chat/history, partial results retained; auth connected owner, media paths inside private runtime; cleanup only connection directory | TelegramIntegrationTest, TelegramMediaTest; Python adapter tests | unsupported media/partial data; no send operations |
 
+[View OmniDesk • implementation component and trust boundaries](../04-System-Design/Diagrams/runtime-components-dark.svg) · [Diagram context](../04-System-Design/01-%28HLD%29-High-Level-Design.md)
+
+*Current source topology; deployment infrastructure not established.* [Editable PlantUML source](../04-System-Design/Diagrams/runtime-components-dark.puml).
+
+[View OmniDesk • password sign-in / OTP sequence](../04-System-Design/Diagrams/password-otp-sequence-dark.svg) · [Diagram context](../04-System-Design/02-%28LLD%29-Low-Level-Design.md)
+
+*Current login path: registration currently issues direct token; SEC-005 lifecycle remains separate.* [Editable PlantUML source](../04-System-Design/Diagrams/password-otp-sequence-dark.puml).
+
+[View OmniDesk • Gmail synchronization and failure invariant](../04-System-Design/Diagrams/gmail-sync-sequence-dark.svg) · [Diagram context](../04-System-Design/02-%28LLD%29-Low-Level-Design.md)
+
+*Source-backed cursor/snapshot/dedup behavior; no provider write path.* [Editable PlantUML source](../04-System-Design/Diagrams/gmail-sync-sequence-dark.puml).
+
+[View OmniDesk • owner-scoped Telegram runtime sequence](../04-System-Design/Diagrams/telegram-runtime-sequence-dark.svg) · [Diagram context](../04-System-Design/02-%28LLD%29-Low-Level-Design.md)
+
+*Source-backed per-user authorization/history/media boundary; provider sends excluded.* [Editable PlantUML source](../04-System-Design/Diagrams/telegram-runtime-sequence-dark.puml).
+
 ## Error and data handling rules
 
 All protected API paths require current Sanctum identity; never trust a requested user_id as authorization. UI/API should distinguish input invalid, unauthorized, not found, external auth/rate limits and temporary provider error, without returning secrets or raw paths. A failed page may retain old data; do not advance cursor or misrepresent empty response. Telegram runtime cleanup retry must not remove other sessions. Provider token/database key encrypted at rest but message body storage not claimed encrypted end-to-end. Use sanitized synthetic fixtures only in tests.
@@ -43,29 +59,3 @@ Before adding feature, map requirements/AC/backlog/risk, write focused regressio
 - [Telegram adapter](../../../backend/app/Services/TelegramAdapterService.php)
 - [Conversation API](../../../backend/app/Http/Controllers/ConversationController.php)
 - [Release evidence](../07-Deployment-Release/Release-History/v1.0.0-mvp.2.md)
-
-## Dark-mode UML views
-
-### OmniDesk • implementation component and trust boundaries
-
-[View OmniDesk • implementation component and trust boundaries](../04-System-Design/Diagrams/runtime-components-dark.svg) · [Diagram context](../04-System-Design/01-%28HLD%29-High-Level-Design.md)
-
-*Current source topology; deployment infrastructure not established.* [Editable PlantUML source](../04-System-Design/Diagrams/runtime-components-dark.puml).
-
-### OmniDesk • password sign-in / OTP sequence
-
-[View OmniDesk • password sign-in / OTP sequence](../04-System-Design/Diagrams/password-otp-sequence-dark.svg) · [Diagram context](../04-System-Design/02-%28LLD%29-Low-Level-Design.md)
-
-*Current login path: registration currently issues direct token; SEC-005 lifecycle remains separate.* [Editable PlantUML source](../04-System-Design/Diagrams/password-otp-sequence-dark.puml).
-
-### OmniDesk • Gmail synchronization and failure invariant
-
-[View OmniDesk • Gmail synchronization and failure invariant](../04-System-Design/Diagrams/gmail-sync-sequence-dark.svg) · [Diagram context](../04-System-Design/02-%28LLD%29-Low-Level-Design.md)
-
-*Source-backed cursor/snapshot/dedup behavior; no provider write path.* [Editable PlantUML source](../04-System-Design/Diagrams/gmail-sync-sequence-dark.puml).
-
-### OmniDesk • owner-scoped Telegram runtime sequence
-
-[View OmniDesk • owner-scoped Telegram runtime sequence](../04-System-Design/Diagrams/telegram-runtime-sequence-dark.svg) · [Diagram context](../04-System-Design/02-%28LLD%29-Low-Level-Design.md)
-
-*Source-backed per-user authorization/history/media boundary; provider sends excluded.* [Editable PlantUML source](../04-System-Design/Diagrams/telegram-runtime-sequence-dark.puml).

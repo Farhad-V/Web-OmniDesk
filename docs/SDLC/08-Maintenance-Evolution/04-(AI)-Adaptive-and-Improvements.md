@@ -19,6 +19,10 @@ Use the [backlog](../01-Project-Planning/Evidence/Project-Management/product-bac
 | UX/performance feedback | task completion and error symptoms, resource/latency measurements, accessibility | define requirement/AC and measurable baseline; test changed journey, not only demo |
 | New provider or write/send capability | new permission/consent, threat model, architecture/data and explicit user approval requirements | outside current V1; proposal reviewed before backlog/scope change, never silently implement |
 
+![OmniDesk • controlled change and improvement states](diagrams/adaptive-improvement-lifecycle-dark.svg)
+
+*Proposed improvement governance; original PB/SEC status remains authoritative.* [Editable PlantUML source](diagrams/adaptive-improvement-lifecycle-dark.puml).
+
 ## Improvement backlog and prioritization method
 
 1. Preserve existing PB and SEC item IDs/recorded status. New proposal contains issue, user/business outcome, affected requirements, dependency, severity/risk, cost/schedule impact and acceptance.
@@ -29,11 +33,3 @@ Use the [backlog](../01-Project-Planning/Evidence/Project-Management/product-bac
 ## Maintenance feedback and technical debt review
 
 Track recurring defects, provider failures, test gaps, outdated documentation, dependency/runtime risk and user experience. Evaluate severity and measurable outcome, avoid adding infrastructure prematurely. Record verification status and date only for actual completed work; proposed improvements and hypothetical incidents are not history. Production deployment, monitoring/backup policy, named operators and availability targets remain unresolved. Static demo is not real provider or release evidence.
-
-## Dark-mode UML views
-
-### OmniDesk • controlled change and improvement states
-
-![OmniDesk • controlled change and improvement states](diagrams/adaptive-improvement-lifecycle-dark.svg)
-
-*Proposed improvement governance; original PB/SEC status remains authoritative.* [Editable PlantUML source](diagrams/adaptive-improvement-lifecycle-dark.puml).

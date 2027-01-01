@@ -35,17 +35,13 @@ Recommendation: keep read-only V1 and staged validation, with go/no-go gates bef
 
 Feasibility is conditional on these gates; no legal compliance assessment or paid resource commitment is asserted. Recommend retaining the verified local MVP and no send scope pending validated target. Re-evaluate if provider access policies, runtime support or privacy requirements change.
 
+![Feasibility review decision gates](Diagrams/feasibility-go-no-go-dark.svg)
+
+*Analysis decision aid; production feasibility remains conditional and unapproved.* [Editable PlantUML source](Diagrams/feasibility-go-no-go-dark.puml).
+
 ## Source evidence and traceability
 
 - [Assumptions](../01-Project-Planning/Evidence/Project-Definition/assumptions-and-constraints.md)
 - [Analysis decisions](Evidence/analysis-decisions-and-open-questions.md)
 - [Threat model](Evidence/security-threat-model-and-risk-register.md)
 - [Development release](../07-Deployment-Release/Release-History/v1.0.0-mvp.2.md)
-
-## Dark-mode UML views
-
-### Feasibility review decision gates
-
-![Feasibility review decision gates](Diagrams/feasibility-go-no-go-dark.svg)
-
-*Analysis decision aid; production feasibility remains conditional and unapproved.* [Editable PlantUML source](Diagrams/feasibility-go-no-go-dark.puml).

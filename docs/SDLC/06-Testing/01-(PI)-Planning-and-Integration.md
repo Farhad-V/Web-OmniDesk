@@ -36,6 +36,10 @@ The shared [CI workflow](../../../.github/workflows/ci.yml) runs PostgreSQL migr
 
 Project engineer/maintainer owns test preparation and reproducible PR CI; release owner signs off target-specific acceptance. This records roles, not a staffed independent QA sign-off. Entry: ready requirement and agreed acceptance, clean isolated environment, dependency locks, synthetic fixtures. Exit for code integration: all relevant checks green, no unexplained failures and review complete; production go/no-go requires M5 gates beyond CI.
 
+![OmniDesk • STLC integration and release acceptance](Diagrams/stlc-evidence-gates-dark.svg)
+
+*Exact CI evidence is separate from pending production acceptance.* [Editable PlantUML source](Diagrams/stlc-evidence-gates-dark.puml).
+
 ## Exact baseline automated execution evidence
 
 [GitHub Actions run 53062056435](https://github.com/Farhad-V/Web-OmniDesk/actions/runs/53062056435) for exact main baseline `9b61465e...` completed successfully on 2027-01-01. Job logs are recorded evidence, not tests re-run by editing this document.
@@ -64,6 +68,10 @@ Project engineer/maintainer owns test preparation and reproducible PR CI; releas
 
 Case labels INT-xx index existing suites; not fabricated new test files or separate executions. For granular checks inspect individual method names, logs and fixtures.
 
+[View OmniDesk • Gmail synchronization and failure invariant](../04-System-Design/Diagrams/gmail-sync-sequence-dark.svg) · [Diagram context](../04-System-Design/02-%28LLD%29-Low-Level-Design.md)
+
+*Source-backed cursor/snapshot/dedup behavior; no provider write path.* [Editable PlantUML source](../04-System-Design/Diagrams/gmail-sync-sequence-dark.puml).
+
 ## Reproduction commands (isolated test environment)
 
 ```sh
@@ -83,17 +91,3 @@ npm run build
 ```
 
 Do not run destructive migrations against actual data or use production secrets. For offline prototype separately `python docs/prototype/verify.py` with Playwright, Pillow and installed compatible Chromium. Exact CI setup is `.github/workflows/ci.yml`. On failure record SHA, case, expected/actual, environment, severity/privacy-safe trace and fix/verification PR; don't change test target to hide failure.
-
-## Dark-mode UML views
-
-### OmniDesk • Gmail synchronization and failure invariant
-
-[View OmniDesk • Gmail synchronization and failure invariant](../04-System-Design/Diagrams/gmail-sync-sequence-dark.svg) · [Diagram context](../04-System-Design/02-%28LLD%29-Low-Level-Design.md)
-
-*Source-backed cursor/snapshot/dedup behavior; no provider write path.* [Editable PlantUML source](../04-System-Design/Diagrams/gmail-sync-sequence-dark.puml).
-
-### OmniDesk • STLC integration and release acceptance
-
-![OmniDesk • STLC integration and release acceptance](Diagrams/stlc-evidence-gates-dark.svg)
-
-*Exact CI evidence is separate from pending production acceptance.* [Editable PlantUML source](Diagrams/stlc-evidence-gates-dark.puml).
