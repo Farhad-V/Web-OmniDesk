@@ -28,7 +28,7 @@ Visibility and readability are explicit priorities, alongside transparency, moti
 ## Evidence on Hand
 
 README.md, frontend/README.md, backend/routes/api.php, frontend/src/lib/api.ts,
-and docs/Releases/v1/v1.0.0-mvp.1.md describe the implemented MVP.
+and docs/SDLC/07-Deployment-Release/Release-History/v1.0.0-mvp.1.md describe the implemented MVP.
 Provider data must come from existing APIs. No invented activity or operational measurements.
 
 ## Open Decisions

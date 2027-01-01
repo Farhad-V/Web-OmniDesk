@@ -1,0 +1,19 @@
+digraph G {
+  graph [rankdir=LR, bgcolor="#101e27", fontname="DejaVu Sans", fontcolor="#e8f6f1", labelloc=t, label="OmniDesk implementation evidence\nCurrent source seams and automated checks", pad=".25", nodesep=".45", ranksep=".75"];
+  node [shape=box, style="rounded,filled", fillcolor="#193a42", color="#64e6e6", fontcolor="#e8f6f1", fontname="DejaVu Sans", margin=".18,.12"];
+  edge [color="#8bafb5", fontcolor="#ffcc73", fontname="DejaVu Sans", arrowsize=.75];
+  a [label="REST API\nLaravel routes"];
+  b [label="React / TypeScript\nApp and Workspace"];
+  c [label="PostgreSQL\nmodels and migrations"];
+  d [label="Gmail services\nOAuth + sync"];
+  e [label="Telegram adapter\nprivate TDLib runtime"];
+  f [label="CI evidence\nBackend and Frontend"];
+  b -> a [label="REST/JSON"];
+  a -> c [label="owner-scoped"];
+  a -> d;
+  a -> e;
+  c -> f [label="feature tests"];
+  d -> f [label="connector tests"];
+  e -> f [label="adapter tests"];
+  b -> f [label="UI tests"];
+}

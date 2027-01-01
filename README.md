@@ -24,23 +24,23 @@ OmniDesk is a unified communication workspace integrating Gmail and Telegram in 
 - Read-only Telegram integration through a local TDLib adapter.
 - Unified workspace with conversation views, filters, read/unread overview and responsive light/dark themes.
 
-**Release:** [v1.0.0-mvp.2](docs/Releases/v1/v1.0.0-mvp.2.md) (pre-release, 12 October 2026). Both provider integrations were exercised in the development workspace. Message sending is outside the current MVP.
+**Release:** [v1.0.0-mvp.2](docs/SDLC/07-Deployment-Release/Release-History/v1.0.0-mvp.2.md) (pre-release, 12 October 2026). Both provider integrations were exercised in the development workspace. Message sending is outside the current MVP.
 
 ## UML architecture
 
-![UML deployment diagram: development host, execution environments, artifacts and external services](docs/architecture-visuals/uml-deployment-dark.svg)
+![UML deployment diagram: development host, execution environments, artifacts and external services](docs/SDLC/04-System-Design/Diagrams/uml-deployment-dark.svg)
 
-[Editable PlantUML](docs/architecture-visuals/uml-deployment.puml) · [Deployment design](docs/SDLC/04-system-design/deployment-architecture.md) · [Development setup](backend/README.md)
+[Editable PlantUML](docs/SDLC/04-System-Design/Diagrams/uml-deployment.puml) · [Deployment design](docs/SDLC/04-System-Design/Evidence/deployment-architecture.md) · [Development setup](backend/README.md)
 
-![UML component diagram: React, REST interface, Laravel controllers, persistence and adapters](docs/architecture-visuals/uml-component-dark.svg)
+![UML component diagram: React, REST interface, Laravel controllers, persistence and adapters](docs/SDLC/04-System-Design/Diagrams/uml-component-dark.svg)
 
-[Editable PlantUML](docs/architecture-visuals/uml-component.puml) · [Component design](docs/SDLC/04-system-design/component-diagram.md) · [API routes](backend/routes/api.php)
+[Editable PlantUML](docs/SDLC/04-System-Design/Diagrams/uml-component.puml) · [Component design](docs/SDLC/04-System-Design/Evidence/component-diagram.md) · [API routes](backend/routes/api.php)
 
-![UML sequence diagram: authenticated Gmail page synchronization with loop and alternatives](docs/architecture-visuals/uml-gmail-sequence-dark.svg)
+![UML sequence diagram: authenticated Gmail page synchronization with loop and alternatives](docs/SDLC/04-System-Design/Diagrams/uml-gmail-sequence-dark.svg)
 
-[Editable PlantUML](docs/architecture-visuals/uml-gmail-sequence.puml) · [Synchronization service](backend/app/Services/GmailMessageSyncService.php) · [Pre-release evidence](docs/Releases/v1/v1.0.0-mvp.2.md)
+[Editable PlantUML](docs/SDLC/04-System-Design/Diagrams/uml-gmail-sequence.puml) · [Synchronization service](backend/app/Services/GmailMessageSyncService.php) · [Pre-release evidence](docs/SDLC/07-Deployment-Release/Release-History/v1.0.0-mvp.2.md)
 
-The SVG previews are hand-authored UML drawings; their corresponding PlantUML sources are editable textual views. [Previous architecture overview illustrations](docs/architecture-visuals/) remain available.
+The SVG previews are hand-authored UML drawings; their corresponding PlantUML sources are editable textual views. [Previous architecture overview illustrations](docs/SDLC/04-System-Design/Diagrams/) remain available.
 
 ## Interactive prototype
 
@@ -60,21 +60,21 @@ The prototype uses the application's actual CSS and bundled font with fictional 
 - **React + TypeScript:** reusable, typed interactive workspace; **PostgreSQL:** relational integrity and transactional synchronization.
 - **REST/JSON + provider adapters:** stable client boundary; isolate Gmail OAuth/API and Telegram TDLib integration from core logic.
 
-[Technology choices and trade-offs](docs/SDLC/04-system-design/technology-decisions-summary.md) · [Architecture](docs/SDLC/04-system-design/system-architecture-diagram.md)
+[Technology choices and trade-offs](docs/SDLC/04-System-Design/Evidence/technology-decisions-summary.md) · [Architecture](docs/SDLC/04-System-Design/Evidence/system-architecture-diagram.md)
 
 ## Engineering and quality
 
-[Core SDLC deliverables by phase](docs/SDLC/DELIVERABLES.md)
+[34 core SDLC deliverables by phase](docs/SDLC/DELIVERABLES.md) · [Diagram catalogue](docs/diagram-guide.md)
 
-- **SDLC:** [Planning](docs/SDLC/01-project-planning/project-planning-overview.md) · [Requirements](docs/SDLC/02-requirements-engineering/functional-requirements.md) · [Architecture](docs/SDLC/04-system-design/system-architecture-diagram.md) · [Implementation](docs/SDLC/05-implementation/implementation-overview.md)
-- **STLC:** [Testing phase and evidence](docs/SDLC/06-testing/README.md) · [Traceability](docs/SDLC/02-requirements-engineering/requirements-traceability-matrix.md) · [Prototype verification](docs/prototype/README.md)
-- **Release verification:** 120 backend, 57 frontend and 22 Telegram adapter tests passed for v1.0.0-mvp.2 ([release evidence](docs/Releases/v1/v1.0.0-mvp.2.md)). The offline prototype has separate browser smoke checks.
+- **SDLC:** [Planning](docs/SDLC/01-Project-Planning/README.md) · [Requirements](docs/SDLC/02-Requirements-Engineering/README.md) · [Architecture](docs/SDLC/04-System-Design/README.md) · [Implementation](docs/SDLC/05-Implementation/README.md)
+- **STLC:** [Testing phase and evidence](docs/SDLC/06-Testing/README.md) · [Traceability](docs/SDLC/02-Requirements-Engineering/05-%28RTM%29-Requirements-Traceability-Matrix.md) · [Prototype verification](docs/prototype/README.md)
+- **Release verification:** 120 backend, 57 frontend and 22 Telegram adapter tests passed for v1.0.0-mvp.2 ([release evidence](docs/SDLC/07-Deployment-Release/Release-History/v1.0.0-mvp.2.md)). The offline prototype has separate browser smoke checks.
 
-[Documentation map](docs/README.md) · [Deployment](docs/SDLC/07-deployment/README.md) · [Maintenance](docs/SDLC/08-maintenance/README.md)
+[Documentation map](docs/README.md) · [Deployment](docs/SDLC/07-Deployment-Release/README.md) · [Maintenance](docs/SDLC/08-Maintenance-Evolution/README.md)
 
 ## License
 
-OmniDesk's original software and documentation are licensed under the [MIT License](./LICENSE).
+OmniDesk's original software and documentation are licensed under the [MIT License](LICENSE).
 Copyright (c) 2026 Farhad Valizadegan.
 
 Third-party components and materials remain under their respective licenses and notices, including the bundled [Space Grotesk font](frontend/public/fonts/OFL.txt) under SIL OFL 1.1. Preserve all applicable third-party attributions and license notices.

@@ -72,4 +72,4 @@ Current backend baseline:
 
 Engineering decisions, requirements, Sprint history, backlog state, and release documentation live under `../docs`.
 
-Do not use Sprint documents as the canonical Product Backlog. Canonical `PB-###` identifiers are defined in `../docs/Project-Management/product-backlog.md`.
+Do not use Sprint documents as the canonical Product Backlog. Canonical `PB-###` identifiers are defined in `../docs/SDLC/01-Project-Planning/Evidence/Project-Management/product-backlog.md`.

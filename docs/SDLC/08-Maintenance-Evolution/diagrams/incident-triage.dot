@@ -1,0 +1,16 @@
+digraph G {
+  graph [rankdir=TB, bgcolor="#101e27", fontname="DejaVu Sans", fontcolor="#e8f6f1", labelloc=t, label="OmniDesk incident triage proposal\nFuture production workflow; no incident history asserted", pad=".25", nodesep=".45", ranksep=".45"];
+  node [shape=box, style="rounded,filled", fillcolor="#193a42", color="#64e6e6", fontcolor="#e8f6f1", fontname="DejaVu Sans", margin=".18,.12"];
+  edge [color="#8bafb5", fontcolor="#ffcc73", fontname="DejaVu Sans", arrowsize=.75];
+  a [label="Intake sanitized report\ntime / version / symptom"];
+  b [label="Classify\nprovider / app / security"];
+  c [label="Contain and escalate\nno credentials in logs"];
+  d [label="Approved recovery\nowner scope and health"];
+  e [label="Root cause and regression"];
+  f [label="Backlog / closure evidence"];
+  a -> b;
+  b -> c [label="severity"];
+  c -> d;
+  d -> e;
+  e -> f;
+}
