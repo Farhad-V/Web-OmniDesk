@@ -1,0 +1,21 @@
+digraph G {
+  graph [rankdir=LR, bgcolor="#101e27", fontname="DejaVu Sans", fontcolor="#e8f6f1", labelloc=t, label="OmniDesk verification layers\nTesting is iterative; live provider and production acceptance require distinct evidence", pad=".25", nodesep=".45", ranksep=".75"];
+  node [shape=box, style="rounded,filled", fillcolor="#193a42", color="#64e6e6", fontcolor="#e8f6f1", fontname="DejaVu Sans", margin=".18,.12"];
+  edge [color="#8bafb5", fontcolor="#ffcc73", fontname="DejaVu Sans", arrowsize=.75];
+  a [label="Requirements / RTM"];
+  b [label="Backend tests\nLaravel + PostgreSQL"];
+  c [label="Frontend tests\nVitest + lint/build"];
+  d [label="Python TDLib\nadapter tests"];
+  e [label="Offline static demo\nPlaywright smoke checks"];
+  f [label="PR + main CI\nbackend/frontend jobs"];
+  g [label="Production acceptance\npending target-specific checks"];
+  a -> b;
+  a -> c;
+  a -> d;
+  a -> e [label="separate"];
+  b -> f;
+  c -> f;
+  d -> f;
+  f -> g [label="supplements"];
+  e -> g [label="not a substitute"];
+}

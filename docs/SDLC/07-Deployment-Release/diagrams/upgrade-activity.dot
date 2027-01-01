@@ -1,0 +1,16 @@
+digraph G {
+  graph [rankdir=TB, bgcolor="#101e27", fontname="DejaVu Sans", fontcolor="#e8f6f1", labelloc=t, label="OmniDesk release and rollback gates\nPlanned release procedure; static demonstration does not deploy the application", pad=".25", nodesep=".45", ranksep=".45"];
+  node [shape=box, style="rounded,filled", fillcolor="#193a42", color="#64e6e6", fontcolor="#e8f6f1", fontname="DejaVu Sans", margin=".18,.12"];
+  edge [color="#8bafb5", fontcolor="#ffcc73", fontname="DejaVu Sans", arrowsize=.75];
+  a [label="Pin candidate\nPR/main CI green"];
+  b [label="Review migration\nbackup and rollback"];
+  c [label="Stage approved artifact"];
+  d [label="Health / auth / provider\nscoped acceptance"];
+  e [label="Monitor and handover"];
+  f [label="Restore/rollback\napproved recovery procedure"];
+  a -> b;
+  b -> c [label="ready"];
+  c -> d;
+  d -> e [label="pass"];
+  d -> f [label="fail"];
+}

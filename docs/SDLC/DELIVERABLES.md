@@ -1,51 +1,16 @@
-# SDLC engineering deliverables
+# SDLC deliverables
 
-These concise engineering outputs organize the existing lifecycle artifacts by purpose. They preserve canonical records and distinguish requirements/design, implementation and verified results. This structure is project-specific; it is not a mandated standard. The [documentation map](../README.md) explains the wider project organization.
+**Purpose:** 34 canonical numbered reviewer-facing outputs in the eight lifecycle areas. These concise syntheses complement detailed preserved project evidence. Source requirement IDs and historical status remain unchanged. The documentation synthesis reflects the existing application and its latest verified documentation/prototype baseline; no new development, approval or production deployment is claimed.
 
-## 01 project planning
+| Phase | Core deliverables |
+| --- | --- |
+| [Project planning](01-Project-Planning/README.md) | [Project Charter (PC)](01-Project-Planning/01-%28PC%29-Project-Charter.md) · [Scope Statement and Work Breakdown Structure (SS-WBS)](01-Project-Planning/02-%28SS-WBS%29-Scope-Statement-and-Work-Breakdown-Structure.md) · [Schedule and Budget Plan (SBP)](01-Project-Planning/03-%28SBP%29-Schedule-and-Budget-Plan.md) · [Risk, Quality and Communication Plan (RQCP)](01-Project-Planning/04-%28RQCP%29-Risk-Quality-and-Communication-Plan.md) |
+| [Requirements engineering](02-Requirements-Engineering/README.md) | [Business Requirements Specification (BRS)](02-Requirements-Engineering/01-%28BRS%29-Business-Requirements-Specification.md) · [Stakeholder Requirements Specification (StRS)](02-Requirements-Engineering/02-%28StRS%29-Stakeholder-Requirements-Specification.md) · [System Requirements Specification (SyRS)](02-Requirements-Engineering/03-%28SyRS%29-System-Requirements-Specification.md) · [Software Requirements Specification (SRS)](02-Requirements-Engineering/04-%28SRS%29-Software-Requirements-Specification.md) · [Requirements Traceability Matrix (RTM)](02-Requirements-Engineering/05-%28RTM%29-Requirements-Traceability-Matrix.md) · [Product Backlog (PB)](02-Requirements-Engineering/06-%28PB%29-Product-Backlog.md) |
+| [System analysis](03-System-Analysis/README.md) | [Feasibility Study (FS)](03-System-Analysis/01-%28FS%29-Feasibility-Study.md) · [Current System Analysis (CSA)](03-System-Analysis/02-%28CSA%29-Current-System-Analysis.md) · [Process and Data Models (PDM)](03-System-Analysis/03-%28PDM%29-Process-and-Data-Models.md) · [System Proposal (SP)](03-System-Analysis/04-%28SP%29-System-Proposal.md) |
+| [System design](04-System-Design/README.md) | [High-Level Design (HLD)](04-System-Design/01-%28HLD%29-High-Level-Design.md) · [Low-Level Design (LLD)](04-System-Design/02-%28LLD%29-Low-Level-Design.md) · [User Experience Design (UX)](04-System-Design/03-%28UX%29-User-Experience-Design.md) · [User Interface Design (UI)](04-System-Design/04-%28UI%29-User-Interface-Design.md) |
+| [Implementation](05-Implementation/README.md) | [Backend Foundation and Data (BFD)](05-Implementation/01-%28BFD%29-Backend-Foundation-and-Data.md) · [Backend Features (BE)](05-Implementation/02-%28BE%29-Backend-Features.md) · [UI Foundation (UIF)](05-Implementation/03-%28UIF%29-UI-Foundation.md) · [Frontend Features (FE)](05-Implementation/04-%28FE%29-Frontend-Features.md) |
+| [Testing](06-Testing/README.md) | [Planning and Integration](06-Testing/01-%28PI%29-Planning-and-Integration.md) · [System and Acceptance](06-Testing/02-%28SA%29-System-and-Acceptance.md) · [Performance and Security](06-Testing/03-%28PS%29-Performance-and-Security.md) · [User Experience](06-Testing/04-%28UX%29-User-Experience.md) |
+| [Deployment and release](07-Deployment-Release/README.md) | [Production Preparation](07-Deployment-Release/01-%28PP%29-Production-Preparation.md) · [Release Planning](07-Deployment-Release/02-%28RP%29-Release-Planning.md) · [Production Release](07-Deployment-Release/03-%28PR%29-Production-Release.md) · [Go-Live and Handover](07-Deployment-Release/04-%28GLH%29-Go-Live-and-Handover.md) |
+| [Maintenance and evolution](08-Maintenance-Evolution/README.md) | [Monitoring and Reliability](08-Maintenance-Evolution/01-%28MR%29-Monitoring-and-Reliability.md) · [Corrective and Preventive](08-Maintenance-Evolution/02-%28CP%29-Corrective-and-Preventive.md) · [Support and Incidents](08-Maintenance-Evolution/03-%28SI%29-Support-and-Incidents.md) · [Adaptive and Improvements](08-Maintenance-Evolution/04-%28AI%29-Adaptive-and-Improvements.md) |
 
-- [Project plan](01-project-planning/Deliverables/01-Scope/PROJECT-PLAN.md)
-- [Risk register](01-project-planning/Deliverables/02-Risks/RISK-REGISTER.md)
-
-## 02 requirements engineering
-
-- [Software requirements specification (SRS)](02-requirements-engineering/Deliverables/01-Specification/SRS.md)
-- [Requirements traceability matrix (RTM)](02-requirements-engineering/Deliverables/02-Traceability/RTM.md)
-- [Acceptance criteria](02-requirements-engineering/Deliverables/03-Acceptance/ACCEPTANCE-CRITERIA.md)
-
-## 03 system analysis
-
-- [System analysis](03-system-analysis/Deliverables/01-Models/SYSTEM-ANALYSIS.md)
-- [Data flows and synchronization](03-system-analysis/Deliverables/02-Workflows/DATA-FLOWS.md)
-
-## 04 system design
-
-- [Software design description (SDD)](04-system-design/Deliverables/01-Architecture/SDD.md)
-- [API and data design](04-system-design/Deliverables/02-Data/API-DATA-DESIGN.md)
-- [UI design and interaction](04-system-design/Deliverables/03-UX/UI-DESIGN.md)
-
-## 05 implementation
-
-- [Implementation summary](05-implementation/Deliverables/01-Implementation/IMPLEMENTATION-SUMMARY.md)
-- [Build and developer verification](05-implementation/Deliverables/02-Verification/BUILD-AND-VERIFICATION.md)
-
-## 06 testing
-
-[Planning and Integration](06-testing/01-(PI)-Planning-and-Integration.md) · [System and Acceptance](06-testing/02-(SA)-System-and-Acceptance.md) · [Performance and Security](06-testing/03-(PS)-Performance-and-Security.md) · [User Experience](06-testing/04-(UX)-User-Experience.md)
-
-- [STLC test plan](06-testing/Deliverables/01-Planning/STLC-TEST-PLAN.md)
-- [Test report: recorded pre-release](06-testing/Deliverables/02-Results/TEST-REPORT.md)
-
-## 07 deployment
-
-[Production Preparation](07-deployment/01-(PP)-Production-Preparation.md) · [Release Planning](07-deployment/02-(RP)-Release-Planning.md) · [Production Release](07-deployment/03-(PR)-Production-Release.md) · [Go-Live and Handover](07-deployment/04-(GLH)-Go-Live-and-Handover.md)
-
-- [Release readiness](07-deployment/Deliverables/01-Release/RELEASE-READINESS.md)
-- [Deployment runbook (development only)](07-deployment/Deliverables/02-Operations/DEPLOYMENT-RUNBOOK.md)
-
-## 08 maintenance
-
-[Monitoring and Reliability](08-maintenance/01-(MR)-Monitoring-and-Reliability.md) · [Corrective and Preventive](08-maintenance/02-(CP)-Corrective-and-Preventive.md) · [Support and Incidents](08-maintenance/03-(SI)-Support-and-Incidents.md) · [Adaptive and Improvements](08-maintenance/04-(AI)-Adaptive-and-Improvements.md)
-
-- [Maintenance plan](08-maintenance/Deliverables/01-Operations/MAINTENANCE-PLAN.md)
-- [Known limitations](08-maintenance/Deliverables/02-Risks/KNOWN-LIMITATIONS.md)
+[SDLC map](README.md) · [Documentation home](../README.md)

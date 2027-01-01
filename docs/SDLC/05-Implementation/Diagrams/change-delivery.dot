@@ -1,0 +1,16 @@
+digraph G {
+  graph [rankdir=TB, bgcolor="#101e27", fontname="DejaVu Sans", fontcolor="#e8f6f1", labelloc=t, label="OmniDesk change delivery\nExisting engineering workflow; no production claim", pad=".25", nodesep=".45", ranksep=".45"];
+  node [shape=box, style="rounded,filled", fillcolor="#193a42", color="#64e6e6", fontcolor="#e8f6f1", fontname="DejaVu Sans", margin=".18,.12"];
+  edge [color="#8bafb5", fontcolor="#ffcc73", fontname="DejaVu Sans", arrowsize=.75];
+  a [label="Refined PB / SEC item\nrequirements + acceptance"];
+  b [label="Scoped branch\nbackend / frontend / docs"];
+  c [label="Focused verification\nAPI, UI, adapter"];
+  d [label="PR CI\nBackend + Frontend"];
+  e [label="Merge + main CI"];
+  f [label="Recorded evidence / release\nproduction separate"];
+  a -> b;
+  b -> c;
+  c -> d;
+  d -> e [label="green"];
+  e -> f;
+}
