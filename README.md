@@ -1,8 +1,18 @@
 # OmniDesk
 
+[**Open the interactive prototype**](https://farhad-v.github.io/Web-OmniDesk/) · [Mobile preview](docs/prototype/mobile-dark.webp) · [Walkthrough](docs/prototype/README.md)
+
+### Prototype preview — sign in
+
+[![Fictional OmniDesk sign-in screen in light mode](docs/prototype/login-light.webp)](docs/prototype/login-light.webp)
+
+### Prototype preview — communication workspace
+
 | Gmail workspace (light) | Telegram conversation (dark) |
 | --- | --- |
 | [![Fictional Gmail conversation workspace](docs/prototype/gmail-light.webp)](docs/prototype/gmail-light.webp) | [![Fictional read-only Telegram conversation](docs/prototype/telegram-dark.webp)](docs/prototype/telegram-dark.webp) |
+
+The screenshots are captured from the browser-only prototype with fictional accounts and messages; no live provider data or production deployment is shown.
 
 ![Technologies: PHP, Laravel, React, TypeScript, PostgreSQL, REST API, OAuth 2.0, Gmail API, Telegram TDLib, Python, CSS, Vite, PHPUnit, Vitest, GitHub Actions](docs/prototype/technology-badges.svg)
 
