@@ -1,6 +1,6 @@
 # SDLC deliverables
 
-**Purpose:** 34 canonical numbered reviewer-facing outputs in the eight lifecycle areas. These concise syntheses complement detailed preserved project evidence. Source requirement IDs and historical status remain unchanged. The documentation synthesis reflects the existing application and its latest verified documentation/prototype baseline; no new development, approval or production deployment is claimed.
+**Purpose:** 34 canonical numbered reviewer-facing outputs in the eight lifecycle areas. These standalone engineering deliverables contain detailed project-specific requirements, design, implementation, verification and operational plans, complemented by preserved historical evidence and editable UML models. Source requirement IDs and historical status remain unchanged. The documentation synthesis reflects the existing application and its latest verified documentation/prototype baseline; no new development, approval or production deployment is claimed.
 
 | Phase | Core deliverables |
 | --- | --- |
@@ -13,4 +13,4 @@
 | [Deployment and release](07-Deployment-Release/README.md) | [Production Preparation](07-Deployment-Release/01-%28PP%29-Production-Preparation.md) · [Release Planning](07-Deployment-Release/02-%28RP%29-Release-Planning.md) · [Production Release](07-Deployment-Release/03-%28PR%29-Production-Release.md) · [Go-Live and Handover](07-Deployment-Release/04-%28GLH%29-Go-Live-and-Handover.md) |
 | [Maintenance and evolution](08-Maintenance-Evolution/README.md) | [Monitoring and Reliability](08-Maintenance-Evolution/01-%28MR%29-Monitoring-and-Reliability.md) · [Corrective and Preventive](08-Maintenance-Evolution/02-%28CP%29-Corrective-and-Preventive.md) · [Support and Incidents](08-Maintenance-Evolution/03-%28SI%29-Support-and-Incidents.md) · [Adaptive and Improvements](08-Maintenance-Evolution/04-%28AI%29-Adaptive-and-Improvements.md) |
 
-[SDLC map](README.md) · [Documentation home](../README.md)
+[Documentation expansion and UML verification](06-Testing/Evidence/documentation-expansion-verification.md) · [SDLC map](README.md) · [Documentation home](../README.md)
